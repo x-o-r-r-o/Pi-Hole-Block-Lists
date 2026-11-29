@@ -3,8 +3,8 @@
 ! Description: Tracking and ads on smart TVs, streaming sticks and game consoles (Samsung, LG webOS, Roku, Amazon Fire, PlayStation, Xbox, Nintendo).
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-11-28 11:44 UTC
-! Entries: 1483
+! Last modified: 2026-11-29 11:55 UTC
+! Entries: 1484
 !
 ! Built from these sources (see their licenses):
 !   - Perflyst Smart TV: https://github.com/Perflyst/PiHoleBlocklist
@@ -824,6 +824,7 @@
 ||lu.nextlgsdp.com^
 ||lv-ad-lgsmartad-com.aws-prd.net^
 ||lv-info-lgsmartad-com.aws-prd.net^
+||lv-rdx2-lgtvsdp-com.aws-prd.net^
 ||lv.nextlgsdp.com^
 ||ly-ad-lgsmartad-com.aws-prd.net^
 ||ly-info-lgsmartad-com.aws-prd.net^

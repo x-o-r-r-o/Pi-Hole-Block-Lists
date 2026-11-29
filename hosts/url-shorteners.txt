@@ -2,8 +2,8 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-28 11:44 UTC
-# Entries: 9715
+# Last modified: 2026-11-29 11:55 UTC
+# Entries: 9723
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -505,6 +505,7 @@
 0.0.0.0 adfa.st
 0.0.0.0 adfly.cc
 0.0.0.0 adfoc.us
+0.0.0.0 adfractal.com
 0.0.0.0 adialerts.com
 0.0.0.0 adil.win
 0.0.0.0 adjh.pt
@@ -1650,6 +1651,7 @@
 0.0.0.0 clipmy.link
 0.0.0.0 clipperlink.com
 0.0.0.0 clipurl.com
+0.0.0.0 clipurl.us
 0.0.0.0 clipy.cx
 0.0.0.0 cliq.ing
 0.0.0.0 cliq.page
@@ -2053,6 +2055,7 @@
 0.0.0.0 dhu.li
 0.0.0.0 di.sn
 0.0.0.0 dia.so
+0.0.0.0 diato.lol
 0.0.0.0 dibb.me
 0.0.0.0 did.li
 0.0.0.0 diek.li
@@ -2107,6 +2110,7 @@
 0.0.0.0 dmprd.com
 0.0.0.0 dmreg.co
 0.0.0.0 dmvrenew.com
+0.0.0.0 dn303.online
 0.0.0.0 dna360.tw
 0.0.0.0 dndii.com
 0.0.0.0 dnl.biz.id
@@ -2574,6 +2578,7 @@
 0.0.0.0 flattools.com
 0.0.0.0 flbox.com
 0.0.0.0 flexjetcareers.com
+0.0.0.0 flextrig.com
 0.0.0.0 flic.kr
 0.0.0.0 flickerlink.com
 0.0.0.0 flickier.net
@@ -4499,6 +4504,7 @@
 0.0.0.0 linkslice.io
 0.0.0.0 linkslice.vercel.app
 0.0.0.0 linksm.tech
+0.0.0.0 linksminify.com
 0.0.0.0 linksnapro.com
 0.0.0.0 linksnip.me
 0.0.0.0 linksplit.io
@@ -5736,7 +5742,6 @@
 0.0.0.0 pastirokok.com
 0.0.0.0 paths.to
 0.0.0.0 pathslab.com
-0.0.0.0 paut.to
 0.0.0.0 pay.remesita.com
 0.0.0.0 payfca.com
 0.0.0.0 paymash.io
@@ -6218,7 +6223,6 @@
 0.0.0.0 r0m.me
 0.0.0.0 r2c.one
 0.0.0.0 r2c.ovh
-0.0.0.0 r303.de
 0.0.0.0 r4u.in
 0.0.0.0 r8z.cn
 0.0.0.0 r9f.cn
@@ -6641,6 +6645,7 @@
 0.0.0.0 sbotangandewa.com
 0.0.0.0 sbps.ms
 0.0.0.0 sbsb.kr
+0.0.0.0 sbtig.com
 0.0.0.0 sbux.co
 0.0.0.0 sbux.jp
 0.0.0.0 sbz.kr
@@ -7182,6 +7187,7 @@
 0.0.0.0 shrt.vip
 0.0.0.0 shrtco.de
 0.0.0.0 shrten.com
+0.0.0.0 shrten.io
 0.0.0.0 shrten.us
 0.0.0.0 shrter.de
 0.0.0.0 shrtfly.com
@@ -7352,6 +7358,7 @@
 0.0.0.0 smal.lu
 0.0.0.0 small.cat
 0.0.0.0 smallit.cc
+0.0.0.0 smalllink.pro
 0.0.0.0 smalllnk.com
 0.0.0.0 smalltoolkit.com
 0.0.0.0 smallu.link
@@ -7361,6 +7368,7 @@
 0.0.0.0 smallurl.nl
 0.0.0.0 smarinsights.study
 0.0.0.0 smart.link
+0.0.0.0 smartli.me
 0.0.0.0 smartshortlinks.com
 0.0.0.0 smarturl.co.uk
 0.0.0.0 smarturl.hu
@@ -7902,6 +7910,7 @@
 0.0.0.0 thetinyurls.com
 0.0.0.0 theuitly.com
 0.0.0.0 theupconsult.com
+0.0.0.0 theurl.to
 0.0.0.0 theurlshortener.com
 0.0.0.0 thewee.link
 0.0.0.0 thewriterstechstop.com
@@ -8438,6 +8447,7 @@
 0.0.0.0 unclic.info
 0.0.0.0 underswo.de
 0.0.0.0 undrarmr.co
+0.0.0.0 unelma.io
 0.0.0.0 unesa.me
 0.0.0.0 unesa.xyz
 0.0.0.0 uni.cf
@@ -8621,7 +8631,6 @@
 0.0.0.0 url777x.com
 0.0.0.0 url77xx.com
 0.0.0.0 url7x.com
-0.0.0.0 url84.com
 0.0.0.0 url88.online
 0.0.0.0 urla.ru
 0.0.0.0 urlah.com
@@ -9202,7 +9211,6 @@
 0.0.0.0 whs.link
 0.0.0.0 whstlr.us
 0.0.0.0 whts.cc
-0.0.0.0 whyiwu.com
 0.0.0.0 wi.sa
 0.0.0.0 wi.se
 0.0.0.0 wibu.me
@@ -9375,7 +9383,6 @@
 0.0.0.0 xn--9p4bqa88cp2m.t2m.top
 0.0.0.0 xn--a-4ka.eu
 0.0.0.0 xn--bj0bm0rf3a.xn--bm4b52j.com
-0.0.0.0 xn--jvrr59b7kt3rm.com
 0.0.0.0 xn--k28h.tk
 0.0.0.0 xn--ka-uja.fr
 0.0.0.0 xn--ms8h.st
@@ -9428,6 +9435,7 @@
 0.0.0.0 xxs.pt
 0.0.0.0 xxxdwz.cc
 0.0.0.0 xxxdwz.co
+0.0.0.0 xxxdwz.com
 0.0.0.0 xxxl.ink
 0.0.0.0 xy.ar
 0.0.0.0 xy2.eu

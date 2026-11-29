@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-28 11:44 UTC
-# Entries: 3440
+# Last modified: 2026-11-29 11:55 UTC
+# Entries: 3448
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -329,6 +329,7 @@
 0.0.0.0 ask2ask.com
 0.0.0.0 asocks.com
 0.0.0.0 aspiregroup.org
+0.0.0.0 asset-cdn.dev
 0.0.0.0 astrabus.ru
 0.0.0.0 astraltech.org
 0.0.0.0 asuscomm.com
@@ -406,6 +407,7 @@
 0.0.0.0 bgdsupport.com
 0.0.0.0 bget.ru
 0.0.0.0 bhms.com
+0.0.0.0 bidiurl.com
 0.0.0.0 bigbluezoo.com
 0.0.0.0 bigheadhosting.net
 0.0.0.0 bilder.lc
@@ -683,6 +685,7 @@
 0.0.0.0 cmirg.com
 0.0.0.0 cn.gp
 0.0.0.0 cnstefancelmare.ro
+0.0.0.0 co.cc
 0.0.0.0 co.com
 0.0.0.0 co.gp
 0.0.0.0 co19.kr
@@ -744,6 +747,7 @@
 0.0.0.0 ctempurl.com
 0.0.0.0 cuesinc.com
 0.0.0.0 cupddns.net
+0.0.0.0 curryfielddistribution.com
 0.0.0.0 custom-gaming.net
 0.0.0.0 cut.vin
 0.0.0.0 cutedrive.com
@@ -753,6 +757,7 @@
 0.0.0.0 cyberfight.de
 0.0.0.0 cybertv.tv
 0.0.0.0 cyperproxies.io
+0.0.0.0 cz.cc
 0.0.0.0 cz.gp
 0.0.0.0 d-n-s.name
 0.0.0.0 d-n-s.org.uk
@@ -835,7 +840,6 @@
 0.0.0.0 dewvpn.net
 0.0.0.0 dewvpn.org
 0.0.0.0 dh3.com
-0.0.0.0 dhcp.biz
 0.0.0.0 dhis.org
 0.0.0.0 dhs.org
 0.0.0.0 didns.ru
@@ -1445,6 +1449,7 @@
 0.0.0.0 glitch.me
 0.0.0.0 global-instr.us
 0.0.0.0 gluebank.com
+0.0.0.0 gmz.cc
 0.0.0.0 gnway.cc
 0.0.0.0 go2host.co
 0.0.0.0 godaddysites.com
@@ -1939,6 +1944,7 @@
 0.0.0.0 kozow.com
 0.0.0.0 kr.gp
 0.0.0.0 kraftonevent.com
+0.0.0.0 kre.cc
 0.0.0.0 kro.kr
 0.0.0.0 ksk-saratov.ru
 0.0.0.0 kulichki.net
@@ -2466,6 +2472,7 @@
 0.0.0.0 orskkino.ru
 0.0.0.0 os.md
 0.0.0.0 otzo.com
+0.0.0.0 oundhertobeconsist.org
 0.0.0.0 ourhobby.com
 0.0.0.0 over-blog.com
 0.0.0.0 own-free-website.com
@@ -2721,7 +2728,6 @@
 0.0.0.0 scay.net
 0.0.0.0 schmust.de
 0.0.0.0 schoolrack.com
-0.0.0.0 schrottspiele.de
 0.0.0.0 scienceontheweb.net
 0.0.0.0 scieron.com
 0.0.0.0 scottlewisonline.com
@@ -2944,7 +2950,6 @@
 0.0.0.0 sunlogin.net
 0.0.0.0 supload.com
 0.0.0.0 surak.kz
-0.0.0.0 surfblocked.co.cc
 0.0.0.0 surfnet.ca
 0.0.0.0 surl.lt
 0.0.0.0 suroot.com
@@ -3005,6 +3010,7 @@
 0.0.0.0 thaieasydns.com
 0.0.0.0 thamboli.co.za
 0.0.0.0 thatip.com
+0.0.0.0 thd.cc
 0.0.0.0 thddns.net
 0.0.0.0 the-button.com
 0.0.0.0 theblacklist.org
@@ -3229,6 +3235,7 @@
 0.0.0.0 vuzelia.com
 0.0.0.0 vxe6.net
 0.0.0.0 vz.lc
+0.0.0.0 w0of-woof.com
 0.0.0.0 w3s.link
 0.0.0.0 w3spaces.com
 0.0.0.0 wakingmoon.com
@@ -3248,6 +3255,7 @@
 0.0.0.0 wapka.website
 0.0.0.0 wapsite.me
 0.0.0.0 warzonedns.com
+0.0.0.0 wavesnetwork.dev
 0.0.0.0 wboxddns.com
 0.0.0.0 web-chat.eu
 0.0.0.0 web-clan.de
