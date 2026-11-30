@@ -2,8 +2,8 @@
 # Description: Roblox, Fortnite/Epic, Free Fire, PUBG/BGMI, Minecraft, Steam, Xbox, PlayStation, Nintendo, EA, Riot (League, Valorant), Battle.net, Ubisoft, Call of Duty, Clash of Clans, Mobile Legends, Genshin Impact, Candy Crush, Among Us.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-16 11:57 UTC
-# Entries: 23882
+# Last modified: 2026-11-30 14:19 UTC
+# Entries: 23857
 #
 # Built from these sources (see their licenses):
 #   - Gaming platform servers (researched app domains + Certificate Transparency discovery): https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists/blob/master/apps/gaming-platforms.json
@@ -577,7 +577,6 @@
 0.0.0.0 account.ubisoft.com
 0.0.0.0 account.xbox.com
 0.0.0.0 accountmt.mobilelegends.com
-0.0.0.0 accountmt.moonton.com
 0.0.0.0 accountmtapi.mobilelegends.com
 0.0.0.0 accountportal.nintendo.net
 0.0.0.0 accounts-2.ears.lt.ea.com
@@ -1142,7 +1141,6 @@
 0.0.0.0 agw.hoyoverse.com
 0.0.0.0 agw.mihoyo.com
 0.0.0.0 ai-engine.mihoyo.com
-0.0.0.0 ai-lab.moonton.com
 0.0.0.0 ai.activision.com
 0.0.0.0 ai.ff.garena.com
 0.0.0.0 aifellowship.krafton.com
@@ -1183,7 +1181,6 @@
 0.0.0.0 ali-test-web.krafton.com
 0.0.0.0 ali-test.krafton.com
 0.0.0.0 ali.krafton.com
-0.0.0.0 ali.mygame.moonton.com
 0.0.0.0 alicebargains.aov.garena.com
 0.0.0.0 alicethemadness.ea.com
 0.0.0.0 alienshooting.contra.garena.com
@@ -4008,7 +4005,6 @@
 0.0.0.0 campaign.ea.com
 0.0.0.0 campaigntool.ea.com
 0.0.0.0 campus.king.com
-0.0.0.0 campus.moonton.com
 0.0.0.0 canary-admin-api-dev-final-preview.znba.srv.nintendo.net
 0.0.0.0 canary-admin-api-dev-general-preview.znba.srv.nintendo.net
 0.0.0.0 canary-admin-api-dev-restricted-preview.znba.srv.nintendo.net
@@ -5880,13 +5876,11 @@
 0.0.0.0 dev-9040f5c0.auger.minecraft.net
 0.0.0.0 dev-activity.cpo.noa.nintendo.com
 0.0.0.0 dev-adminconnect.ubiservices.ubi.com
-0.0.0.0 dev-akakuro.moonton.com
 0.0.0.0 dev-alpha-staging.battle.net
 0.0.0.0 dev-alpha.battle.net
 0.0.0.0 dev-altdevforum.roblox.com
 0.0.0.0 dev-ambassadors.spro.xbox.com
 0.0.0.0 dev-amblyosight.ubisoft.com
-0.0.0.0 dev-api-mladventure.moonton.com
 0.0.0.0 dev-api.portal.platform.riotgames.com
 0.0.0.0 dev-backstage.ihs.demonware.net
 0.0.0.0 dev-builds.inbox-v4-dev.supercell.com
@@ -6019,8 +6013,6 @@
 0.0.0.0 dev-kr-wz-match-finisher.kube.activision.com
 0.0.0.0 dev-kr-wz-match.kube.activision.com
 0.0.0.0 dev-leaderboard-service.kube.activision.com
-0.0.0.0 dev-manage-mladventure.moonton.com
-0.0.0.0 dev-manageapi-mladventure.moonton.com
 0.0.0.0 dev-mas.x.origin.com
 0.0.0.0 dev-media-www.easports.spark.ea.com
 0.0.0.0 dev-mem-ts-bookkeeper.kube.activision.com
@@ -6064,7 +6056,6 @@
 0.0.0.0 dev-strsxhome.xboxlive.com
 0.0.0.0 dev-taco-backend.kube.activision.com
 0.0.0.0 dev-taco-frontend.kube.activision.com
-0.0.0.0 dev-tc-mladventure.moonton.com
 0.0.0.0 dev-tc-rewardprogram.ubi.com
 0.0.0.0 dev-tc2-rewardprogram.ubi.com
 0.0.0.0 dev-telescope-api.infra-ext.activision.com
@@ -6083,7 +6074,6 @@
 0.0.0.0 dev-usw2a.dev.qstv.on.epicgames.com
 0.0.0.0 dev-usw2b.dev.qstv.on.epicgames.com
 0.0.0.0 dev-websvc.wsop.xboxlive.com
-0.0.0.0 dev-www.mtmiyamarket.moonton.com
 0.0.0.0 dev.aac.activision.com
 0.0.0.0 dev.account-fraud.kr.riotgames.com
 0.0.0.0 dev.account.kr.riotgames.com
@@ -6363,7 +6353,6 @@
 0.0.0.0 developertokenservice-staging.xboxservices.com
 0.0.0.0 developertokenservice.xboxservices.com
 0.0.0.0 devforum.roblox.com
-0.0.0.0 devforward-eu.tgame.moonton.com
 0.0.0.0 devhostx.sandbox.argta.srv.nintendo.net
 0.0.0.0 devhostx.td1.argta.srv.nintendo.net
 0.0.0.0 device-origin.auth.dnet.xboxlive.com
@@ -8757,7 +8746,6 @@
 0.0.0.0 ghrestore.riotgames.com
 0.0.0.0 ghstage.riotgames.com
 0.0.0.0 ghtest.riotgames.com
-0.0.0.0 gift.df.moonton.com
 0.0.0.0 gift.lol.garena.com
 0.0.0.0 giftcards-qa.blizzard.com
 0.0.0.0 giftcards.blizzard.com
@@ -8823,8 +8811,6 @@
 0.0.0.0 globalpartner.aws-apse1-prod.partner1.rc.pvp.net
 0.0.0.0 globalpreprod.aws-usw2-prod.preprod.rc.pvp.net
 0.0.0.0 glsb.activision.com
-0.0.0.0 gm-an.tgame.moonton.com
-0.0.0.0 gm.mgame.moonton.com
 0.0.0.0 gmc.garena.com
 0.0.0.0 gmedia.playstation.com
 0.0.0.0 gms.moonton.com
@@ -9510,7 +9496,6 @@
 0.0.0.0 hub-pre.cros.wr.pvp.net
 0.0.0.0 hub.cros.wr.pvp.net
 0.0.0.0 hub.hb-mlp.mihoyo.com
-0.0.0.0 hue.bi.moonton.com
 0.0.0.0 humanorganising.org
 0.0.0.0 hurricane.ind.freefiremobile.com
 0.0.0.0 hurricane.sea.freefiremobile.com
@@ -9759,6 +9744,7 @@
 0.0.0.0 infra-argo-workflows-staging.las.demonware.net
 0.0.0.0 infra-astro-test.infra.activision.com
 0.0.0.0 infra-astro.infra.activision.com
+0.0.0.0 infra-cfl-verify.hoyoverse.com
 0.0.0.0 infra-dev-astro.infra.activision.com
 0.0.0.0 infra-ext.activision.com
 0.0.0.0 infra-github-bot-stage-migration.kube.activision.com
@@ -10227,7 +10213,6 @@
 0.0.0.0 job.cros.wr.pvp.net
 0.0.0.0 job.dev.amer.cros.wr.pvp.net
 0.0.0.0 job.hdl.bk.garena.com
-0.0.0.0 job.moonton.com
 0.0.0.0 job.pb.bk.garena.com
 0.0.0.0 job.pre.row.cros.wr.pvp.net
 0.0.0.0 job.prod.row.cros.wr.pvp.net
@@ -10245,7 +10230,6 @@
 0.0.0.0 jobs.roblox.com
 0.0.0.0 jogajunto.br.leagueoflegends.com
 0.0.0.0 jogue.br.leagueoflegends.com
-0.0.0.0 join.moonton.com
 0.0.0.0 join.ru.leagueoflegends.com
 0.0.0.0 josiah-practice-c-cb-n7305.dd1.t.npln.srv.nintendo.net
 0.0.0.0 jota.ff.garena.com
@@ -10300,7 +10284,6 @@
 0.0.0.0 jsc-dev-xone.ubi.com
 0.0.0.0 jsc-vir-prod-ps4.ubi.com
 0.0.0.0 jsc-vir-prod-xone.ubi.com
-0.0.0.0 jsdf.moonton.com
 0.0.0.0 json-excalidraw.las.demonware.net
 0.0.0.0 jtej08khaw.rdxedge.sgp.pvp.net
 0.0.0.0 ju00xbcuct.rdxedge.sgp.pvp.net
@@ -10598,7 +10581,6 @@
 0.0.0.0 kube-api-inspector.kube.activision.com
 0.0.0.0 kube-bot.ubisoft.com
 0.0.0.0 kube.activision.com
-0.0.0.0 kubebot-dev.ihs.demonware.net
 0.0.0.0 kubebot.i1.kube.demonware.net
 0.0.0.0 kubebot.ihs.demonware.net
 0.0.0.0 kubernetes-dashboard.dw-internal.blue.aws.demonware.net
@@ -12241,7 +12223,6 @@
 0.0.0.0 minecraft-services.net
 0.0.0.0 minecraft.net
 0.0.0.0 minecraftservices.com
-0.0.0.0 minigame-admin.moonton.com
 0.0.0.0 minigames.clashofclans.com
 0.0.0.0 minimix-preview.xbox.com
 0.0.0.0 minimix.xbox.com
@@ -12273,7 +12254,6 @@
 0.0.0.0 ml.ubisoft.com
 0.0.0.0 ml21.kcloud.playstation.net
 0.0.0.0 mlapi.mobilelegends.com
-0.0.0.0 mlbbesportsmena.moonton.com
 0.0.0.0 mlbbmy.outweb.mobilelegends.com
 0.0.0.0 mlflow.sp.dbac.krafton.com
 0.0.0.0 mlp.mihoyo.com
@@ -13248,7 +13228,6 @@
 0.0.0.0 openout.mihoyo.com
 0.0.0.0 opensesame.nintendo.com
 0.0.0.0 opentelemetry.moonton.com
-0.0.0.0 opm.moonton.com
 0.0.0.0 opnf8fn5pj.rdxedge.sgp.pvp.net
 0.0.0.0 ops.data.activision.com
 0.0.0.0 ops4-heatmap.i1.kube.demonware.net
@@ -14332,6 +14311,8 @@
 0.0.0.0 postrelay01.supercell.com
 0.0.0.0 postrelay02.supercell.com
 0.0.0.0 postwikimove.krafton.com
+0.0.0.0 potatofarm-mcp.krafton.com
+0.0.0.0 potatofarm-stg-mcp.krafton.com
 0.0.0.0 powerbalance.lol.garena.com
 0.0.0.0 pp-globalqa.rpg.riotgames.com
 0.0.0.0 pp-lt1-us-west-1.pas.si.riotgames.com
@@ -17208,13 +17189,11 @@
 0.0.0.0 sg-history.gpsrv.pvp.net
 0.0.0.0 sg-ledge.gpsrv.pvp.net
 0.0.0.0 sg-midesk.hoyoverse.com
-0.0.0.0 sg-odin.moonton.com
 0.0.0.0 sg-payment.cydf.hoyoverse.com
 0.0.0.0 sg-play.mobilelegends.com
 0.0.0.0 sg-r6fix.ubi.com
 0.0.0.0 sg-r6g2w.ubi.com
 0.0.0.0 sg-r6vh.ubi.com
-0.0.0.0 sg-web.mobilelegends.com
 0.0.0.0 sg.cap.riotgames.com
 0.0.0.0 sg.creatorhub.pubgmobile.com
 0.0.0.0 sg.event.freefiremobile.com
@@ -18441,7 +18420,6 @@
 0.0.0.0 starwars.ea.com
 0.0.0.0 stash-dev.rws.ad.ea.com
 0.0.0.0 stash.ea.com
-0.0.0.0 stat.ball.moonton.com
 0.0.0.0 static-assets-prod.epicgames.com
 0.0.0.0 static-cstore-staging.cdn.ubi.com
 0.0.0.0 static-cstore.cdn.ubi.com
@@ -19671,7 +19649,6 @@
 0.0.0.0 test-mctestface.upn-poc.ubisoft.com
 0.0.0.0 test-media-www.easports.spark.ea.com
 0.0.0.0 test-nlb.serversec.mng.nintendo.net
-0.0.0.0 test-opm.moonton.com
 0.0.0.0 test-p.int.cloud.king.com
 0.0.0.0 test-prodmsdk.cros.wr.pvp.net
 0.0.0.0 test-profile.cpo.noa.nintendo.com
@@ -19786,7 +19763,6 @@
 0.0.0.0 test.milktea.api.freefiremobile.com
 0.0.0.0 test.minecraft.net
 0.0.0.0 test.monolith.experiences.xboxservices.com
-0.0.0.0 test.moonton.com
 0.0.0.0 test.mysteryshop.sea.freefiremobile.com
 0.0.0.0 test.mysteryshop.us.freefiremobile.com
 0.0.0.0 test.na-admin.merch.riotgames.com
@@ -21720,7 +21696,6 @@
 0.0.0.0 webqr.sd1.dev-argta-2.nintendo.com
 0.0.0.0 webqr.sp1.dev-argta-2.nintendo.com
 0.0.0.0 webqr.td1.dev-argta-2.nintendo.com
-0.0.0.0 webreport.bi.moonton.com
 0.0.0.0 webshop.lol.garena.com
 0.0.0.0 webshop.thecrew-game.ubi.com
 0.0.0.0 website-api.supercell.com
@@ -21845,7 +21820,6 @@
 0.0.0.0 wishingwell.web.test.freefiremobile.com
 0.0.0.0 wishlist-email.nintendo.com
 0.0.0.0 witchestest.lol.garena.com
-0.0.0.0 wjdj.moonton.com
 0.0.0.0 wjn8b9wo4e.rdxedge.sgp.pvp.net
 0.0.0.0 wl.esports.riotgames.com
 0.0.0.0 wll.dm.origin.com
@@ -22719,12 +22693,12 @@
 0.0.0.0 www.minecraft.net
 0.0.0.0 www.minecraftservices.com
 0.0.0.0 www.minigames.clashofclans.com
+0.0.0.0 www.miobjectbiz.mihoyo.com
 0.0.0.0 www.mmobile.ubisoft.com
 0.0.0.0 www.moba.garena.com
 0.0.0.0 www.mobilebridge-qa.esf.riotgames.com
 0.0.0.0 www.mobilelegends.com
 0.0.0.0 www.monopoly.fo3.garena.com
-0.0.0.0 www.moonton.com
 0.0.0.0 www.move.playstation.com
 0.0.0.0 www.mqfel-mob-chat.ubi.com
 0.0.0.0 www.mshop.garena.com
@@ -23820,6 +23794,7 @@
 0.0.0.0 ys.hoyoverse.com
 0.0.0.0 ys.mihoyo.com
 0.0.0.0 ysmail.mihoyo.com
+0.0.0.0 yuanbao.mihoyo.com
 0.0.0.0 yuzu-staging.xboxservices.com
 0.0.0.0 ywzd.mihoyo.com
 0.0.0.0 yyf.moonton.com

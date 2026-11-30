@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-29 11:55 UTC
-# Entries: 3448
+# Last modified: 2026-11-30 14:19 UTC
+# Entries: 3450
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -216,6 +216,7 @@
 0.0.0.0 9down.com
 0.0.0.0 9gb.de
 0.0.0.0 9k.com
+0.0.0.0 9vpsta1.com
 0.0.0.0 a-loch.de
 0.0.0.0 a.gp
 0.0.0.0 a0001.net
@@ -357,9 +358,7 @@
 0.0.0.0 autoipset.com
 0.0.0.0 autumnhillsapts.com
 0.0.0.0 avandns.com
-0.0.0.0 avrupa-atakoy.com
 0.0.0.0 avrupa-koru.com
-0.0.0.0 avrupaatakoy.com
 0.0.0.0 aw3.de
 0.0.0.0 awiki.org
 0.0.0.0 ax.lt
@@ -1405,6 +1404,7 @@
 0.0.0.0 fun.pe
 0.0.0.0 fun5.de
 0.0.0.0 fw.bz
+0.0.0.0 fwb4me.us
 0.0.0.0 fwh.is
 0.0.0.0 fxnxs.com
 0.0.0.0 g2url.com
@@ -1429,6 +1429,7 @@
 0.0.0.0 geobattery.com
 0.0.0.0 gerastar.ru
 0.0.0.0 getenjoyment.net
+0.0.0.0 getfile.biz
 0.0.0.0 getgrass.io
 0.0.0.0 getgrid.ai
 0.0.0.0 getmyip.com
@@ -2378,6 +2379,7 @@
 0.0.0.0 nowddns.com
 0.0.0.0 npx.de
 0.0.0.0 ns.hn
+0.0.0.0 ns01.biz
 0.0.0.0 ns01.info
 0.0.0.0 ns01.us
 0.0.0.0 ns02.biz
