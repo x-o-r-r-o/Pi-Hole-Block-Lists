@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-30 14:19 UTC
-# Entries: 3450
+# Last modified: 2026-12-01 21:02 UTC
+# Entries: 3456
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -22,6 +22,7 @@
 000webapp.com
 000webhost.com
 000webhost.info
+000webhostapp.com
 001www.com
 00author.com
 00freehost.com
@@ -359,6 +360,7 @@ autoipset.com
 autumnhillsapts.com
 avandns.com
 avrupa-koru.com
+avrupaatakoy.com
 aw3.de
 awiki.org
 ax.lt
@@ -688,6 +690,7 @@ co.cc
 co.com
 co.gp
 co19.kr
+coalnet.ru
 coccimiglio.net
 codns.com
 colegiotorrevilano.es
@@ -758,6 +761,7 @@ cybertv.tv
 cyperproxies.io
 cz.cc
 cz.gp
+czweb.org
 d-n-s.name
 d-n-s.org.uk
 d.gp
@@ -1597,6 +1601,7 @@ hostfree.pw
 hosthampster.com
 hostingersite.com
 hostingsiteforfree.com
+hostland.pro
 hot.lc
 hotfile.com
 hotshare.net
@@ -1689,6 +1694,7 @@ inc.gs
 independentonline.ro
 indevs.in
 infinityfree.me
+infinityfree.net
 infinityfreeapp.com
 inflict.us
 info-com.de
@@ -1826,6 +1832,7 @@ is-very-evil.org
 is-very-good.org
 is-very-nice.org
 is-very-sweet.org
+is-very.fun
 is-with-theband.com
 isa-geek.com
 isa-geek.net
@@ -3056,7 +3063,6 @@ toythieves.com
 tpddns.cn
 tplinkdns.com
 tr.gp
-trackfinanceworld.com
 traeumtgerade.de
 traffmonetizer.com
 trailsendlodge.org

@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-30 14:19 UTC
-# Entries: 3450
+# Last modified: 2026-12-01 21:02 UTC
+# Entries: 3456
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -22,6 +22,7 @@
 0.0.0.0 000webapp.com
 0.0.0.0 000webhost.com
 0.0.0.0 000webhost.info
+0.0.0.0 000webhostapp.com
 0.0.0.0 001www.com
 0.0.0.0 00author.com
 0.0.0.0 00freehost.com
@@ -359,6 +360,7 @@
 0.0.0.0 autumnhillsapts.com
 0.0.0.0 avandns.com
 0.0.0.0 avrupa-koru.com
+0.0.0.0 avrupaatakoy.com
 0.0.0.0 aw3.de
 0.0.0.0 awiki.org
 0.0.0.0 ax.lt
@@ -688,6 +690,7 @@
 0.0.0.0 co.com
 0.0.0.0 co.gp
 0.0.0.0 co19.kr
+0.0.0.0 coalnet.ru
 0.0.0.0 coccimiglio.net
 0.0.0.0 codns.com
 0.0.0.0 colegiotorrevilano.es
@@ -758,6 +761,7 @@
 0.0.0.0 cyperproxies.io
 0.0.0.0 cz.cc
 0.0.0.0 cz.gp
+0.0.0.0 czweb.org
 0.0.0.0 d-n-s.name
 0.0.0.0 d-n-s.org.uk
 0.0.0.0 d.gp
@@ -1597,6 +1601,7 @@
 0.0.0.0 hosthampster.com
 0.0.0.0 hostingersite.com
 0.0.0.0 hostingsiteforfree.com
+0.0.0.0 hostland.pro
 0.0.0.0 hot.lc
 0.0.0.0 hotfile.com
 0.0.0.0 hotshare.net
@@ -1689,6 +1694,7 @@
 0.0.0.0 independentonline.ro
 0.0.0.0 indevs.in
 0.0.0.0 infinityfree.me
+0.0.0.0 infinityfree.net
 0.0.0.0 infinityfreeapp.com
 0.0.0.0 inflict.us
 0.0.0.0 info-com.de
@@ -1826,6 +1832,7 @@
 0.0.0.0 is-very-good.org
 0.0.0.0 is-very-nice.org
 0.0.0.0 is-very-sweet.org
+0.0.0.0 is-very.fun
 0.0.0.0 is-with-theband.com
 0.0.0.0 isa-geek.com
 0.0.0.0 isa-geek.net
@@ -3056,7 +3063,6 @@
 0.0.0.0 tpddns.cn
 0.0.0.0 tplinkdns.com
 0.0.0.0 tr.gp
-0.0.0.0 trackfinanceworld.com
 0.0.0.0 traeumtgerade.de
 0.0.0.0 traffmonetizer.com
 0.0.0.0 trailsendlodge.org

@@ -3,8 +3,8 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-11-30 14:19 UTC
-! Entries: 3691
+! Last modified: 2026-12-01 21:02 UTC
+! Entries: 3696
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -869,6 +869,7 @@
 @@||silvatica.site^
 @@||simple.ink^
 @@||sinking.yachts^
+@@||sinux.site^
 @@||sironi.tk^
 @@||site.guide^
 @@||site.new^
@@ -1105,6 +1106,7 @@
 ||000webapp.com^
 ||000webhost.com^
 ||000webhost.info^
+||000webhostapp.com^
 ||001www.com^
 ||00author.com^
 ||00freehost.com^
@@ -1437,6 +1439,7 @@
 ||autumnhillsapts.com^
 ||avandns.com^
 ||avrupa-koru.com^
+||avrupaatakoy.com^
 ||aw3.de^
 ||awiki.org^
 ||ax.lt^
@@ -1747,6 +1750,7 @@
 ||co.com^
 ||co.gp^
 ||co19.kr^
+||coalnet.ru^
 ||coccimiglio.net^
 ||codns.com^
 ||colegiotorrevilano.es^
@@ -1812,6 +1816,7 @@
 ||cybertv.tv^
 ||cyperproxies.io^
 ||cz.gp^
+||czweb.org^
 ||d-n-s.org.uk^
 ||d.gp^
 ||d3l.de^
@@ -2600,6 +2605,7 @@
 ||hosthampster.com^
 ||hostingersite.com^
 ||hostingsiteforfree.com^
+||hostland.pro^
 ||hot.lc^
 ||hotfile.com^
 ||hotshare.net^
@@ -2690,6 +2696,7 @@
 ||independentonline.ro^
 ||indevs.in^
 ||infinityfree.me^
+||infinityfree.net^
 ||infinityfreeapp.com^
 ||inflict.us^
 ||info-com.de^
@@ -3978,7 +3985,6 @@
 ||tpddns.cn^
 ||tplinkdns.com^
 ||tr.gp^
-||trackfinanceworld.com^
 ||traeumtgerade.de^
 ||traffmonetizer.com^
 ||trailsendlodge.org^
