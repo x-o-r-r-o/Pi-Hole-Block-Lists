@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-01 21:02 UTC
-# Entries: 3456
+# Last modified: 2026-12-03 02:14 UTC
+# Entries: 3457
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -1110,7 +1110,6 @@
 0.0.0.0 elaynah.com
 0.0.0.0 elcano-ipfs.workers.dev
 0.0.0.0 elchemi.com
-0.0.0.0 electronicfiles.net
 0.0.0.0 elementfx.com
 0.0.0.0 elineddns.com
 0.0.0.0 elitter.net
@@ -1397,7 +1396,6 @@
 0.0.0.0 from-wy.com
 0.0.0.0 ftp.sh
 0.0.0.0 ftp1.biz
-0.0.0.0 ftp21.net
 0.0.0.0 ftpaccess.cc
 0.0.0.0 ftpserver.biz
 0.0.0.0 fuer-alle.de
@@ -2683,6 +2681,7 @@
 0.0.0.0 redundantdns.com
 0.0.0.0 regruhosting.ru
 0.0.0.0 reijn.org
+0.0.0.0 remoteaccess.me
 0.0.0.0 remotecam.nu
 0.0.0.0 remotewire.net
 0.0.0.0 reodev.com
@@ -2978,6 +2977,7 @@
 0.0.0.0 sysadminetworks.com
 0.0.0.0 system-ns.com
 0.0.0.0 system-ns.net
+0.0.0.0 systemsecurenow.icu
 0.0.0.0 systes.net
 0.0.0.0 sytes.net
 0.0.0.0 t.gp
@@ -3009,6 +3009,7 @@
 0.0.0.0 temporary-demo.site
 0.0.0.0 temporary.site
 0.0.0.0 tempors.com
+0.0.0.0 temu-jp.shop
 0.0.0.0 tentbuildingservices.eu
 0.0.0.0 test.lc
 0.0.0.0 testingnow.me
