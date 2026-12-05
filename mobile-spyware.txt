@@ -2,7 +2,7 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-04 04:16 UTC
+# Last modified: 2026-12-05 11:56 UTC
 # Entries: 3448
 #
 # Built from these sources (see their licenses):
@@ -802,6 +802,7 @@ cloudconf-app-kz.heytapmobile.com
 cloudconf-app-la.heytapmobile.com
 cloudconf-app-lb.heytapmobile.com
 cloudconf-app-lk.heytapmobile.com
+cloudconf-app-lu.heytapmobile.com
 cloudconf-app-ly.heytapmobile.com
 cloudconf-app-ma.heytapmobile.com
 cloudconf-app-md.heytapmobile.com
@@ -1041,7 +1042,6 @@ dhfs-my.heytapimage.com
 dhfs-ph.heytapimage.com
 dhfs-th.oppomobile.com
 dhfs-vn.oppomobile.com
-dhfsf.oppomobile.com
 diagassets.apple.com
 diagassets.g.aaplimg.com
 diagmon-policy.samsungdm.com
@@ -1542,6 +1542,8 @@ in-pnrt-stsdk.vivoglobal.com
 in-protect-dev.sec.intl.miui.com
 in-prt-stsdk.vivoglobal.com
 in-rt-stsdk.vivoglobal.com
+in-st-exappupgrade.vivoglobal.com
+in-stsdk.vivoglobal.com
 in-third-appstore.vivoglobal.com
 in-timesync.vivoglobal.com
 in-vcode-api.vivoglobal.com
@@ -1650,7 +1652,6 @@ lklfwu-inapps.appsflyersdk.com
 lng.xiaohongshu.com
 loadus.exelator.com
 localytics.com
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-sg.tiktokv.com
@@ -2629,6 +2630,7 @@ rtlog16-normal.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
 rtlog17-normal.tiktokv.com
@@ -2710,7 +2712,6 @@ ru-pnrt-stsdk.vivoglobal.com
 ru-prt-stsdk.vivoglobal.com
 ru-register.xmpush.global.xiaomi.com
 ru-romsp-unifyconfig.vivoglobal.com
-ru-rt-stsdk.vivoglobal.com
 ru-st-exappupgrade.vivoglobal.com
 ru-st-sl.vivoglobal.com
 ru-stsdk.vivoglobal.com
@@ -3316,7 +3317,6 @@ upu.samsungelectronics.com
 ureca.samsungapps.com
 us-east-1.paa-reporting-advertising.amazon
 us-events.api.iheart.com
-us-report.gras.samsungdm.com
 us-tracking.nextdoor.com
 us.ekatox.com
 us.tv.global.mi.com

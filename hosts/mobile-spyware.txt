@@ -2,7 +2,7 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-04 04:16 UTC
+# Last modified: 2026-12-05 11:56 UTC
 # Entries: 3448
 #
 # Built from these sources (see their licenses):
@@ -802,6 +802,7 @@
 0.0.0.0 cloudconf-app-la.heytapmobile.com
 0.0.0.0 cloudconf-app-lb.heytapmobile.com
 0.0.0.0 cloudconf-app-lk.heytapmobile.com
+0.0.0.0 cloudconf-app-lu.heytapmobile.com
 0.0.0.0 cloudconf-app-ly.heytapmobile.com
 0.0.0.0 cloudconf-app-ma.heytapmobile.com
 0.0.0.0 cloudconf-app-md.heytapmobile.com
@@ -1041,7 +1042,6 @@
 0.0.0.0 dhfs-ph.heytapimage.com
 0.0.0.0 dhfs-th.oppomobile.com
 0.0.0.0 dhfs-vn.oppomobile.com
-0.0.0.0 dhfsf.oppomobile.com
 0.0.0.0 diagassets.apple.com
 0.0.0.0 diagassets.g.aaplimg.com
 0.0.0.0 diagmon-policy.samsungdm.com
@@ -1542,6 +1542,8 @@
 0.0.0.0 in-protect-dev.sec.intl.miui.com
 0.0.0.0 in-prt-stsdk.vivoglobal.com
 0.0.0.0 in-rt-stsdk.vivoglobal.com
+0.0.0.0 in-st-exappupgrade.vivoglobal.com
+0.0.0.0 in-stsdk.vivoglobal.com
 0.0.0.0 in-third-appstore.vivoglobal.com
 0.0.0.0 in-timesync.vivoglobal.com
 0.0.0.0 in-vcode-api.vivoglobal.com
@@ -1650,7 +1652,6 @@
 0.0.0.0 lng.xiaohongshu.com
 0.0.0.0 loadus.exelator.com
 0.0.0.0 localytics.com
-0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 location-i18n.tiktokv.com
 0.0.0.0 location-ie.tiktokv.eu
 0.0.0.0 location-sg.tiktokv.com
@@ -2629,6 +2630,7 @@
 0.0.0.0 rtlog16-platform-useast5.us.tiktokv.com
 0.0.0.0 rtlog16-tmp-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog17-normal-alisg.tiktokv.com
+0.0.0.0 rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 rtlog17-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog17-normal-useast2a.tiktokv.com
 0.0.0.0 rtlog17-normal.tiktokv.com
@@ -2710,7 +2712,6 @@
 0.0.0.0 ru-prt-stsdk.vivoglobal.com
 0.0.0.0 ru-register.xmpush.global.xiaomi.com
 0.0.0.0 ru-romsp-unifyconfig.vivoglobal.com
-0.0.0.0 ru-rt-stsdk.vivoglobal.com
 0.0.0.0 ru-st-exappupgrade.vivoglobal.com
 0.0.0.0 ru-st-sl.vivoglobal.com
 0.0.0.0 ru-stsdk.vivoglobal.com
@@ -3316,7 +3317,6 @@
 0.0.0.0 ureca.samsungapps.com
 0.0.0.0 us-east-1.paa-reporting-advertising.amazon
 0.0.0.0 us-events.api.iheart.com
-0.0.0.0 us-report.gras.samsungdm.com
 0.0.0.0 us-tracking.nextdoor.com
 0.0.0.0 us.ekatox.com
 0.0.0.0 us.tv.global.mi.com

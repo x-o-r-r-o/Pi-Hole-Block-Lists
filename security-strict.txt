@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-04 04:16 UTC
-# Entries: 3461
+# Last modified: 2026-12-05 11:56 UTC
+# Entries: 3443
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -217,7 +217,6 @@
 9down.com
 9gb.de
 9k.com
-9vpsta1.com
 a-loch.de
 a.gp
 a0001.net
@@ -289,6 +288,7 @@ am-geilsten.de
 am-strand.de
 amarillozoo.com
 americanunfinished.com
+amsprich.com
 amurt.org.uk
 amz.run
 an-erster-stelle.de
@@ -332,7 +332,6 @@ asianfreshproduce.com
 ask2ask.com
 asocks.com
 aspiregroup.org
-asset-cdn.dev
 astrabus.ru
 astraltech.org
 asuscomm.com
@@ -410,7 +409,6 @@ bg.gp
 bgdsupport.com
 bget.ru
 bhms.com
-bidiurl.com
 bigbluezoo.com
 bigheadhosting.net
 bilder.lc
@@ -707,7 +705,6 @@ comexe.cn
 comexe.net
 community.lc
 community24.eu
-compact.link
 company.site
 compress.to
 compuinter.com
@@ -751,7 +748,6 @@ ct8.pl
 ctempurl.com
 cuesinc.com
 cupddns.net
-curryfielddistribution.com
 custom-gaming.net
 cut.vin
 cutedrive.com
@@ -1408,7 +1404,6 @@ fun.gg
 fun.pe
 fun5.de
 fw.bz
-fwb4me.us
 fwh.is
 fxnxs.com
 g2url.com
@@ -1678,7 +1673,6 @@ imblog.in
 imdo.co
 imexsac.com
 imprendum.com
-imrobpolit.pro
 imshop.in
 imspace.in
 imtodo.cn
@@ -2029,7 +2023,6 @@ ljack.com
 llink.to
 lmy.de
 lnk.do
-lnk.ink
 lnkz.at
 loadteam.com
 loca.lt
@@ -2165,7 +2158,6 @@ moonangel.com
 mooo.com
 mooo.info
 morganisageek.org
-moy.kr
 mp3.cr
 mrbasic.com
 mrbonus.com
@@ -2330,7 +2322,6 @@ netz.tl
 nevalain.ru
 newmail.ru
 nexgenelectricct.com
-nexmicrosystems.com
 nflfan.org
 nftstorage.link
 ngrok-free.app
@@ -2338,6 +2329,7 @@ ngrok-free.dev
 nhlfan.net
 nicepage.io
 nichesite.org
+nikoha.shop
 ninth.biz
 nip.io
 nl.gp
@@ -2405,7 +2397,6 @@ nufszone.com
 nx.tc
 nyc.mn
 o-f.com
-o-link.top
 o-r.kr
 o.gp
 ocry.com
@@ -2481,9 +2472,7 @@ orgsites.com
 orhebe.com
 orleto.com
 orskkino.ru
-os.md
 otzo.com
-oundhertobeconsist.org
 ourhobby.com
 over-blog.com
 own-free-website.com
@@ -2734,7 +2723,6 @@ sa.gp
 safira.com.my
 sandmeiers.ch
 sannon-stamm.com
-santuy.me
 saves-the-whales.com
 sc.link
 scay.net
@@ -2887,7 +2875,6 @@ sms.cr
 smsu.io
 snap2.info
 sne.jp
-snifferip.com
 soccerstreamingvpn.com
 social-networking.me
 socialadhesion.com
@@ -2981,7 +2968,6 @@ synoserver.com
 sysadminetworks.com
 system-ns.com
 system-ns.net
-systemsecurenow.icu
 systes.net
 sytes.net
 t.gp
@@ -3144,7 +3130,6 @@ unibutton.com
 unitedhardwood.com
 universalonline.com
 unknownproxies.com
-unl.one
 unusualperson.com
 updatecache.net
 uploadbox.com
@@ -3163,7 +3148,6 @@ url.usacomment.com
 url1.io
 urlaub.lc
 urle.me
-urlto.me
 urlyte.com
 urown.cloud
 us.ci
@@ -3248,7 +3232,6 @@ vr.lt
 vuzelia.com
 vxe6.net
 vz.lc
-w0of-woof.com
 w3s.link
 w3spaces.com
 wakingmoon.com
@@ -3268,7 +3251,6 @@ wapka.top
 wapka.website
 wapsite.me
 warzonedns.com
-wavesnetwork.dev
 wboxddns.com
 web-chat.eu
 web-clan.de
