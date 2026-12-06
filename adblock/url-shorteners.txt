@@ -3,8 +3,8 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-05 11:56 UTC
-! Entries: 9565
+! Last modified: 2026-12-06 11:53 UTC
+! Entries: 9570
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -2462,6 +2462,7 @@
 ||faceboook-app.com^
 ||fal.cn^
 ||fam.ag^
+||famousurl.com^
 ||famu.cc^
 ||fandan.co^
 ||fandom.link^
@@ -2614,6 +2615,7 @@
 ||forr.com^
 ||forsakenx.live^
 ||fortheinfo.net^
+||fortunium.xyz^
 ||fossibot.pro^
 ||found.ee^
 ||fourshort.com^
@@ -6072,6 +6074,7 @@
 ||qrlinky.app^
 ||qrlit.com^
 ||qrlnk.co.uk^
+||qrly.io^
 ||qrly.uk^
 ||qrme.be^
 ||qrmee.ru^
@@ -6159,6 +6162,7 @@
 ||rallytxt.com^
 ||rantenah.com^
 ||ranvz.co^
+||rapidsend.cfd^
 ||rapurl.com^
 ||ratemyqr.com^
 ||raullozano.net^
@@ -6384,7 +6388,6 @@
 ||rss.care^
 ||rsshort.com^
 ||rstr.me^
-||rsurl.site^
 ||rt.se^
 ||rtc.la^
 ||rtfo.site^
@@ -6555,7 +6558,6 @@
 ||sc.link^
 ||sc.mp^
 ||sc.org^
-||sc.ts460.com^
 ||sc1o.com^
 ||scalboostclub.com^
 ||scalelink.fr^
@@ -6743,6 +6745,7 @@
 ||short-link.me^
 ||short-link.net^
 ||short-ly.co^
+||short-me.me^
 ||short-url.co^
 ||short-url.link^
 ||short-url.org^
@@ -7319,6 +7322,7 @@
 ||snip.ng^
 ||snipi.io^
 ||snipify.net^
+||snipio.co^
 ||snipitx.com^
 ||sniplify.me^
 ||sniplink.co^
@@ -7422,6 +7426,7 @@
 ||squ.re^
 ||squadgen.com^
 ||squarejawmedia.com^
+||squeez.org^
 ||squeezelinks.com^
 ||squid.us^
 ||sqzr.cz^
@@ -8028,6 +8033,7 @@
 ||topfiften.com^
 ||topkale.me^
 ||toplistt.com^
+||topsubcvelens.life^
 ||topt.al^
 ||topurl.cc^
 ||tori.top^
@@ -8513,7 +8519,6 @@
 ||urlbit.io^
 ||urlbit.online^
 ||urlbit.pro^
-||urlbox.cc^
 ||urlbrief.com^
 ||urlbutter.link^
 ||urlc.net^

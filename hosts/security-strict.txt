@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-05 11:56 UTC
-# Entries: 3443
+# Last modified: 2026-12-06 11:53 UTC
+# Entries: 3464
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -217,6 +217,7 @@
 0.0.0.0 9down.com
 0.0.0.0 9gb.de
 0.0.0.0 9k.com
+0.0.0.0 9vpsta1.com
 0.0.0.0 a-loch.de
 0.0.0.0 a.gp
 0.0.0.0 a0001.net
@@ -315,7 +316,6 @@
 0.0.0.0 ar.gp
 0.0.0.0 arcadepages.com
 0.0.0.0 architecturevogue.com
-0.0.0.0 arenaceballos.com
 0.0.0.0 aressco.tv
 0.0.0.0 arquivirtual.com
 0.0.0.0 arrangiert.de
@@ -332,6 +332,7 @@
 0.0.0.0 ask2ask.com
 0.0.0.0 asocks.com
 0.0.0.0 aspiregroup.org
+0.0.0.0 asset-cdn.dev
 0.0.0.0 astrabus.ru
 0.0.0.0 astraltech.org
 0.0.0.0 asuscomm.com
@@ -409,6 +410,7 @@
 0.0.0.0 bgdsupport.com
 0.0.0.0 bget.ru
 0.0.0.0 bhms.com
+0.0.0.0 bidiurl.com
 0.0.0.0 bigbluezoo.com
 0.0.0.0 bigheadhosting.net
 0.0.0.0 bilder.lc
@@ -705,6 +707,7 @@
 0.0.0.0 comexe.net
 0.0.0.0 community.lc
 0.0.0.0 community24.eu
+0.0.0.0 compact.link
 0.0.0.0 company.site
 0.0.0.0 compress.to
 0.0.0.0 compuinter.com
@@ -748,6 +751,7 @@
 0.0.0.0 ctempurl.com
 0.0.0.0 cuesinc.com
 0.0.0.0 cupddns.net
+0.0.0.0 curryfielddistribution.com
 0.0.0.0 custom-gaming.net
 0.0.0.0 cut.vin
 0.0.0.0 cutedrive.com
@@ -965,6 +969,7 @@
 0.0.0.0 duia.ro
 0.0.0.0 duia.us
 0.0.0.0 duiadns.net
+0.0.0.0 dumb1.com
 0.0.0.0 dvd.lc
 0.0.0.0 dvr-ddns.com
 0.0.0.0 dvrcam.info
@@ -1404,9 +1409,11 @@
 0.0.0.0 fun.pe
 0.0.0.0 fun5.de
 0.0.0.0 fw.bz
+0.0.0.0 fwb4me.us
 0.0.0.0 fwh.is
 0.0.0.0 fxnxs.com
 0.0.0.0 g2url.com
+0.0.0.0 gajukogyxywahu.com
 0.0.0.0 gakken.shop
 0.0.0.0 galeon.com
 0.0.0.0 galleonvpn.com
@@ -1673,6 +1680,7 @@
 0.0.0.0 imdo.co
 0.0.0.0 imexsac.com
 0.0.0.0 imprendum.com
+0.0.0.0 imrobpolit.pro
 0.0.0.0 imshop.in
 0.0.0.0 imspace.in
 0.0.0.0 imtodo.cn
@@ -2023,6 +2031,7 @@
 0.0.0.0 llink.to
 0.0.0.0 lmy.de
 0.0.0.0 lnk.do
+0.0.0.0 lnk.ink
 0.0.0.0 lnkz.at
 0.0.0.0 loadteam.com
 0.0.0.0 loca.lt
@@ -2158,6 +2167,7 @@
 0.0.0.0 mooo.com
 0.0.0.0 mooo.info
 0.0.0.0 morganisageek.org
+0.0.0.0 moy.kr
 0.0.0.0 mp3.cr
 0.0.0.0 mrbasic.com
 0.0.0.0 mrbonus.com
@@ -2397,6 +2407,7 @@
 0.0.0.0 nx.tc
 0.0.0.0 nyc.mn
 0.0.0.0 o-f.com
+0.0.0.0 o-link.top
 0.0.0.0 o-r.kr
 0.0.0.0 o.gp
 0.0.0.0 ocry.com
@@ -2473,6 +2484,7 @@
 0.0.0.0 orleto.com
 0.0.0.0 orskkino.ru
 0.0.0.0 otzo.com
+0.0.0.0 oundhertobeconsist.org
 0.0.0.0 ourhobby.com
 0.0.0.0 over-blog.com
 0.0.0.0 own-free-website.com
@@ -2723,6 +2735,7 @@
 0.0.0.0 safira.com.my
 0.0.0.0 sandmeiers.ch
 0.0.0.0 sannon-stamm.com
+0.0.0.0 santuy.me
 0.0.0.0 saves-the-whales.com
 0.0.0.0 sc.link
 0.0.0.0 scay.net
@@ -2875,6 +2888,7 @@
 0.0.0.0 smsu.io
 0.0.0.0 snap2.info
 0.0.0.0 sne.jp
+0.0.0.0 snifferip.com
 0.0.0.0 soccerstreamingvpn.com
 0.0.0.0 social-networking.me
 0.0.0.0 socialadhesion.com
@@ -2928,6 +2942,7 @@
 0.0.0.0 stfu-kthx.net
 0.0.0.0 stocktester.ru
 0.0.0.0 storacha.link
+0.0.0.0 stormhoster.com
 0.0.0.0 stormloader.com
 0.0.0.0 stormpages.com
 0.0.0.0 stoupin.ru
@@ -2968,6 +2983,7 @@
 0.0.0.0 sysadminetworks.com
 0.0.0.0 system-ns.com
 0.0.0.0 system-ns.net
+0.0.0.0 systemsecurenow.icu
 0.0.0.0 systes.net
 0.0.0.0 sytes.net
 0.0.0.0 t.gp
@@ -3054,6 +3070,7 @@
 0.0.0.0 tpddns.cn
 0.0.0.0 tplinkdns.com
 0.0.0.0 tr.gp
+0.0.0.0 trackfinanceworld.com
 0.0.0.0 traeumtgerade.de
 0.0.0.0 traffmonetizer.com
 0.0.0.0 trailsendlodge.org
@@ -3130,6 +3147,7 @@
 0.0.0.0 unitedhardwood.com
 0.0.0.0 universalonline.com
 0.0.0.0 unknownproxies.com
+0.0.0.0 unl.one
 0.0.0.0 unusualperson.com
 0.0.0.0 updatecache.net
 0.0.0.0 uploadbox.com
@@ -3148,6 +3166,7 @@
 0.0.0.0 url1.io
 0.0.0.0 urlaub.lc
 0.0.0.0 urle.me
+0.0.0.0 urlto.me
 0.0.0.0 urlyte.com
 0.0.0.0 urown.cloud
 0.0.0.0 us.ci
@@ -3232,6 +3251,7 @@
 0.0.0.0 vuzelia.com
 0.0.0.0 vxe6.net
 0.0.0.0 vz.lc
+0.0.0.0 w0of-woof.com
 0.0.0.0 w3s.link
 0.0.0.0 w3spaces.com
 0.0.0.0 wakingmoon.com
@@ -3341,6 +3361,7 @@
 0.0.0.0 www1.biz
 0.0.0.0 www4.me
 0.0.0.0 wwwhost.biz
+0.0.0.0 wwwhost.us
 0.0.0.0 wy5532.com
 0.0.0.0 x.gp
 0.0.0.0 x10.bz

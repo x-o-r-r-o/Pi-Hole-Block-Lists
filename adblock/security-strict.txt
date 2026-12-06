@@ -3,8 +3,8 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-05 11:56 UTC
-! Entries: 3680
+! Last modified: 2026-12-06 11:53 UTC
+! Entries: 3698
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -1298,6 +1298,7 @@
 ||9down.com^
 ||9gb.de^
 ||9k.com^
+||9vpsta1.com^
 ||a-loch.de^
 ||a.gp^
 ||a0001.net^
@@ -1395,7 +1396,6 @@
 ||ar.gp^
 ||arcadepages.com^
 ||architecturevogue.com^
-||arenaceballos.com^
 ||aressco.tv^
 ||arquivirtual.com^
 ||arrangiert.de^
@@ -1411,6 +1411,7 @@
 ||ask2ask.com^
 ||asocks.com^
 ||aspiregroup.org^
+||asset-cdn.dev^
 ||astrabus.ru^
 ||astraltech.org^
 ||asuscomm.com^
@@ -1487,6 +1488,7 @@
 ||bgdsupport.com^
 ||bget.ru^
 ||bhms.com^
+||bidiurl.com^
 ||bigbluezoo.com^
 ||bigheadhosting.net^
 ||bilder.lc^
@@ -1764,6 +1766,7 @@
 ||comexe.net^
 ||community.lc^
 ||community24.eu^
+||compact.link^
 ||compress.to^
 ||compuinter.com^
 ||computersforpeace.net^
@@ -1804,6 +1807,7 @@
 ||ctempurl.com^
 ||cuesinc.com^
 ||cupddns.net^
+||curryfielddistribution.com^
 ||custom-gaming.net^
 ||cutedrive.com^
 ||cw03.ru^
@@ -2006,6 +2010,7 @@
 ||duia.ro^
 ||duia.us^
 ||duiadns.net^
+||dumb1.com^
 ||dvd.lc^
 ||dvr-ddns.com^
 ||dvrcam.info^
@@ -2420,9 +2425,11 @@
 ||fun.pe^
 ||fun5.de^
 ||fw.bz^
+||fwb4me.us^
 ||fwh.is^
 ||fxnxs.com^
 ||g2url.com^
+||gajukogyxywahu.com^
 ||galeon.com^
 ||galleonvpn.com^
 ||gally.jp^
@@ -2673,6 +2680,7 @@
 ||imdo.co^
 ||imexsac.com^
 ||imprendum.com^
+||imrobpolit.pro^
 ||imshop.in^
 ||imspace.in^
 ||imtodo.cn^
@@ -3137,6 +3145,7 @@
 ||mooo.com^
 ||mooo.info^
 ||morganisageek.org^
+||moy.kr^
 ||mp3.cr^
 ||mrbasic.com^
 ||mrbonus.com^
@@ -3424,6 +3433,7 @@
 ||orleto.com^
 ||orskkino.ru^
 ||otzo.com^
+||oundhertobeconsist.org^
 ||ourhobby.com^
 ||over-blog.com^
 ||own-free-website.com^
@@ -3664,6 +3674,7 @@
 ||safira.com.my^
 ||sandmeiers.ch^
 ||sannon-stamm.com^
+||santuy.me^
 ||saves-the-whales.com^
 ||sc.link^
 ||scay.net^
@@ -3807,6 +3818,7 @@
 ||smsu.io^
 ||snap2.info^
 ||sne.jp^
+||snifferip.com^
 ||soccerstreamingvpn.com^
 ||social-networking.me^
 ||socialadhesion.com^
@@ -3857,6 +3869,7 @@
 ||stfu-kthx.net^
 ||stocktester.ru^
 ||storacha.link^
+||stormhoster.com^
 ||stormloader.com^
 ||stormpages.com^
 ||stoupin.ru^
@@ -3973,6 +3986,7 @@
 ||tpddns.cn^
 ||tplinkdns.com^
 ||tr.gp^
+||trackfinanceworld.com^
 ||traeumtgerade.de^
 ||traffmonetizer.com^
 ||trailsendlodge.org^
@@ -4046,6 +4060,7 @@
 ||unitedhardwood.com^
 ||universalonline.com^
 ||unknownproxies.com^
+||unl.one^
 ||unusualperson.com^
 ||updatecache.net^
 ||uploadbox.com^
@@ -4063,6 +4078,7 @@
 ||url1.io^
 ||urlaub.lc^
 ||urle.me^
+||urlto.me^
 ||urlyte.com^
 ||urown.cloud^
 ||us.ci^
@@ -4141,6 +4157,7 @@
 ||vuzelia.com^
 ||vxe6.net^
 ||vz.lc^
+||w0of-woof.com^
 ||w3s.link^
 ||w3spaces.com^
 ||wakingmoon.com^
@@ -4237,6 +4254,7 @@
 ||wuaze.com^
 ||ww4.us^
 ||www4.me^
+||wwwhost.us^
 ||wy5532.com^
 ||x.gp^
 ||x10.bz^
