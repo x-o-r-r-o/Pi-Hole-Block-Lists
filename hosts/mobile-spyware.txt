@@ -2,8 +2,8 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-05 11:56 UTC
-# Entries: 3448
+# Last modified: 2026-12-07 14:07 UTC
+# Entries: 3450
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -613,6 +613,7 @@
 0.0.0.0 be.tv.global.mi.com
 0.0.0.0 beacon-api.aliyuncs.com
 0.0.0.0 beacon.carfax.com
+0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.qq.com
 0.0.0.0 beacon.shazam.com
 0.0.0.0 beacon.ztgame.com
@@ -1948,6 +1949,7 @@
 0.0.0.0 maliva-mcs.capcutapi.com
 0.0.0.0 mantual.pandora.xiaomi.com
 0.0.0.0 marketing.services.apple
+0.0.0.0 matk.temu.com
 0.0.0.0 matomo.podslink.net
 0.0.0.0 matomo.samsungsdibs.at
 0.0.0.0 mazu.sec.miui.com

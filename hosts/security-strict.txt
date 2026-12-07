@@ -2,7 +2,7 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-06 11:53 UTC
+# Last modified: 2026-12-07 14:07 UTC
 # Entries: 3464
 #
 # Built from these sources (see their licenses):
@@ -1467,6 +1467,7 @@
 0.0.0.0 goldcrestcc.com
 0.0.0.0 golffan.us
 0.0.0.0 gomix.me
+0.0.0.0 googletagmanagers.com
 0.0.0.0 got-game.org
 0.0.0.0 gotdns.ch
 0.0.0.0 gotdns.com
@@ -1961,7 +1962,6 @@
 0.0.0.0 kulichki.net
 0.0.0.0 kulichki.ru
 0.0.0.0 kurzschliessen.de
-0.0.0.0 kvrddns.com
 0.0.0.0 kyrgyzstan.kg
 0.0.0.0 kz.gp
 0.0.0.0 l.gp

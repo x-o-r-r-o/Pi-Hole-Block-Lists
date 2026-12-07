@@ -3,8 +3,8 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-06 11:53 UTC
-! Entries: 9570
+! Last modified: 2026-12-07 14:07 UTC
+! Entries: 9573
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -1295,7 +1295,6 @@
 ||bridg.ee^
 ||bridge.dev^
 ||brief.ly^
-||briefen.me^
 ||brightestbeginning.me^
 ||brightsci.io^
 ||briidge.life^
@@ -1541,6 +1540,7 @@
 ||chogoon.com^
 ||chooze.me^
 ||chop.ad^
+||choply.co^
 ||chopurl.io^
 ||chort.me^
 ||chts.tw^
@@ -2539,7 +2539,6 @@
 ||fiuhkt.com^
 ||fixi.me^
 ||fiy.no^
-||fjr24.com^
 ||fkjp.5ab.xyz^
 ||fl-y.com^
 ||flameurl.com^
@@ -3345,6 +3344,7 @@
 ||icanhaz.com^
 ||ice.bio^
 ||ice.bz^
+||ice.lol^
 ||ichini.me^
 ||icit.fr^
 ||ick.li^
@@ -3426,6 +3426,7 @@
 ||indeedhi.re^
 ||indexure.com^
 ||inds.me^
+||induknaga.xyz^
 ||indvix.com^
 ||indy.st^
 ||inf.money^
@@ -6037,6 +6038,7 @@
 ||qraus.com^
 ||qrb.us^
 ||qrbee.net^
+||qrbiolink.com^
 ||qrcaard.com^
 ||qrcc.io^
 ||qrcc.me^
@@ -6130,6 +6132,7 @@
 ||qxp.cz^
 ||qxp.sk^
 ||qzr2.com^
+||qzxva.com^
 ||r-7.co^
 ||r.babscon.com^
 ||r.bioinfweb.info^
@@ -6392,6 +6395,7 @@
 ||rtc.la^
 ||rtfo.site^
 ||rtk.tools^
+||rtr.sh^
 ||rtube.nl^
 ||rtvote.com^
 ||rtxt.co^
@@ -6745,7 +6749,6 @@
 ||short-link.me^
 ||short-link.net^
 ||short-ly.co^
-||short-me.me^
 ||short-url.co^
 ||short-url.link^
 ||short-url.org^
@@ -7334,6 +7337,7 @@
 ||snipqr.com^
 ||snipr.com^
 ||snipurl.com^
+||snipurl.me^
 ||snipurl.net^
 ||snipy.co^
 ||snipzr.com^
@@ -8156,7 +8160,6 @@
 ||tt.gt^
 ||tt.vg^
 ||ttad.me^
-||ttbad.com^
 ||ttc.is^
 ||ttcclear.io^
 ||ttco.io^

@@ -2,8 +2,8 @@
 # Description: Roblox, Fortnite/Epic, Free Fire, PUBG/BGMI, Minecraft, Steam, Xbox, PlayStation, Nintendo, EA, Riot (League, Valorant), Battle.net, Ubisoft, Call of Duty, Clash of Clans, Mobile Legends, Genshin Impact, Candy Crush, Among Us.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-30 14:19 UTC
-# Entries: 23857
+# Last modified: 2026-12-07 14:07 UTC
+# Entries: 23773
 #
 # Built from these sources (see their licenses):
 #   - Gaming platform servers (researched app domains + Certificate Transparency discovery): https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists/blob/master/apps/gaming-platforms.json
@@ -572,11 +572,11 @@ account.riotgames.com
 account.sonyentertainmentnetwork.com
 account.sp-int.ac.playstation.net
 account.sp-int.playstation.com
-account.staging.battle.net
 account.test.garena.com
 account.ubisoft.com
 account.xbox.com
 accountmt.mobilelegends.com
+accountmt.moonton.com
 accountmtapi.mobilelegends.com
 accountportal.nintendo.net
 accounts-2.ears.lt.ea.com
@@ -1141,6 +1141,7 @@ agui.battle.net
 agw.hoyoverse.com
 agw.mihoyo.com
 ai-engine.mihoyo.com
+ai-lab.moonton.com
 ai.activision.com
 ai.ff.garena.com
 aifellowship.krafton.com
@@ -1165,7 +1166,6 @@ akm.wefly.outweb.moonton.com
 aks-geneva-int.mojang.com
 alb-forum-content.supercell.com
 alb-test.lcu.ru.leagueoflegends.com
-alert.battle.net
 alertmanager-dev-groudon.data.activision.com
 alertmanager-infradev.kube.activision.com
 alerts.xbox.com
@@ -1181,6 +1181,7 @@ ali-apis.krafton.com
 ali-test-web.krafton.com
 ali-test.krafton.com
 ali.krafton.com
+ali.mygame.moonton.com
 alicebargains.aov.garena.com
 alicethemadness.ea.com
 alienshooting.contra.garena.com
@@ -1257,11 +1258,8 @@ amrl.leagueoflegends.com
 ams-backup.prod1.amer.cros.wr.pvp.net
 ams.cros.wr.pvp.net
 ams.vpn.riotgames.com
-ams1-rabbitmq-local.euw4.warcraftrts.battle.net
 ams1a-rabbitmq-local.euw4.warcraftrts.battle.net
-ams1a-w3-rclient-vip.euw4.warcraftrts.battle.net
 ams1b-rabbitmq-local.euw4.warcraftrts.battle.net
-ams1b-w3-rclient-vip.euw4.warcraftrts.battle.net
 ams1collector.rtp.service.riotgames.com
 ams1opmoncollector.rtp.service.riotgames.com
 ams1zabbix.service.riotgames.com
@@ -1306,7 +1304,6 @@ android.apm.row.cros.wr.pvp.net
 android.bugly.prod01.amer.cros.wr.pvp.net
 android.bugly.wr.pvp.net
 android.sgp.bugly.cros.wr.pvp.net
-ane3.warcraftrts.battle.net
 angela.rdxedge.sgp.pvp.net
 angelparty.ind.freefiremobile.com
 angelparty.sea.freefiremobile.com
@@ -1426,7 +1423,6 @@ apac-mi.ea.com
 apac-storm.ubi.com
 apac-webapp.ea.com
 apac-webconf.ea.com
-apac.battle.net
 apac.cdn.blizzard.com
 apac.staging.nonprod.id.supercell.com
 apac.testing.nonprod.id.supercell.com
@@ -1916,7 +1912,6 @@ api.summonfortune.aov.garena.com
 api.supercell.com
 api.support.kr.riotgames.com
 api.switchgacha.ff.garena.com
-api.tact.battle.net
 api.takeoutidol.aov.garena.com
 api.takeoutidol2.aov.garena.com
 api.tasksystem.datamore.as.pre.row.cros.wr.pvp.net
@@ -2387,7 +2382,6 @@ asia.profile.blizzard.com
 asia.publish.rms.si.riotgames.com
 asia.qassist.mng.nintendo.net
 asia.servertools.mihoyo.com
-asia.shop.battle.net
 asia.shop.blizzard.com
 asia.support.blizzard.com
 asia.tas.riotgames.com
@@ -3290,7 +3284,6 @@ blink.gear.blizzard.com
 blizzard.cn
 blizzard.com
 blizzardgames.cn
-blizzdist.cdn.battle.net
 blizznet.blizzard.com
 blog-ambassadors.xbox.com
 blog.activision.com
@@ -3328,10 +3321,6 @@ blogstest.playstation.com
 blossomblast.help.king.com
 blox.com
 bloxcon.roblox.com
-blue-alb.eust.version.battle.net
-blue-alb.krst.version.battle.net
-blue-alb.usprod.version.battle.net
-blue-alb.usst.version.battle.net
 blue-canary.xboxservices.com
 blue-eus.xboxservices.com
 blue-sea.xboxservices.com
@@ -3472,14 +3461,6 @@ broker.pandora.eu.pre.row.cros.wr.pvp.net
 broker.pandora.na.pre.amer.cros.wr.pvp.net
 bronze-staging.xboxservices.com
 bronze.xboxservices.com
-bsap-dev-us.battle.net
-bsap-prod-eu.battle.net
-bsap-prod-kr.battle.net
-bsap-prod-us.battle.net
-bsap-qa-eu.battle.net
-bsap-qa-kr.battle.net
-bsap-qa-us.battle.net
-bsap.battle.net
 bsi5ov0zdq.rdxedge.sgp.pvp.net
 bsn-public.integration.nucleus.ea.com
 bsr-listener.globalqa.aws-usw2-dev.dev-blue.rc.pvp.net
@@ -4005,6 +3986,7 @@ camera-adaptor.support.playstation.com
 campaign.ea.com
 campaigntool.ea.com
 campus.king.com
+campus.moonton.com
 canary-admin-api-dev-final-preview.znba.srv.nintendo.net
 canary-admin-api-dev-general-preview.znba.srv.nintendo.net
 canary-admin-api-dev-restricted-preview.znba.srv.nintendo.net
@@ -4870,13 +4852,10 @@ cn-api-ubiservices.ubi.com
 cn-mall-staging.supercell.com
 cn-mall.supercell.com
 cn-north-1-storm.ubi.com
-cn-ptr.actual.battle.net
 cn-public-ubiservices.ubi.com
 cn-public-ws-ubiservices.ubi.com
 cn-r6-dev.aws.r6.ubi.com
 cn-r6-live.aws.r6.ubi.com
-cn-test.actual.battle.net
-cn.actual.battle.net
 cn.aws-console.supercell.com
 cn.battle.net
 cn.blizzard.com
@@ -4891,7 +4870,6 @@ cn.moonton.com
 cn.news.blizzard.com
 cn.ol.epicgames.com
 cn.test.azuregaming.xboxlive.com
-cn.version.battle.net
 cna01.eqx-sjc.ea.com
 cna02.eqx-nrt.ea.com
 cnbisl-expe001-2.blizzard.com
@@ -5363,7 +5341,6 @@ crest.ea.com
 crete.ind.freefiremobile.com
 crete.sea.freefiremobile.com
 crete.us.freefiremobile.com
-cribl.battle.net
 crimson-canary.xboxservices.com
 crimson-staging.xboxservices.com
 crimson.xboxservices.com
@@ -5803,7 +5780,6 @@ deckgen.valvesoftware.com
 dedf.dev.use1a.on.epicgames.com
 deep.tools.ce.playstation.net
 deeplink.garena.com
-default-alb.dev.version.battle.net
 dege.qstv.on.epicgames.com
 degreeofcomp.speed.garena.com
 delegation-ubiservices.dsproxy.ubi.com
@@ -5876,11 +5852,13 @@ dev-09.uat.dev.turing.ubi.com
 dev-9040f5c0.auger.minecraft.net
 dev-activity.cpo.noa.nintendo.com
 dev-adminconnect.ubiservices.ubi.com
+dev-akakuro.moonton.com
 dev-alpha-staging.battle.net
 dev-alpha.battle.net
 dev-altdevforum.roblox.com
 dev-ambassadors.spro.xbox.com
 dev-amblyosight.ubisoft.com
+dev-api-mladventure.moonton.com
 dev-api.portal.platform.riotgames.com
 dev-backstage.ihs.demonware.net
 dev-builds.inbox-v4-dev.supercell.com
@@ -6013,6 +5991,8 @@ dev-kr-t9-zombies-match.kube.activision.com
 dev-kr-wz-match-finisher.kube.activision.com
 dev-kr-wz-match.kube.activision.com
 dev-leaderboard-service.kube.activision.com
+dev-manage-mladventure.moonton.com
+dev-manageapi-mladventure.moonton.com
 dev-mas.x.origin.com
 dev-media-www.easports.spark.ea.com
 dev-mem-ts-bookkeeper.kube.activision.com
@@ -6056,6 +6036,7 @@ dev-strs.xboxlive.com
 dev-strsxhome.xboxlive.com
 dev-taco-backend.kube.activision.com
 dev-taco-frontend.kube.activision.com
+dev-tc-mladventure.moonton.com
 dev-tc-rewardprogram.ubi.com
 dev-tc2-rewardprogram.ubi.com
 dev-telescope-api.infra-ext.activision.com
@@ -6074,6 +6055,7 @@ dev-ubiservices.data.ubi.com
 dev-usw2a.dev.qstv.on.epicgames.com
 dev-usw2b.dev.qstv.on.epicgames.com
 dev-websvc.wsop.xboxlive.com
+dev-www.mtmiyamarket.moonton.com
 dev.aac.activision.com
 dev.account-fraud.kr.riotgames.com
 dev.account.kr.riotgames.com
@@ -6123,7 +6105,6 @@ dev.aws.demonware.net
 dev.ax.krafton.com
 dev.azuregaming.xboxlive.com
 dev.b.pvp.net
-dev.battle.net
 dev.bcat.mng.nintendo.net
 dev.bgs.cn.battle.net
 dev.blog.br.playstation.com
@@ -6160,7 +6141,6 @@ dev.dev.vanguard.ubi.com
 dev.devcon.riotgames.com
 dev.dirtybits.api.origin.com
 dev.dirtybits.dm.origin.com
-dev.distribution.battle.net
 dev.dl.playstation.net
 dev.dna.ubi.com
 dev.dsops.activision.com
@@ -6353,6 +6333,7 @@ developertokenservice-canary.xboxservices.com
 developertokenservice-staging.xboxservices.com
 developertokenservice.xboxservices.com
 devforum.roblox.com
+devforward-eu.tgame.moonton.com
 devhostx.sandbox.argta.srv.nintendo.net
 devhostx.td1.argta.srv.nintendo.net
 device-origin.auth.dnet.xboxlive.com
@@ -6872,7 +6853,6 @@ early.origin.access.cms.origin.com
 ears-coverity.rws.ad.ea.com
 ears-p4swarm-eaos.rws.ad.ea.com
 earsvpn.ea.com
-earth.battle.net
 earth.minecraft.net
 eas.activision.com
 easo.alpha.ea.com
@@ -7383,11 +7363,9 @@ eu.account.riotgames.com
 eu.actual.battle.net
 eu.ad.ea.com
 eu.api.account.riotgames.com
-eu.api.battle.net
 eu.app.blizzard.com
 eu.auth.riotgames.com
 eu.authenticate.riotgames.com
-eu.battle.net
 eu.blizzard.com
 eu.cdn.blizzard.com
 eu.checkout.battle.net
@@ -7416,7 +7394,6 @@ eu.profile.blizzard.com
 eu.publish.rms.si.riotgames.com
 eu.recovery.riotgames.com
 eu.shop-staging.supercell.com
-eu.shop.battle.net
 eu.shop.blizzard.com
 eu.shop.callofduty.com
 eu.shop.supercell.com
@@ -7464,9 +7441,6 @@ eune.leagueoflegends.com
 eune.ledge.leagueoflegends.com
 eune.merch.riotgames.com
 eune.store.leagueoflegends.com
-euprod-alb.active.version.battle.net
-euprod-alb.live.version.battle.net
-euprod.live.version.battle.net
 eurjs.xds.xbox.com
 europe.event.freefiremobile.com
 europe.int.gplt.cnry.platform.xbox.com
@@ -7842,7 +7816,6 @@ fdbe.dev.use1a.on.epicgames.com
 fdef.dev.use1a.on.epicgames.com
 fdm2016.lan.leagueoflegends.com
 fdm2016.las.leagueoflegends.com
-fdn.cn.battle.net
 fdp.projectspark.xboxlive.com
 fdr-oob.supercell.com
 fdrextvpn.supercell.com
@@ -8226,7 +8199,6 @@ forums-origin.xbox.com
 forums-poc1.ubisoft.com
 forums-preview.xbox.com
 forums-stage.developer.ea.com
-forums.battle.net
 forums.battlefront.starwars.ea.com
 forums.blizzard.com
 forums.cert.xbox.com
@@ -8298,7 +8270,6 @@ fr-ts-uat4.riotgames.com
 fr.playstation.com
 fra1zabbix.service.riotgames.com
 francis.installer.ega.ol.epicgames.com
-fraud.shop.battle.net
 fraudprotection.support.xbox.com
 free.origin.com
 free.store.origin.com
@@ -8746,6 +8717,7 @@ ghproxy.riotgames.com
 ghrestore.riotgames.com
 ghstage.riotgames.com
 ghtest.riotgames.com
+gift.df.moonton.com
 gift.lol.garena.com
 giftcards-qa.blizzard.com
 giftcards.blizzard.com
@@ -8792,7 +8764,6 @@ gitlabdev.activision.com
 gitlabdr.activision.com
 gitswarm.ad.ea.com
 giveaway.ff.garena.com
-gke.version.battle.net
 glhf.installer.ega.ol.epicgames.com
 global-datapipeline-dev-kb.hq-ue1.kss-acs.krafton.com
 global-datapipeline-es-dev.hq-ue1.kss-acs.krafton.com
@@ -8811,6 +8782,8 @@ global.vpn.riotgames.com
 globalpartner.aws-apse1-prod.partner1.rc.pvp.net
 globalpreprod.aws-usw2-prod.preprod.rc.pvp.net
 glsb.activision.com
+gm-an.tgame.moonton.com
+gm.mgame.moonton.com
 gmc.garena.com
 gmedia.playstation.com
 gms.moonton.com
@@ -8943,12 +8916,6 @@ graph.nintendo.com
 graph.pre.riotgames.com
 graphql.epicgames.com
 greatnessawaits.playstation.com
-green-alb.euprod.version.battle.net
-green-alb.eust.version.battle.net
-green-alb.krprod.version.battle.net
-green-alb.krst.version.battle.net
-green-alb.usprod.version.battle.net
-green-alb.usst.version.battle.net
 green.eu.version.battle.net
 green.kr.version.battle.net
 green.merch.riotgames.com
@@ -9496,6 +9463,7 @@ hub-dev.on.epicgames.com
 hub-pre.cros.wr.pvp.net
 hub.cros.wr.pvp.net
 hub.hb-mlp.mihoyo.com
+hue.bi.moonton.com
 humanorganising.org
 hurricane.ind.freefiremobile.com
 hurricane.sea.freefiremobile.com
@@ -9556,12 +9524,8 @@ icn.vpn.riotgames.com
 icn1.partner.riotgames.com
 icn1.secure.riotgames.com
 icn1.supportal.riotgames.com
-icn1a-rabbitmq-local.ane3.warcraftrts.battle.net
 icn1a-rabbitmq-local.apne3.warcraftrts.battle.net
-icn1a-w3-rclient-vip.ane3.warcraftrts.battle.net
-icn1b-rabbitmq-local.ane3.warcraftrts.battle.net
 icn1b-rabbitmq-local.apne3.warcraftrts.battle.net
-icn1b-w3-rclient-vip.ane3.warcraftrts.battle.net
 icn1zabbix.service.riotgames.com
 icn2collector.rtp.service.riotgames.com
 icn2opmoncollector.rtp.service.riotgames.com
@@ -9744,7 +9708,6 @@ infosec.on.epicgames.com
 infra-argo-workflows-staging.las.demonware.net
 infra-astro-test.infra.activision.com
 infra-astro.infra.activision.com
-infra-cfl-verify.hoyoverse.com
 infra-dev-astro.infra.activision.com
 infra-ext.activision.com
 infra-github-bot-stage-migration.kube.activision.com
@@ -10213,6 +10176,7 @@ job.bns.bk.garena.com
 job.cros.wr.pvp.net
 job.dev.amer.cros.wr.pvp.net
 job.hdl.bk.garena.com
+job.moonton.com
 job.pb.bk.garena.com
 job.pre.row.cros.wr.pvp.net
 job.prod.row.cros.wr.pvp.net
@@ -10230,6 +10194,7 @@ jobs.mojang.com
 jobs.roblox.com
 jogajunto.br.leagueoflegends.com
 jogue.br.leagueoflegends.com
+join.moonton.com
 join.ru.leagueoflegends.com
 josiah-practice-c-cb-n7305.dd1.t.npln.srv.nintendo.net
 jota.ff.garena.com
@@ -10284,6 +10249,7 @@ jsc-dev-ps4.ubi.com
 jsc-dev-xone.ubi.com
 jsc-vir-prod-ps4.ubi.com
 jsc-vir-prod-xone.ubi.com
+jsdf.moonton.com
 json-excalidraw.las.demonware.net
 jtej08khaw.rdxedge.sgp.pvp.net
 ju00xbcuct.rdxedge.sgp.pvp.net
@@ -10535,8 +10501,6 @@ kr-wz-match.kube.activision.com
 kr.a.pvp.net
 kr.account.blizzard.com
 kr.actual.battle.net
-kr.api.battle.net
-kr.battle.net
 kr.blizzard.com
 kr.cap.riotgames.com
 kr.cdn.blizzard.com
@@ -10556,7 +10520,6 @@ kr.pubg.com
 kr.riotgames.com
 kr.servertools.mihoyo.com
 kr.shop-staging.supercell.com
-kr.shop.battle.net
 kr.shop.blizzard.com
 kr.shop.supercell.com
 kr.statstones.leagueoflegends.com
@@ -10571,9 +10534,6 @@ krbisl-expe002.blizzard.com
 kronos.activision.com
 kronosprod.activision.com
 kronosv8.activision.com
-krprod-alb.active.version.battle.net
-krprod-alb.live.version.battle.net
-krprod.live.version.battle.net
 krpv.battle.net
 krpv.integration.battle.net
 krpv.staging.battle.net
@@ -10581,6 +10541,7 @@ kss-acs.krafton.com
 kube-api-inspector.kube.activision.com
 kube-bot.ubisoft.com
 kube.activision.com
+kubebot-dev.ihs.demonware.net
 kubebot.i1.kube.demonware.net
 kubebot.ihs.demonware.net
 kubernetes-dashboard.dw-internal.blue.aws.demonware.net
@@ -10741,20 +10702,10 @@ las1-global-rmq.usw4.warcraftrts.battle.net
 las1-vops-01.riotgames.com
 las1a-rabbitmq-local.ptr.warcraftrts.battle.net
 las1a-rabbitmq-local.usw4.warcraftrts.battle.net
-las1a-w3-ptr-rclient-vip.ptr.warcraftrts.battle.net
-las1a-w3-rclient-vip.usw4.warcraftrts.battle.net
 las1b-rabbitmq-local.ptr.warcraftrts.battle.net
 las1b-rabbitmq-local.usw4.warcraftrts.battle.net
-las1b-w3-ptr-rclient-vip.ptr.warcraftrts.battle.net
-las1b-w3-rclient-vip.usw4.warcraftrts.battle.net
 las1docker001.las1.tf.riotgames.com
 las1nexus001.las1.tf.riotgames.com
-las1ptr-global-rmq.ptr.warcraftrts.battle.net
-las1ptr-global-rmq.usw4.warcraftrts.battle.net
-las1ptra-rabbitmq-local.ptr.warcraftrts.battle.net
-las1ptra-rabbitmq-local.usw4.warcraftrts.battle.net
-las1ptrb-rabbitmq-local.ptr.warcraftrts.battle.net
-las1ptrb-rabbitmq-local.usw4.warcraftrts.battle.net
 las1qa.tf.riotgames.com
 las1vcenter001.riotgames.com
 las1vcenter001.tf.riotgames.com
@@ -10828,7 +10779,6 @@ lb-upc-own.ubisoft.com
 lb.sgp.pvp.net
 lb1.publisher.nintendo.com
 lbffmuseum.web.test.freefiremobile.com
-lbg-vinyl.battle.net
 lckpress.kr.riotgames.com
 lcm.garena.com
 lcu.lol.garena.com
@@ -11358,7 +11308,6 @@ loadtestjenkins.riotgames.com
 loadtestperf.minecraft.net
 lobby-ppe.xboxlive.com
 lobby.xboxlive.com
-loc.actual.battle.net
 loc.riotgames.com
 local.api.notification.kr.riotgames.com
 local.api.support.kr.riotgames.com
@@ -11367,7 +11316,6 @@ local.devcon.pvp.net
 local.fleet.ubi.com
 local.play.xbox.com
 localhost.callofduty.com
-localhost.dev.battle.net
 location.pay.riotgames.com
 loccms-api.riotgames.com
 loccms-rnd.riotgames.com
@@ -12223,6 +12171,7 @@ minecraft-education-dev.solr.aem-apps.minecraft.net
 minecraft-services.net
 minecraft.net
 minecraftservices.com
+minigame-admin.moonton.com
 minigames.clashofclans.com
 minimix-preview.xbox.com
 minimix.xbox.com
@@ -12254,6 +12203,7 @@ ml.kcloud.playstation.net
 ml.ubisoft.com
 ml21.kcloud.playstation.net
 mlapi.mobilelegends.com
+mlbbesportsmena.moonton.com
 mlbbmy.outweb.mobilelegends.com
 mlflow.sp.dbac.krafton.com
 mlp.mihoyo.com
@@ -13228,6 +13178,7 @@ openid.garena.com
 openout.mihoyo.com
 opensesame.nintendo.com
 opentelemetry.moonton.com
+opm.moonton.com
 opnf8fn5pj.rdxedge.sgp.pvp.net
 ops.data.activision.com
 ops4-heatmap.i1.kube.demonware.net
@@ -13636,7 +13587,6 @@ pastis.dev.fleet.ubi.com
 pat.tapi.nintendo.net
 patate.ecournoyer.local.fleet.ubi.com
 patate.raftman-sandbox-metrics.ubisoft.com
-patch.battle.net
 patch.contra.garena.com
 patchlines.patchsieve.globalqa.aws-usw2-dev.stage.rc.pvp.net
 patchlines.patchsieve.globalriot.aws-apse1-prod.prod.rc.pvp.net
@@ -13647,10 +13597,7 @@ pay.garena.com
 pay.igamecj.com
 pay.riotgames.com
 payadmin.garena.com
-payment-api-eu-qa.battle.net
 payment-api-integration.supercell.com
-payment-api-tw-qa.battle.net
-payment-api-us-qa.battle.net
 payment-api.supercell.com
 payment-website-pci.ol.epicgames.com
 payment.nintendo.com
@@ -14767,7 +14714,6 @@ prod.dataocean.playstation.net
 prod.demonware.net
 prod.depot.battle.net
 prod.devcon.riotgames.com
-prod.distribution.battle.net
 prod.dna.ubi.com
 prod.docsiteassets.roblox.com
 prod.dr1.lol.riotgames.com
@@ -14790,7 +14736,6 @@ prod.fra1tmnt2.riotgames.com
 prod.fuel.ddns.ea.com
 prod.gear.blizzard.com
 prod.gplt.cnry.platform.xbox.com
-prod.gryphon.battle.net
 prod.gssv.cnry.platform.xbox.com
 prod.jp1.lol.riotgames.com
 prod.kr.lol.riotgames.com
@@ -15133,7 +15078,6 @@ ptdupload2.nintendo.com
 pte.cap.riotgames.com
 pte1.cap.riotgames.com
 ptools.riotgames.com
-ptr.gryphon.battle.net
 ptr.warcraftrts.battle.net
 ptt.mihoyo.com
 puan6e1i0f.rdxedge.sgp.pvp.net
@@ -15262,9 +15206,6 @@ purchasesupport.xboxlive.com
 purchasetvod-gw-origin.xboxlive.com
 purchasetvod-gw.xboxlive.com
 purchasetvodppe-gw.xboxlive.com
-purple-alb.euprod.version.battle.net
-purple-alb.krprod.version.battle.net
-purple-alb.usprod.version.battle.net
 purple-canary.xboxservices.com
 purple-staging.xboxservices.com
 purple.xboxservices.com
@@ -16186,7 +16127,6 @@ rgpub.io
 rgw-dev.ceph.demonware.net
 rgw-prod.ceph.demonware.net
 rgw.ct.activision.com
-riftofaln.battle.net
 rightnow.lcu.ru.leagueoflegends.com
 rightnow.ru.leagueoflegends.com
 rightnow2.lcu.ru.leagueoflegends.com
@@ -16898,8 +16838,6 @@ se.king.com
 se.playstation.com
 sea-fisheye.ea.com
 sea.api.account.riotgames.com
-sea.api.battle.net
-sea.battle.net
 sea.blizzard.com
 sea.edge.rms.si.riotgames.com
 sea.ffs.si.riotgames.com
@@ -17189,11 +17127,13 @@ sg-api.mobilelegends.com
 sg-history.gpsrv.pvp.net
 sg-ledge.gpsrv.pvp.net
 sg-midesk.hoyoverse.com
+sg-odin.moonton.com
 sg-payment.cydf.hoyoverse.com
 sg-play.mobilelegends.com
 sg-r6fix.ubi.com
 sg-r6g2w.ubi.com
 sg-r6vh.ubi.com
+sg-web.mobilelegends.com
 sg.cap.riotgames.com
 sg.creatorhub.pubgmobile.com
 sg.event.freefiremobile.com
@@ -17334,7 +17274,6 @@ shooting.sea.freefiremobile.com
 shooting.us.freefiremobile.com
 shooting.web.test.freefiremobile.com
 shootout.web.test.freefiremobile.com
-shop-admin.battle.net
 shop-dev.ubi.com
 shop-lt.ubi.com
 shop-prod.ubi.com
@@ -17875,7 +17814,6 @@ splatoon.nintendo.net
 splatoon2.nintendo.net
 splunk.activision.com
 splunk.aws-ubiservices.ubi.com
-splunk.battle.net
 splunk.eadwp.ea.com
 splunk.monitoring.ea.com
 splunk.private.aws-ubiservices.ubi.com
@@ -18420,6 +18358,7 @@ starrpark.brawlstars.com
 starwars.ea.com
 stash-dev.rws.ad.ea.com
 stash.ea.com
+stat.ball.moonton.com
 static-assets-prod.epicgames.com
 static-cstore-staging.cdn.ubi.com
 static-cstore.cdn.ubi.com
@@ -18435,6 +18374,7 @@ static.a.upc.ubisoft.com
 static.blog.playstation.com
 static.blog.us.aws.playstation.com
 static.cdn.warcraft3-prod.battle.net
+static.cdn.warcraftrts.battle.net
 static.dd1.argta.srv.nintendo.net
 static.dev.a.upc.ubisoft.com
 static.developer.riotgames.com
@@ -18449,6 +18389,7 @@ static.mobilelegends.com
 static.perf.argta.srv.nintendo.net
 static.playstation.com
 static.ptr.cdn.warcraft3-prod.battle.net
+static.ptr.cdn.warcraftrts.battle.net
 static.sandbox.argta.srv.nintendo.net
 static.td1.argta.srv.nintendo.net
 static.uat.a.upc.ubisoft.com
@@ -19452,7 +19393,6 @@ taco-telemetry-prd.kube.activision.com
 taco-telemetry.kube.activision.com
 taco-world-dev.kube.activision.com
 taco.kube.activision.com
-tact-poc.cdn.battle.net
 tad-main1.a.pvp.net
 tad.sgp.pvp.net
 tags.ea.com
@@ -19649,6 +19589,7 @@ test-mctestface-dev.upn-poc.ubisoft.com
 test-mctestface.upn-poc.ubisoft.com
 test-media-www.easports.spark.ea.com
 test-nlb.serversec.mng.nintendo.net
+test-opm.moonton.com
 test-p.int.cloud.king.com
 test-prodmsdk.cros.wr.pvp.net
 test-profile.cpo.noa.nintendo.com
@@ -19763,6 +19704,7 @@ test.mhs.si.riotgames.com
 test.milktea.api.freefiremobile.com
 test.minecraft.net
 test.monolith.experiences.xboxservices.com
+test.moonton.com
 test.mysteryshop.sea.freefiremobile.com
 test.mysteryshop.us.freefiremobile.com
 test.na-admin.merch.riotgames.com
@@ -20384,8 +20326,6 @@ turquoise-weu.xboxservices.com
 turquoise-wus2.xboxservices.com
 turquoise.xboxservices.com
 tw.account.blizzard.com
-tw.api.battle.net
-tw.battle.net
 tw.blizzard.com
 tw.cap.riotgames.com
 tw.checkout.battle.net
@@ -20396,7 +20336,6 @@ tw.login.blizzard.com
 tw.merch.riotgames.com
 tw.network.freefiremobile.com
 tw.oauth.blizzard.com
-tw.shop.battle.net
 tw.shop.blizzard.com
 tw.statstones.leagueoflegends.com
 tw.support.blizzard.com
@@ -20547,10 +20486,12 @@ ufix.ubisoft.com
 ufs0.discovery.beta.steamserver.net
 ufs55.discovery.steamserver.net
 ugc.cdn.warcraft3-prod.battle.net
+ugc.cdn.warcraftrts.battle.net
 ugc.prod.ar.playvalorant.com
 ugc.prod.dub.playvalorant.com
 ugc.prod.tr.playvalorant.com
 ugc.ptr.cdn.warcraft3-prod.battle.net
+ugc.ptr.cdn.warcraftrts.battle.net
 ugc.staging.ar.playvalorant.com
 ugc.staging.dub.playvalorant.com
 ugc.staging.tr.playvalorant.com
@@ -20776,9 +20717,7 @@ us-west-2.td1.cm.bcat.srv.nintendo.net
 us.account.blizzard.com
 us.actual.battle.net
 us.api.account.riotgames.com
-us.api.battle.net
 us.app.blizzard.com
-us.battle.net
 us.blizzard.com
 us.cdn.blizzard.com
 us.checkout.battle.net
@@ -20804,7 +20743,6 @@ us.profile.blizzard.com
 us.publish.rms.si.riotgames.com
 us.rtcp.on.epicgames.com
 us.shop-staging.supercell.com
-us.shop.battle.net
 us.shop.blizzard.com
 us.shop.supercell.com
 us.staging.nonprod.id.supercell.com
@@ -20966,9 +20904,6 @@ usic4sbc.activision.com
 usinternal.api.freefiremobile.com
 usiosreview.event.freefiremobile.com
 usiosreview.network.freefiremobile.com
-usprod-alb.active.version.battle.net
-usprod-alb.live.version.battle.net
-usprod.live.version.battle.net
 usproxy-dev.r6.ubi.com
 usw-preprod.shim.wr.pvp.net
 usw.api.account.riotgames.com
@@ -21230,17 +21165,10 @@ vermillion.ind.freefiremobile.com
 vermillion.sea.freefiremobile.com
 vermillion.us.freefiremobile.com
 version.advance.freefiremobile.com
-version.battle.net
 version.common.freefiremobile.com
 version.review.freefiremobile.com
 version.test.freefiremobile.com
 version14.moba.garena.com
-versionfrog-staging.gke.version.battle.net
-versionpyfrog.blue.usprod.version.battle.net
-versionpyfrog.blue.usst.version.battle.net
-versionpyfrog.default.dev.gke.version.battle.net
-versionpyfrog.green.usprod.version.battle.net
-versionpyfrog.green.usst.version.battle.net
 versionupdate.speed.garena.com
 vertex-cloud-internal.noa.nintendo.com
 vertex-cloud-uat.noa.nintendo.com
@@ -21338,7 +21266,6 @@ vnx-sandbox.nntt.mng.nintendo.net
 vnx.nntt.mng.nintendo.net
 vod.akamai.steamstatic.com
 vod.steamstatic.com
-voice.battle.net
 voice.dm.origin.com
 voice.my.nintendo.com
 voiceevaluation.amazon.globalqa.aws-usw2-dev.crp-dev.rc.pvp.net
@@ -21696,6 +21623,7 @@ webqr.sandbox.dev-argta-2.nintendo.com
 webqr.sd1.dev-argta-2.nintendo.com
 webqr.sp1.dev-argta-2.nintendo.com
 webqr.td1.dev-argta-2.nintendo.com
+webreport.bi.moonton.com
 webshop.lol.garena.com
 webshop.thecrew-game.ubi.com
 website-api.supercell.com
@@ -21820,6 +21748,7 @@ wiremock.dev.rtcp.on.epicgames.com
 wishingwell.web.test.freefiremobile.com
 wishlist-email.nintendo.com
 witchestest.lol.garena.com
+wjdj.moonton.com
 wjn8b9wo4e.rdxedge.sgp.pvp.net
 wl.esports.riotgames.com
 wll.dm.origin.com
@@ -22202,7 +22131,6 @@ www.aws.r6.ubi.com
 www.backend.buyrp.garena.com
 www.backend.fo3.garena.com
 www.backend.pb.garena.com
-www.battle.net
 www.battlegroundsmobileindia.com
 www.bcs.king.com
 www.bd.event.freefiremobile.com
@@ -22278,8 +22206,6 @@ www.cmdb.bklive.garena.com
 www.cmkpocket.ubisoft.com
 www.cmt.np.tools.playstation.net
 www.cn-north-1-storm.ubi.com
-www.cn-test.actual.battle.net
-www.cn.actual.battle.net
 www.cod-assets.cdn.blizzard.com
 www.code.supercell.com
 www.codes.playstation.net
@@ -22390,7 +22316,6 @@ www.epicgames.dev
 www.esports.garena.com
 www.esportstopics-qa.esf.riotgames.com
 www.estado.king.com
-www.eu.actual.battle.net
 www.eu.firefortune.ff.garena.com
 www.europe.event.freefiremobile.com
 www.europe.network.freefiremobile.com
@@ -22430,7 +22355,6 @@ www.forum.fo3.garena.com
 www.forum.hon.garena.com
 www.forum.lol.garena.com
 www.forums.comunidades.riotgames.com
-www.fraud.shop.battle.net
 www.free.ubisoft.com
 www.freefiremobile.com
 www.freetrial.ubisoft.com
@@ -22589,7 +22513,6 @@ www.jwks.dev.lion.pvp.net
 www.kamajiwt.api.np.km.playstation.net
 www.king.com
 www.kingmiradore.king.com
-www.kr.actual.battle.net
 www.la.playstation.com
 www.laco.account.q1-np.ac.playstation.net
 www.laco.account.q1-pmgt.ac.playstation.net
@@ -22645,7 +22568,6 @@ www.learn.playstation.net
 www.level.garena.com
 www.library.playstation.com
 www.littlebigplanet.playstation.com
-www.loc.actual.battle.net
 www.locqa.ubisoft.com
 www.login.advance.freefiremobile.com
 www.login.common.freefiremobile.com
@@ -22699,6 +22621,7 @@ www.moba.garena.com
 www.mobilebridge-qa.esf.riotgames.com
 www.mobilelegends.com
 www.monopoly.fo3.garena.com
+www.moonton.com
 www.move.playstation.com
 www.mqfel-mob-chat.ubi.com
 www.mshop.garena.com
@@ -22812,7 +22735,6 @@ www.prod-config-querier.infosec.on.epicgames.com
 www.prod-forhonor.ubisoft.com
 www.prod-r6.ubi.com
 www.prod.atlas.gryphon.battle.net
-www.prod.gryphon.battle.net
 www.prodbackend.sonyentertainmentnetwork.com
 www.promo.sonyentertainmentnetwork.com
 www.promoapp.ubisoft.com
@@ -22836,7 +22758,6 @@ www.psnow.playstation.com
 www.pspc.e1-np.playstation.net
 www.pspc.np.playstation.net
 www.pspc.sp-int.playstation.net
-www.ptr.gryphon.battle.net
 www.pubapi.a.upc.ubisoft.com
 www.pubg.com
 www.pubgmobile.com
@@ -22905,7 +22826,6 @@ www.review.board.common.freefiremobile.com
 www.review.client.common.freefiremobile.com
 www.revocations.supercell.com
 www.reward.ff.garena.com
-www.riftofaln.battle.net
 www.riotgames.com
 www.rma.support.playstation.com
 www.roblox.com
@@ -23087,7 +23007,6 @@ www.tally.supercell.com
 www.techblog.king.com
 www.teradcorpuswest2.activision.com
 www.test.a.upc.ubisoft.com
-www.test.actual.battle.net
 www.test.bb.game.garena.com
 www.test.castle.api.freefiremobile.com
 www.test.dev.a.upc.ubisoft.com
@@ -23176,7 +23095,6 @@ www.update-psnow.playstation.com
 www.upro.playstation.net
 www.us-api-proxy.dev.a.upc.ubisoft.com
 www.us-api-proxy.uat.a.upc.ubisoft.com
-www.us.actual.battle.net
 www.us.event.freefiremobile.com
 www.us.network.freefiremobile.com
 www.us.playstation.com
@@ -23201,7 +23119,6 @@ www.venom.e1-np.playstation.net
 www.venom.q1-mgmt.playstation.net
 www.venom.q1-np.playstation.net
 www.version.advance.freefiremobile.com
-www.version.battle.net
 www.version.common.freefiremobile.com
 www.version.review.freefiremobile.com
 www.version.test.freefiremobile.com
@@ -23737,7 +23654,6 @@ xusm2reporting.gtm.dnet.xboxlive.com
 xusm2reporting.gtm.xboxlive.com
 xusm2reporting.xboxlive.com
 xusmauth.dnet.xboxlive.com
-xv.battle.net
 xvitals.xboxlive.com
 xwatcher-client.xboxlive.com
 xyacs.dnet.gtm.xboxlive.com

@@ -2,8 +2,8 @@
 # Description: Illegal movie, TV, music and software download and streaming sites (torrents, warez).
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-06 11:53 UTC
-# Entries: 64637
+# Last modified: 2026-12-07 14:07 UTC
+# Entries: 64776
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Anti-Piracy: https://github.com/hagezi/dns-blocklists
@@ -32,6 +32,7 @@
 0.0.0.0 0123movies.best
 0.0.0.0 0123movies.bet
 0.0.0.0 0123movies.bid
+0.0.0.0 0123movies.bio
 0.0.0.0 0123movies.boats
 0.0.0.0 0123movies.cfd
 0.0.0.0 0123movies.chat
@@ -40,6 +41,7 @@
 0.0.0.0 0123movies.co.uk
 0.0.0.0 0123movies.com
 0.0.0.0 0123movies.cyou
+0.0.0.0 0123movies.guru
 0.0.0.0 0123movies.in
 0.0.0.0 0123movies.lat
 0.0.0.0 0123movies.live
@@ -47,6 +49,7 @@
 0.0.0.0 0123movies.ltd
 0.0.0.0 0123movies.mom
 0.0.0.0 0123movies.mx
+0.0.0.0 0123movies.name
 0.0.0.0 0123movies.one
 0.0.0.0 0123movies.onl
 0.0.0.0 0123movies.org.uk
@@ -327,6 +330,7 @@
 0.0.0.0 123movies-la.net
 0.0.0.0 123movies-la.site
 0.0.0.0 123movies-la.top
+0.0.0.0 123movies-net.top
 0.0.0.0 123movies-net.xyz
 0.0.0.0 123movies-offcial.cyou
 0.0.0.0 123movies-offical.net
@@ -346,6 +350,7 @@
 0.0.0.0 123movies-search-engine.online
 0.0.0.0 123movies-site.com
 0.0.0.0 123movies-soap2day.online
+0.0.0.0 123movies-th.beauty
 0.0.0.0 123movies-to.art
 0.0.0.0 123movies-to.club
 0.0.0.0 123movies-to.co
@@ -567,6 +572,7 @@
 0.0.0.0 123movies4free.biz
 0.0.0.0 123movies4free.com
 0.0.0.0 123movies4free.net
+0.0.0.0 123movies4free.org
 0.0.0.0 123movies4free.site
 0.0.0.0 123movies4free.top
 0.0.0.0 123movies4fun.com
@@ -583,6 +589,7 @@
 0.0.0.0 123movies4k.yachts
 0.0.0.0 123movies4m.com
 0.0.0.0 123movies4me.com
+0.0.0.0 123movies4u.art
 0.0.0.0 123movies4u.bid
 0.0.0.0 123movies4u.bond
 0.0.0.0 123movies4u.casa
@@ -667,6 +674,7 @@
 0.0.0.0 123moviesapp.store
 0.0.0.0 123moviesapp.xyz
 0.0.0.0 123moviesapps.com
+0.0.0.0 123moviesarena.live
 0.0.0.0 123moviesarena.net
 0.0.0.0 123moviesat.io
 0.0.0.0 123moviesaura.com
@@ -728,6 +736,7 @@
 0.0.0.0 123moviesdata.com
 0.0.0.0 123moviesdb.com
 0.0.0.0 123moviesdb.org
+0.0.0.0 123moviesdownload.com
 0.0.0.0 123moviesdownload.info
 0.0.0.0 123moviesdownload.net
 0.0.0.0 123moviesdownload.online
@@ -917,6 +926,7 @@
 0.0.0.0 123moviesgate.org
 0.0.0.0 123moviesgate.top
 0.0.0.0 123moviesgdn.biz
+0.0.0.0 123moviesgdn.org
 0.0.0.0 123moviesget.com
 0.0.0.0 123moviesgo-stream.club
 0.0.0.0 123moviesgo.ac
@@ -1005,6 +1015,7 @@
 0.0.0.0 123movieshdwatch.com
 0.0.0.0 123movieshdz.com
 0.0.0.0 123movieshelper.com
+0.0.0.0 123movieshere.com
 0.0.0.0 123movieshi.com
 0.0.0.0 123movieshindi.xyz
 0.0.0.0 123moviesholly.online
@@ -1015,6 +1026,7 @@
 0.0.0.0 123movieshq.online
 0.0.0.0 123movieshub.asia
 0.0.0.0 123movieshub.bet
+0.0.0.0 123movieshub.click
 0.0.0.0 123movieshub.cloud
 0.0.0.0 123movieshub.club
 0.0.0.0 123movieshub.co
@@ -1157,6 +1169,7 @@
 0.0.0.0 123moviesofficialsite.cam
 0.0.0.0 123moviesofficialsite.sbs
 0.0.0.0 123moviesok.com
+0.0.0.0 123moviesok.info
 0.0.0.0 123moviesok.net
 0.0.0.0 123movieson.cc
 0.0.0.0 123movieson.live
@@ -1173,6 +1186,7 @@
 0.0.0.0 123moviesonline.site
 0.0.0.0 123moviesonline.xyz
 0.0.0.0 123moviesonline4u.com
+0.0.0.0 123moviesonlines.com
 0.0.0.0 123moviesonly.com
 0.0.0.0 123moviesorg.net
 0.0.0.0 123moviesott.com
@@ -1518,6 +1532,7 @@
 0.0.0.0 1984-lordfilme.ru
 0.0.0.0 19megakino.lol
 0.0.0.0 19turanosephantasia.com
+0.0.0.0 1altadefinizione.network
 0.0.0.0 1anime-lordfilm.ru
 0.0.0.0 1bollyflix.click
 0.0.0.0 1bollyflix.com
@@ -1542,6 +1557,7 @@
 0.0.0.0 1gabba.net
 0.0.0.0 1gabba.pw
 0.0.0.0 1hd.to
+0.0.0.0 1hdfilme.lol
 0.0.0.0 1jour1film-offcial.cyou
 0.0.0.0 1jour1film-official.cyou
 0.0.0.0 1jour1film.biz
@@ -1891,6 +1907,7 @@
 0.0.0.0 30-days-of-nightq-lordfilm.ru
 0.0.0.0 30-dnei-nochi-lordfilm.ru
 0.0.0.0 30-dneiy-nochi-lordfilm.ru
+0.0.0.0 30-dneiy-nochie-lordfilm.ru
 0.0.0.0 30-dneiy-nochiw-lordfilm.ru
 0.0.0.0 30-dnej-nochi-lordfilm3.ru
 0.0.0.0 30-dney-nochi-film-lordfilm.ru
@@ -1946,6 +1963,7 @@
 0.0.0.0 365-days-lordfilm6.ru
 0.0.0.0 365-days-lordfilm7.ru
 0.0.0.0 365-dayse-lordfilm.ru
+0.0.0.0 365-daysq-lordfilm.ru
 0.0.0.0 365-daysu-lordfilm.ru
 0.0.0.0 365-dayu-lordfilm.ru
 0.0.0.0 365-dayyy-lordfilm.ru
@@ -3183,7 +3201,6 @@
 0.0.0.0 altadefinizione.travel
 0.0.0.0 altadefinizione.tw
 0.0.0.0 altadefinizione.vip
-0.0.0.0 altadefinizione.voyage
 0.0.0.0 altadefinizione.wang
 0.0.0.0 altadefinizione.world
 0.0.0.0 altadefinizione.ws
@@ -3308,6 +3325,7 @@
 0.0.0.0 altadefinizionew.lol
 0.0.0.0 altadefinizionew.my
 0.0.0.0 altadefinizionew.pics
+0.0.0.0 altadefinizionew.rest
 0.0.0.0 altadefinizionew.skin
 0.0.0.0 altadefinizionew.uno
 0.0.0.0 altadefinizionew.vip
@@ -3827,6 +3845,7 @@
 0.0.0.0 animeflv.la
 0.0.0.0 animeflv.net
 0.0.0.0 animeflvnet.com
+0.0.0.0 animeforests.com
 0.0.0.0 animeforever.org
 0.0.0.0 animefoundation.xyz
 0.0.0.0 animefox.org
@@ -4006,11 +4025,13 @@
 0.0.0.0 animetriciq.com
 0.0.0.0 animetricplatform.com
 0.0.0.0 animetricworks.com
+0.0.0.0 animetrix.xyz
 0.0.0.0 animetvn.lol
 0.0.0.0 animetweet.xyz
 0.0.0.0 animeu.edwardk.info
 0.0.0.0 animeua.club
 0.0.0.0 animeultima.to
+0.0.0.0 animeunity.app
 0.0.0.0 animeunity.at
 0.0.0.0 animeunity.homes
 0.0.0.0 animevakti.com
@@ -4600,6 +4621,7 @@
 0.0.0.0 aus.sierules.com
 0.0.0.0 austin-powersa-lordfilm.ru
 0.0.0.0 austin-powerse-lordfilm.ru
+0.0.0.0 austin-powersq-lordfilm.ru
 0.0.0.0 austinpowers-lordfilm.cam
 0.0.0.0 australia-detektivy-serialy-lordfilm.cyou
 0.0.0.0 australia-drama-serialy-lordfilm.cyou
@@ -5897,6 +5919,7 @@
 0.0.0.0 bollyflix1.sbs
 0.0.0.0 bollyflix1.xyz
 0.0.0.0 bollyflix10.xyz
+0.0.0.0 bollyflix2.asia
 0.0.0.0 bollyflix2.buzz
 0.0.0.0 bollyflix4.com
 0.0.0.0 bollyflix5.com
@@ -6925,6 +6948,7 @@
 0.0.0.0 cb01uno.uno
 0.0.0.0 cb01uno.vip
 0.0.0.0 cb01uno.wiki
+0.0.0.0 cb01vero.lol
 0.0.0.0 cb01vero.uno
 0.0.0.0 cb01w5f2.top
 0.0.0.0 cb01web.baby
@@ -7003,6 +7027,7 @@
 0.0.0.0 chakyu-lordfilm.ru
 0.0.0.0 challengers-lordfilm.top
 0.0.0.0 changelyngr-lordfilm.ru
+0.0.0.0 changhong.life
 0.0.0.0 channelstream.es
 0.0.0.0 chapelwaite-lordfilme.ru
 0.0.0.0 charlestoughrace.com
@@ -7603,7 +7628,6 @@
 0.0.0.0 cineblog001.kaufen
 0.0.0.0 cineblog001.lat
 0.0.0.0 cineblog001.life
-0.0.0.0 cineblog001.live
 0.0.0.0 cineblog001.loan
 0.0.0.0 cineblog001.makeup
 0.0.0.0 cineblog001.men
@@ -8822,6 +8846,7 @@
 0.0.0.0 cybervm.io
 0.0.0.0 cybervynx.com
 0.0.0.0 cyberwares.ru
+0.0.0.0 cyberwarez.com
 0.0.0.0 cyberwarez.info
 0.0.0.0 cyberwarez.net
 0.0.0.0 cyberwarez.org
@@ -9251,6 +9276,7 @@
 0.0.0.0 detective-deiy-lordfilm.ru
 0.0.0.0 detective-iz-chinatown-lordfilm.ru
 0.0.0.0 detective-iz-chinatowne-lordfilm.ru
+0.0.0.0 detective-iz-chinatowneq-lordfilm.ru
 0.0.0.0 detective-iz-chinatownez-lordfilm.ru
 0.0.0.0 detective-lordfilm.ru
 0.0.0.0 detective-world-lordfilm.ru
@@ -9864,6 +9890,7 @@
 0.0.0.0 dizipal1828.com
 0.0.0.0 dizipal1829.com
 0.0.0.0 dizipal1830.com
+0.0.0.0 dizipal1831.com
 0.0.0.0 dizipal1919.com
 0.0.0.0 dizipal1920.com
 0.0.0.0 dizipal1936.com
@@ -10181,6 +10208,7 @@
 0.0.0.0 dizipal45.cloud
 0.0.0.0 dizipal5.top
 0.0.0.0 dizipal502.com
+0.0.0.0 dizipal503.com
 0.0.0.0 dizipal5152.com
 0.0.0.0 dizipal5303.vip
 0.0.0.0 dizipal5304.vip
@@ -10188,6 +10216,7 @@
 0.0.0.0 dizipal6.top
 0.0.0.0 dizipal6034.com
 0.0.0.0 dizipal6035.com
+0.0.0.0 dizipal61.com
 0.0.0.0 dizipal73.cloud
 0.0.0.0 dizipal74.cloud
 0.0.0.0 dizipal754.vip
@@ -10807,6 +10836,7 @@
 0.0.0.0 dontorrent.international
 0.0.0.0 dontorrent.istanbul
 0.0.0.0 dontorrent.jetzt
+0.0.0.0 dontorrent.lighting
 0.0.0.0 dontorrent.live
 0.0.0.0 dontorrent.management
 0.0.0.0 dontorrent.me
@@ -10916,6 +10946,7 @@
 0.0.0.0 doodcdn.io
 0.0.0.0 doodflix.blog
 0.0.0.0 doodflix.top
+0.0.0.0 doodflix.xyz
 0.0.0.0 doodmv.com
 0.0.0.0 doodporn.xyz
 0.0.0.0 doods.pro
@@ -12598,6 +12629,7 @@
 0.0.0.0 fargo-lordfilm3.ru
 0.0.0.0 fargo-lordfilme.ru
 0.0.0.0 fargo-serials-lordfilm.ru
+0.0.0.0 fargoe-lordfilm.ru
 0.0.0.0 fargog-lordfilm.ru
 0.0.0.0 fargop-lordfilm.ru
 0.0.0.0 fargoq-lordfilm.ru
@@ -13953,6 +13985,7 @@
 0.0.0.0 fmovies2.cx
 0.0.0.0 fmovies2.io
 0.0.0.0 fmovies2.lat
+0.0.0.0 fmovies2.live
 0.0.0.0 fmovies2.lol
 0.0.0.0 fmovies2.net
 0.0.0.0 fmovies2.onl
@@ -13999,6 +14032,7 @@
 0.0.0.0 fmovies3.online
 0.0.0.0 fmovies3.pro
 0.0.0.0 fmovies3.sbs
+0.0.0.0 fmovies3.top
 0.0.0.0 fmovies365.com
 0.0.0.0 fmovies4.org
 0.0.0.0 fmovies4free.net
@@ -14008,7 +14042,6 @@
 0.0.0.0 fmovies4k.org
 0.0.0.0 fmovies4k.pro
 0.0.0.0 fmovies4k.xyz
-0.0.0.0 fmovies4u.biz
 0.0.0.0 fmovies4u.live
 0.0.0.0 fmovies4u.online
 0.0.0.0 fmovies4u.org
@@ -14176,6 +14209,7 @@
 0.0.0.0 fmoviesplustv.cfd
 0.0.0.0 fmoviesprime.com
 0.0.0.0 fmoviespro.com
+0.0.0.0 fmoviespro.mobi
 0.0.0.0 fmoviespro.online
 0.0.0.0 fmoviespro.pro
 0.0.0.0 fmoviespro.uno
@@ -14783,6 +14817,7 @@
 0.0.0.0 frenchstream.ink
 0.0.0.0 frenchstream.lat
 0.0.0.0 frenchstream.lifestyle
+0.0.0.0 frenchstream.live
 0.0.0.0 frenchstream.living
 0.0.0.0 frenchstream.loan
 0.0.0.0 frenchstream.lol
@@ -15431,6 +15466,7 @@
 0.0.0.0 gamestorrents.com
 0.0.0.0 gamestorrents.fm
 0.0.0.0 gamestorrents.io
+0.0.0.0 gamestorrents.nu
 0.0.0.0 gamestracker.org
 0.0.0.0 gametechwiki.com
 0.0.0.0 gamewarezde.com
@@ -15799,6 +15835,7 @@
 0.0.0.0 givegig.com
 0.0.0.0 givememmastreams.com
 0.0.0.0 givemenbastreams.com
+0.0.0.0 givemenbastreams.xyz
 0.0.0.0 givemereddit.eu
 0.0.0.0 givun-lordfilm.ru
 0.0.0.0 gk-network.net
@@ -15885,6 +15922,7 @@
 0.0.0.0 go-123movies.com
 0.0.0.0 go-123movies.org
 0.0.0.0 go-lordfilm.lol
+0.0.0.0 go-soap2day.com
 0.0.0.0 go123.stream
 0.0.0.0 go123movies.biz
 0.0.0.0 go123movies.co
@@ -17529,6 +17567,7 @@
 0.0.0.0 hdfilmhayati.com
 0.0.0.0 hdfilmhit.com
 0.0.0.0 hdfilmi-hd.xyz
+0.0.0.0 hdfilmi.xyz
 0.0.0.0 hdfilmifullizlesene.com
 0.0.0.0 hdfilmin.com
 0.0.0.0 hdfilmizle-cehennemfullhd.com
@@ -17880,6 +17919,7 @@
 0.0.0.0 hdmovie2a.sbs
 0.0.0.0 hdmovie2a.shop
 0.0.0.0 hdmovie2a.top
+0.0.0.0 hdmovie2a.world
 0.0.0.0 hdmovie2a.xyz
 0.0.0.0 hdmovie2apk.com
 0.0.0.0 hdmovie2d.com
@@ -18524,7 +18564,6 @@
 0.0.0.0 hellenic-world.net
 0.0.0.0 hellenicwave.net
 0.0.0.0 hellofieldawarezone.info
-0.0.0.0 helloitbd.com
 0.0.0.0 hellouin-lordfilm.top
 0.0.0.0 hellouin-smotret-lordfilm.ru
 0.0.0.0 helloweenh-lordfilm.ru
@@ -18628,10 +18667,12 @@
 0.0.0.0 hichnikr-lordfilm.ru
 0.0.0.0 hichniks-lordfilm.ru
 0.0.0.0 hichniku-lordfilm.ru
+0.0.0.0 hidden.torrentonline.cc
 0.0.0.0 hiddenlordfilm01.top
 0.0.0.0 hiddenlordfilm02.top
 0.0.0.0 hideinschool.com
 0.0.0.0 high-potential-lordfilm.ru
+0.0.0.0 high-schoul-musicq-lordfilm.ru
 0.0.0.0 high-way.me
 0.0.0.0 higherloweranime.com
 0.0.0.0 highlanderv-lordfilm.ru
@@ -19520,6 +19561,7 @@
 0.0.0.0 inattv1.lat
 0.0.0.0 inattv252.cfd
 0.0.0.0 inattv253.cfd
+0.0.0.0 inattvgir-amp.xyz
 0.0.0.0 inattvmac.online
 0.0.0.0 inaya-lordfilme.ru
 0.0.0.0 inbastreams.xyz
@@ -19573,6 +19615,7 @@
 0.0.0.0 infire.si
 0.0.0.0 inflact.com
 0.0.0.0 infobugs.com.ar
+0.0.0.0 infocusstreaming.com
 0.0.0.0 infohash.org
 0.0.0.0 infolinkbd.com
 0.0.0.0 informator-lordfilm.skin
@@ -19688,6 +19731,7 @@
 0.0.0.0 ip-mank-lordfilms.ru
 0.0.0.0 ip-mano-lordfilm.ru
 0.0.0.0 ip-manq-lordfilm.ru
+0.0.0.0 ip-manw-lordfilm.ru
 0.0.0.0 ip-manx-lordfilm.ru
 0.0.0.0 ip-pirogova-lordfilm.top
 0.0.0.0 ip-pirogova-serial-lordfilm.ru
@@ -20312,6 +20356,7 @@
 0.0.0.0 jokerlivestreamhq.cfd
 0.0.0.0 jokerlivestreams.sbs
 0.0.0.0 jokerlivestreamtv.online
+0.0.0.0 jokerq-lordfilm.ru
 0.0.0.0 jokertvguide.sx
 0.0.0.0 jokoko.network-hosting.com
 0.0.0.0 jomo.tv
@@ -20390,6 +20435,7 @@
 0.0.0.0 juraganfilm.cyou
 0.0.0.0 juraganfilm.icu
 0.0.0.0 juraganfilm.ink
+0.0.0.0 juraganfilm.lat
 0.0.0.0 juraganfilm.live
 0.0.0.0 juraganfilm.lol
 0.0.0.0 juraganfilm.me
@@ -21277,6 +21323,7 @@
 0.0.0.0 kinox.si
 0.0.0.0 kinox.social
 0.0.0.0 kinox.space
+0.0.0.0 kinox.study
 0.0.0.0 kinox.style
 0.0.0.0 kinox.su
 0.0.0.0 kinox.sx
@@ -21306,6 +21353,7 @@
 0.0.0.0 kinoxa.cfd
 0.0.0.0 kinoxa.one
 0.0.0.0 kinoxa.work
+0.0.0.0 kinoxa.xyz
 0.0.0.0 kinoxa2.sbs
 0.0.0.0 kinoxacureseriay.site
 0.0.0.0 kinoxai.com
@@ -21629,6 +21677,7 @@
 0.0.0.0 koleso-wremeni-lordfilme.ru
 0.0.0.0 kolin-farrell-lordfilm.ru
 0.0.0.0 koll-tsentr-lordfilme.ru
+0.0.0.0 kollekcionerq-lordfilm.ru
 0.0.0.0 kollekcioners-lordfilm.ru
 0.0.0.0 kollekcionert-lordfilm.ru
 0.0.0.0 kollekcioneru-lordfilm.ru
@@ -22231,6 +22280,7 @@
 0.0.0.0 labaia.ws
 0.0.0.0 labs.boramalper.org
 0.0.0.0 labtor.tv
+0.0.0.0 lacamiseriadefutbol.com
 0.0.0.0 lacasadeltikitaka.net
 0.0.0.0 lacraiatorrent.com
 0.0.0.0 lacuevana2.co
@@ -22331,6 +22381,7 @@
 0.0.0.0 laroza-penza.online
 0.0.0.0 laroza-penza.ru
 0.0.0.0 laroza-perfume.com
+0.0.0.0 laroza-tv.bond
 0.0.0.0 laroza-tv.cfd
 0.0.0.0 laroza-tv.click
 0.0.0.0 laroza-tv.lat
@@ -22919,6 +22970,7 @@
 0.0.0.0 livetv-fr.com
 0.0.0.0 livetv-fr2.com
 0.0.0.0 livetv-sports.com
+0.0.0.0 livetv.lifestyle
 0.0.0.0 livetv.mirpur.online
 0.0.0.0 livetv.ru
 0.0.0.0 livetv.sx
@@ -23189,6 +23241,7 @@
 0.0.0.0 lookmoviefree.com
 0.0.0.0 lookmoviefun.com
 0.0.0.0 lookmoviefyi.com
+0.0.0.0 lookmoviego.com
 0.0.0.0 lookmovieguru.com
 0.0.0.0 lookmoviehd.cyou
 0.0.0.0 lookmoviehd.sbs
@@ -24087,7 +24140,6 @@
 0.0.0.0 lordfilm-pyx.cfd
 0.0.0.0 lordfilm-q51.icu
 0.0.0.0 lordfilm-q81.icu
-0.0.0.0 lordfilm-qg.top
 0.0.0.0 lordfilm-queensnail.cfd
 0.0.0.0 lordfilm-qv.top
 0.0.0.0 lordfilm-qw89.icu
@@ -24941,6 +24993,7 @@
 0.0.0.0 lordfilm26-kino38.lat
 0.0.0.0 lordfilm26-kino39.lat
 0.0.0.0 lordfilm26-kino40.lat
+0.0.0.0 lordfilm26-kino41.lat
 0.0.0.0 lordfilm26-kino7.lat
 0.0.0.0 lordfilm26-kino8.lat
 0.0.0.0 lordfilm26-kino9.lat
@@ -24975,6 +25028,7 @@
 0.0.0.0 lordfilm27.org
 0.0.0.0 lordfilm270.lol
 0.0.0.0 lordfilm271.lol
+0.0.0.0 lordfilm272.lol
 0.0.0.0 lordfilm281.lol
 0.0.0.0 lordfilm282hd.lat
 0.0.0.0 lordfilm28w.lol
@@ -25354,7 +25408,6 @@
 0.0.0.0 lordfilm918es.lol
 0.0.0.0 lordfilm91q.lol
 0.0.0.0 lordfilm91s.lol
-0.0.0.0 lordfilm934.lat
 0.0.0.0 lordfilm956.lol
 0.0.0.0 lordfilm95tv.top
 0.0.0.0 lordfilm96.lat
@@ -25429,12 +25482,21 @@
 0.0.0.0 lordfilmaaa0.lat
 0.0.0.0 lordfilmaab.biz
 0.0.0.0 lordfilmaab.vu
+0.0.0.0 lordfilmaab.xyz
 0.0.0.0 lordfilmaab0.lat
 0.0.0.0 lordfilmaabc.lol
+0.0.0.0 lordfilmaac.xyz
 0.0.0.0 lordfilmaac0.lat
 0.0.0.0 lordfilmaad.vu
+0.0.0.0 lordfilmaad.xyz
+0.0.0.0 lordfilmaae.xyz
 0.0.0.0 lordfilmaaf.lol
+0.0.0.0 lordfilmaaf.xyz
+0.0.0.0 lordfilmaag.xyz
+0.0.0.0 lordfilmaah.xyz
+0.0.0.0 lordfilmaai.xyz
 0.0.0.0 lordfilmaaj.lol
+0.0.0.0 lordfilmaaj.xyz
 0.0.0.0 lordfilmaal.vu
 0.0.0.0 lordfilmaanx.lol
 0.0.0.0 lordfilmaao.vu
@@ -25888,6 +25950,7 @@
 0.0.0.0 lordfilmbas.lat
 0.0.0.0 lordfilmbas.vu
 0.0.0.0 lordfilmbase.lol
+0.0.0.0 lordfilmbased.top
 0.0.0.0 lordfilmbasko.icu
 0.0.0.0 lordfilmbastion.top
 0.0.0.0 lordfilmbattle.cfd
@@ -26585,7 +26648,6 @@
 0.0.0.0 lordfilmcrd.vu
 0.0.0.0 lordfilmcre.lat
 0.0.0.0 lordfilmcre.monster
-0.0.0.0 lordfilmcredit.lol
 0.0.0.0 lordfilmcredits.click
 0.0.0.0 lordfilmcrgx.lol
 0.0.0.0 lordfilmcrhr.lol
@@ -26873,6 +26935,7 @@
 0.0.0.0 lordfilmdiry.lol
 0.0.0.0 lordfilmdiscover.blog
 0.0.0.0 lordfilmdiscover.click
+0.0.0.0 lordfilmdisguised.cfd
 0.0.0.0 lordfilmdissolves.lol
 0.0.0.0 lordfilmdiu.lol
 0.0.0.0 lordfilmdiuo.lol
@@ -28621,7 +28684,6 @@
 0.0.0.0 lordfilmgoroh.icu
 0.0.0.0 lordfilmgorza.icu
 0.0.0.0 lordfilmgos.lol
-0.0.0.0 lordfilmgothic.cfd
 0.0.0.0 lordfilmgouv.life
 0.0.0.0 lordfilmgov.icu
 0.0.0.0 lordfilmgoy.biz
@@ -31933,6 +31995,7 @@
 0.0.0.0 lordfilmnoq.icu
 0.0.0.0 lordfilmnorix.icu
 0.0.0.0 lordfilmnors.biz
+0.0.0.0 lordfilmnoryx.best
 0.0.0.0 lordfilmnorza.icu
 0.0.0.0 lordfilmnos.life
 0.0.0.0 lordfilmnosi.lol
@@ -32063,6 +32126,7 @@
 0.0.0.0 lordfilmnym.biz
 0.0.0.0 lordfilmnyn.biz
 0.0.0.0 lordfilmnyoo.lol
+0.0.0.0 lordfilmnyxen.beer
 0.0.0.0 lordfilmnyzj.lol
 0.0.0.0 lordfilmnzcy.lol
 0.0.0.0 lordfilmnzd.life
@@ -32364,6 +32428,7 @@
 0.0.0.0 lordfilmoriginal.click
 0.0.0.0 lordfilmorin301.icu
 0.0.0.0 lordfilmorio.lol
+0.0.0.0 lordfilmorix.lat
 0.0.0.0 lordfilmorj.icu
 0.0.0.0 lordfilmorjp.lol
 0.0.0.0 lordfilmoro.lat
@@ -32372,6 +32437,7 @@
 0.0.0.0 lordfilmoru.lol
 0.0.0.0 lordfilmorven.icu
 0.0.0.0 lordfilmorxo.lat
+0.0.0.0 lordfilmoryn.beer
 0.0.0.0 lordfilmos.top
 0.0.0.0 lordfilmosb.lol
 0.0.0.0 lordfilmosk.lat
@@ -32582,6 +32648,7 @@
 0.0.0.0 lordfilmpep.study
 0.0.0.0 lordfilmpepel.icu
 0.0.0.0 lordfilmper.icu
+0.0.0.0 lordfilmperched.lol
 0.0.0.0 lordfilmpereplesk.icu
 0.0.0.0 lordfilmperkat.icu
 0.0.0.0 lordfilmpersik.icu
@@ -32591,6 +32658,7 @@
 0.0.0.0 lordfilmpesnya.top
 0.0.0.0 lordfilmpesok.top
 0.0.0.0 lordfilmpet.study
+0.0.0.0 lordfilmpetals.sbs
 0.0.0.0 lordfilmpetra.lat
 0.0.0.0 lordfilmpexon.icu
 0.0.0.0 lordfilmpez.lol
@@ -32962,6 +33030,7 @@
 0.0.0.0 lordfilmpymf.lol
 0.0.0.0 lordfilmpyo.live
 0.0.0.0 lordfilmpyp.lol
+0.0.0.0 lordfilmpyra.best
 0.0.0.0 lordfilmpytp.lat
 0.0.0.0 lordfilmpyx.biz
 0.0.0.0 lordfilmpyx.lat
@@ -33402,6 +33471,7 @@
 0.0.0.0 lordfilmrent.lat
 0.0.0.0 lordfilmrepaint.top
 0.0.0.0 lordfilmrepetition.cfd
+0.0.0.0 lordfilmreplace.top
 0.0.0.0 lordfilmreplika.icu
 0.0.0.0 lordfilmreply.click
 0.0.0.0 lordfilmrepynik.icu
@@ -34607,6 +34677,7 @@
 0.0.0.0 lordfilmstar.lol
 0.0.0.0 lordfilmstar1.lol
 0.0.0.0 lordfilmstardust.cfd
+0.0.0.0 lordfilmstargate.cfd
 0.0.0.0 lordfilmstarlight.cfd
 0.0.0.0 lordfilmstart.lol
 0.0.0.0 lordfilmstat.lat
@@ -34617,6 +34688,7 @@
 0.0.0.0 lordfilmstd.lat
 0.0.0.0 lordfilmste.lol
 0.0.0.0 lordfilmsteady.top
+0.0.0.0 lordfilmsteeped.sbs
 0.0.0.0 lordfilmstep.click
 0.0.0.0 lordfilmsterlyad.icu
 0.0.0.0 lordfilmstey.lat
@@ -35636,6 +35708,7 @@
 0.0.0.0 lordfilmvalet.lol
 0.0.0.0 lordfilmvalley.lol
 0.0.0.0 lordfilmvalun.icu
+0.0.0.0 lordfilmvalve.lol
 0.0.0.0 lordfilmvandro.icu
 0.0.0.0 lordfilmvar.biz
 0.0.0.0 lordfilmvariant.icu
@@ -39020,7 +39093,9 @@
 0.0.0.0 megakino.company
 0.0.0.0 megakino.eu
 0.0.0.0 megakino.foo
+0.0.0.0 megakino.gold
 0.0.0.0 megakino.icu
+0.0.0.0 megakino.ink
 0.0.0.0 megakino.kim
 0.0.0.0 megakino.kz
 0.0.0.0 megakino.life
@@ -39177,6 +39252,7 @@
 0.0.0.0 megrez.top
 0.0.0.0 mehanikd-lordfilm.ru
 0.0.0.0 mehaniked-lordfilm.ru
+0.0.0.0 mehanikeq-lordfilm.ru
 0.0.0.0 mehanikm-lordfilm.ru
 0.0.0.0 mehanikmz-lordfilm.ru
 0.0.0.0 mehaniks-lordfilm.ru
@@ -40222,6 +40298,7 @@
 0.0.0.0 motchill2.mom
 0.0.0.0 motchill2.net
 0.0.0.0 motchill2.top
+0.0.0.0 motchill20.net
 0.0.0.0 motchill247.com
 0.0.0.0 motchill3.com
 0.0.0.0 motchill33.app
@@ -40400,6 +40477,7 @@
 0.0.0.0 motchillgh.fit
 0.0.0.0 motchillgi.net
 0.0.0.0 motchillgl.com
+0.0.0.0 motchillgl.net
 0.0.0.0 motchillgo.com
 0.0.0.0 motchillh.com
 0.0.0.0 motchillh.mom
@@ -40505,6 +40583,7 @@
 0.0.0.0 motchilll.show
 0.0.0.0 motchilll.site
 0.0.0.0 motchilll.studio
+0.0.0.0 motchilll.tax
 0.0.0.0 motchilll.vin
 0.0.0.0 motchilll.vip
 0.0.0.0 motchilll.watch
@@ -40555,6 +40634,7 @@
 0.0.0.0 motchillphim.org
 0.0.0.0 motchillphim.sbs
 0.0.0.0 motchillphim.xyz
+0.0.0.0 motchillpp.com
 0.0.0.0 motchillpv.net
 0.0.0.0 motchillqa.com
 0.0.0.0 motchillqq.com
@@ -40688,6 +40768,7 @@
 0.0.0.0 motchillv.app
 0.0.0.0 motchillv.art
 0.0.0.0 motchillv.bar
+0.0.0.0 motchillv.beer
 0.0.0.0 motchillv.bid
 0.0.0.0 motchillv.biz
 0.0.0.0 motchillv.blog
@@ -40738,6 +40819,7 @@
 0.0.0.0 motchillva.com
 0.0.0.0 motchillvb.net
 0.0.0.0 motchillvc.now
+0.0.0.0 motchillvc.org
 0.0.0.0 motchillvf.mom
 0.0.0.0 motchillvf.org
 0.0.0.0 motchillvg.org
@@ -40802,6 +40884,7 @@
 0.0.0.0 motchillz.live
 0.0.0.0 motchillz.mom
 0.0.0.0 motchillz.movie
+0.0.0.0 motchillz.tax
 0.0.0.0 motchillz.watch
 0.0.0.0 motchillz.xyz
 0.0.0.0 motchillza.mom
@@ -40917,7 +41000,6 @@
 0.0.0.0 movie2k.cc
 0.0.0.0 movie2k.ch
 0.0.0.0 movie2k.co
-0.0.0.0 movie2k.co.in
 0.0.0.0 movie2k.cx
 0.0.0.0 movie2k.eu
 0.0.0.0 movie2k.guru
@@ -41019,6 +41101,7 @@
 0.0.0.0 moviebeamz.com
 0.0.0.0 moviebest.org
 0.0.0.0 movieblog.net
+0.0.0.0 movieblog.xyz
 0.0.0.0 movieblogarea.com
 0.0.0.0 movieblogs.de
 0.0.0.0 moviebox.id
@@ -41103,6 +41186,9 @@
 0.0.0.0 movierulez.us
 0.0.0.0 movierulx.com
 0.0.0.0 movierulz-2026.online
+0.0.0.0 movierulz-apk-download.com
+0.0.0.0 movierulz-apk.com
+0.0.0.0 movierulz-apps.com
 0.0.0.0 movierulz-desi.com
 0.0.0.0 movierulz-free.com
 0.0.0.0 movierulz-movierulz.in
@@ -41720,6 +41806,7 @@
 0.0.0.0 moy-totoro-lordfilme.ru
 0.0.0.0 moya-geroiskaya-akademiya-lordfilm.cfd
 0.0.0.0 moya-geroiskaya-akademiyak-lordfilm.ru
+0.0.0.0 moya-geroiskaya-akademiyaq-lordfilm.ru
 0.0.0.0 moya-gerojskaya-akademiya-smotret-lordfilm.ru
 0.0.0.0 moya-geroyskaya-akademiya-film-lordfilm.cfd
 0.0.0.0 moya-geroyskaya-akademiya-lordfilm.cfd
@@ -42373,6 +42460,7 @@
 0.0.0.0 myanonamouse.net
 0.0.0.0 myasiantv.to
 0.0.0.0 myasnikd-lordfilm.ru
+0.0.0.0 myasnike-lordfilm.ru
 0.0.0.0 myasnikis-lordfilm.ru
 0.0.0.0 myasnikiw-lordfilm.ru
 0.0.0.0 myasnikw-lordfilm.ru
@@ -42547,6 +42635,7 @@
 0.0.0.0 mycimaa1.boats
 0.0.0.0 mycimaa1.click
 0.0.0.0 mycimaaa.xyz
+0.0.0.0 mycimacare.com
 0.0.0.0 mycimahd.online
 0.0.0.0 mycimaisesetplus.shop
 0.0.0.0 mycimalys.com
@@ -42821,6 +42910,7 @@
 0.0.0.0 myflixers.site
 0.0.0.0 myflixers.surf
 0.0.0.0 myflixers.us
+0.0.0.0 myflixers.watch
 0.0.0.0 myflixers.website
 0.0.0.0 myflixers.win
 0.0.0.0 myflixers.work
@@ -42872,6 +42962,7 @@
 0.0.0.0 myflixerus.net
 0.0.0.0 myflixervc.com
 0.0.0.0 myflixerwatch.com
+0.0.0.0 myflixerworld.com
 0.0.0.0 myflixerx.center
 0.0.0.0 myflixerx.ink
 0.0.0.0 myflixerx.lat
@@ -43004,6 +43095,7 @@
 0.0.0.0 myfreemp3cc.com
 0.0.0.0 myfreemp3juices.cc
 0.0.0.0 myfreesky.online
+0.0.0.0 myfullstream.xyz
 0.0.0.0 myglotze.net
 0.0.0.0 mygully.com
 0.0.0.0 myheroacademy-lordfilm.ru
@@ -43572,6 +43664,7 @@
 0.0.0.0 netmirror.baby
 0.0.0.0 netmirror.bar
 0.0.0.0 netmirror.beauty
+0.0.0.0 netmirror.beer
 0.0.0.0 netmirror.biz
 0.0.0.0 netmirror.bond
 0.0.0.0 netmirror.buzz
@@ -43922,6 +44015,7 @@
 0.0.0.0 nhlstreams.lol
 0.0.0.0 nhlstreams.my
 0.0.0.0 nhlstreams.online
+0.0.0.0 nhlstreams.site
 0.0.0.0 nhlstreams.stream
 0.0.0.0 nhlstreams.to
 0.0.0.0 nhlstreams.vip
@@ -44643,7 +44737,6 @@
 0.0.0.0 odni-iiz-nac-lordfilm.ru
 0.0.0.0 odni-iiz-nas-lordfilm.ru
 0.0.0.0 odni-iz-nas-lordfilm.cfd
-0.0.0.0 odni-iz-nas-lordfilm.net
 0.0.0.0 odni-iz-nas-lordfilm3.ru
 0.0.0.0 odni-iz-nas-serials-lordfilm.ru
 0.0.0.0 odni-iz-nas-smotret-lordfilm2.ru
@@ -44752,6 +44845,7 @@
 0.0.0.0 ohotnik-za-dezertirame-lordfilm.ru
 0.0.0.0 ohotnik-za-dezertiramep-lordfilm.ru
 0.0.0.0 ohotnik-za-dezertirameu-lordfilm.ru
+0.0.0.0 ohotnik-za-dezertiramiq-lordfilm.ru
 0.0.0.0 ohotnik-za-dezertiramis-lordfilm.ru
 0.0.0.0 ohotnik-za-dezertiramiy-lordfilm.ru
 0.0.0.0 ohotnik-za-dezertiramu-lordfilm.ru
@@ -45683,6 +45777,7 @@
 0.0.0.0 partizany-lordfilm.buzz
 0.0.0.0 pasaany-lordfilm.ru
 0.0.0.0 pasanny-lordfilm.ru
+0.0.0.0 pasaportefutbolero.com
 0.0.0.0 pasha-lordfilms.ru
 0.0.0.0 pasiondefutboll.com
 0.0.0.0 passadjir-lordfilm.cfd
@@ -45944,6 +46039,7 @@
 0.0.0.0 pelisflix2.bio
 0.0.0.0 pelisflix2.biz
 0.0.0.0 pelisflix2.bond
+0.0.0.0 pelisflix2.boutique
 0.0.0.0 pelisflix2.buzz
 0.0.0.0 pelisflix2.cards
 0.0.0.0 pelisflix2.cc
@@ -45985,6 +46081,7 @@
 0.0.0.0 pelisflix20.cam
 0.0.0.0 pelisflix20.click
 0.0.0.0 pelisflix20.club
+0.0.0.0 pelisflix20.co
 0.0.0.0 pelisflix20.com
 0.0.0.0 pelisflix20.help
 0.0.0.0 pelisflix20.icu
@@ -46050,6 +46147,7 @@
 0.0.0.0 pelisflix200.team
 0.0.0.0 pelisflix200.watch
 0.0.0.0 pelisflix200.work
+0.0.0.0 pelisflix200.world
 0.0.0.0 pelisflix200.xin
 0.0.0.0 pelisflix200.xyz
 0.0.0.0 pelisflix22.com
@@ -47277,6 +47375,7 @@
 0.0.0.0 pravila-moey-kukhni-lordfilm.ru
 0.0.0.0 pravosudie-smotret-lordfilm.ru
 0.0.0.0 pravosudiea-lordfilm.ru
+0.0.0.0 pravosudieq-lordfilm.ru
 0.0.0.0 pravosudies-lordfilm.ru
 0.0.0.0 pravosudiet-lordfilm.ru
 0.0.0.0 pravosudieu-lordfilm.ru
@@ -48272,6 +48371,7 @@
 0.0.0.0 putlockerseries.to
 0.0.0.0 putlockersflix.com
 0.0.0.0 putlockersfm.com
+0.0.0.0 putlockersfr.xyz
 0.0.0.0 putlockersfree.live
 0.0.0.0 putlockersfree.me
 0.0.0.0 putlockersfree.stream
@@ -48838,10 +48938,12 @@
 0.0.0.0 redditsoccerstreams.xyz
 0.0.0.0 redditsport.cc
 0.0.0.0 redecanais.plus
+0.0.0.0 redecanais.zip
 0.0.0.0 redecanaistv.win
 0.0.0.0 redecanaistv.zip
 0.0.0.0 redecanaisvip.club
 0.0.0.0 redestorrents.com
+0.0.0.0 redirect-juraganfilm-sg-2.xyz
 0.0.0.0 redirectnflix.com
 0.0.0.0 redlist-ultimate.be
 0.0.0.0 redo-healer-lordfilm.ru
@@ -49425,6 +49527,7 @@
 0.0.0.0 rulez-movies.com
 0.0.0.0 rulzmovie.com
 0.0.0.0 runaway-bride-lordfilm.cam
+0.0.0.0 runawayq-lordfilm.ru
 0.0.0.0 rune-server.org
 0.0.0.0 runfreeproxy.com
 0.0.0.0 runner-lordfilm.cam
@@ -51470,6 +51573,7 @@
 0.0.0.0 soap2day-tv.tv
 0.0.0.0 soap2day-tv.world
 0.0.0.0 soap2day-tv.xyz
+0.0.0.0 soap2day-us.online
 0.0.0.0 soap2day-web.site
 0.0.0.0 soap2day-website.space
 0.0.0.0 soap2day.ac
@@ -51547,7 +51651,6 @@
 0.0.0.0 soap2day.moe
 0.0.0.0 soap2day.motorcycles
 0.0.0.0 soap2day.mx
-0.0.0.0 soap2day.now
 0.0.0.0 soap2day.page
 0.0.0.0 soap2day.party
 0.0.0.0 soap2day.pe
@@ -52074,6 +52177,7 @@
 0.0.0.0 soccerstreams.best
 0.0.0.0 soccerstreams.biz
 0.0.0.0 soccerstreams.bond
+0.0.0.0 soccerstreams.buzz
 0.0.0.0 soccerstreams.cam
 0.0.0.0 soccerstreams.cc
 0.0.0.0 soccerstreams.city
@@ -52094,6 +52198,7 @@
 0.0.0.0 soccerstreams100.cfd
 0.0.0.0 soccerstreams100.lat
 0.0.0.0 soccerstreams100.lol
+0.0.0.0 soccerstreams100.org
 0.0.0.0 soccerstreams100.xyz
 0.0.0.0 soccerstreamshd.com
 0.0.0.0 soccerstreamsz.app
@@ -52113,6 +52218,7 @@
 0.0.0.0 sockshares.tv
 0.0.0.0 socolivetvbf.com
 0.0.0.0 socolivetvvnzl.com
+0.0.0.0 socolivetvvnzn.com
 0.0.0.0 socolivetvzad.com
 0.0.0.0 soderzhanki-lordfilme.ru
 0.0.0.0 soderzhanki-serial-lordfilm.ru
@@ -52320,6 +52426,7 @@
 0.0.0.0 solarmoviems.com
 0.0.0.0 solarmovienew.com
 0.0.0.0 solarmovieon.com
+0.0.0.0 solarmovieone.com
 0.0.0.0 solarmoviero.com
 0.0.0.0 solarmovieru.com
 0.0.0.0 solarmovieru.online
@@ -53002,7 +53109,6 @@
 0.0.0.0 sportzonline.ps
 0.0.0.0 sportzonline.pw
 0.0.0.0 sportzonline.to
-0.0.0.0 sportzonline.top
 0.0.0.0 sportzonline.xyz
 0.0.0.0 spotfy.one
 0.0.0.0 spotifymodapkpro.com
@@ -53800,6 +53906,7 @@
 0.0.0.0 streamingcommunityz.day
 0.0.0.0 streamingcommunityz.deals
 0.0.0.0 streamingcommunityz.design
+0.0.0.0 streamingcommunityz.discount
 0.0.0.0 streamingcommunityz.fit
 0.0.0.0 streamingcommunityz.foo
 0.0.0.0 streamingcommunityz.food
@@ -53808,6 +53915,7 @@
 0.0.0.0 streamingcommunityz.gay
 0.0.0.0 streamingcommunityz.gives
 0.0.0.0 streamingcommunityz.gripe
+0.0.0.0 streamingcommunityz.hair
 0.0.0.0 streamingcommunityz.health
 0.0.0.0 streamingcommunityz.help
 0.0.0.0 streamingcommunityz.horse
@@ -53816,14 +53924,17 @@
 0.0.0.0 streamingcommunityz.info
 0.0.0.0 streamingcommunityz.ist
 0.0.0.0 streamingcommunityz.lat
+0.0.0.0 streamingcommunityz.li
 0.0.0.0 streamingcommunityz.life
 0.0.0.0 streamingcommunityz.lifestyle
 0.0.0.0 streamingcommunityz.link
 0.0.0.0 streamingcommunityz.live
 0.0.0.0 streamingcommunityz.living
 0.0.0.0 streamingcommunityz.llc
+0.0.0.0 streamingcommunityz.loan
 0.0.0.0 streamingcommunityz.locker
 0.0.0.0 streamingcommunityz.lol
+0.0.0.0 streamingcommunityz.love
 0.0.0.0 streamingcommunityz.luxe
 0.0.0.0 streamingcommunityz.men
 0.0.0.0 streamingcommunityz.miami
@@ -54223,6 +54334,7 @@
 0.0.0.0 sudnaya-nochc-lordfilm.ru
 0.0.0.0 sudnaya-nochi-lordfilm.ru
 0.0.0.0 sudnaya-nocho-lordfilm.ru
+0.0.0.0 sudnaya-nochq-lordfilm.ru
 0.0.0.0 sudo-flix.lol
 0.0.0.0 sudo-flix.rip
 0.0.0.0 sudya-dredd-film-lordfilm.ru
@@ -54374,6 +54486,7 @@
 0.0.0.0 superflixapi.pro
 0.0.0.0 superflixapi.quest
 0.0.0.0 superflixapi.sbs
+0.0.0.0 superflixapi.top
 0.0.0.0 superflixhd.net
 0.0.0.0 superfutebol.tv
 0.0.0.0 supergerl-lordfilm.cfd
@@ -54799,6 +54912,7 @@
 0.0.0.0 tantifilm.blog
 0.0.0.0 tantifilm.buzz
 0.0.0.0 tantifilm.casa
+0.0.0.0 tantifilm.cfd
 0.0.0.0 tantifilm.click
 0.0.0.0 tantifilm.cloud
 0.0.0.0 tantifilm.com
@@ -54817,7 +54931,6 @@
 0.0.0.0 tantifilm.living
 0.0.0.0 tantifilm.makeup
 0.0.0.0 tantifilm.me
-0.0.0.0 tantifilm.media
 0.0.0.0 tantifilm.mom
 0.0.0.0 tantifilm.name
 0.0.0.0 tantifilm.net
@@ -54880,12 +54993,14 @@
 0.0.0.0 taraftarium24bjk27.com
 0.0.0.0 taraftarium24bjk28.com
 0.0.0.0 taraftarium24bjk31.com
+0.0.0.0 taraftarium24bjk36.com
 0.0.0.0 taraftarium24bjk4.com
 0.0.0.0 taraftarium24fb.com
 0.0.0.0 taraftarium24fb21.com
 0.0.0.0 taraftarium24hd.click
 0.0.0.0 taraftarium24hd1.click
 0.0.0.0 taraftarium24izle.com
+0.0.0.0 taraftarium24kral1.pro
 0.0.0.0 taraftarium24plus.shop
 0.0.0.0 taraftarium24pro10.site
 0.0.0.0 taraftarium24pro12.site
@@ -54902,6 +55017,8 @@
 0.0.0.0 taraftarium24turkiye.org
 0.0.0.0 taraftarium24turkiyetv.com
 0.0.0.0 taraftarium24xytr.com
+0.0.0.0 taraftarium24xytr.net
+0.0.0.0 taraftarium24yayin.com
 0.0.0.0 taraftarium24yeni-skwd.link
 0.0.0.0 taraftarium60.com
 0.0.0.0 taraftariumizle15.org
@@ -55638,6 +55755,7 @@
 0.0.0.0 the-soap2day.day
 0.0.0.0 the-son-smotret-lordfilm2.ru
 0.0.0.0 the-son-smotret-online-lordfilm.ru
+0.0.0.0 the-sonq-lordfilm.ru
 0.0.0.0 the-sons-lordfilm.ru
 0.0.0.0 the-sonsi-lordfilm.ru
 0.0.0.0 the-sonu-lordfilm.ru
@@ -55813,6 +55931,7 @@
 0.0.0.0 themovie123.com
 0.0.0.0 themoviebay.net
 0.0.0.0 themoviehub.org
+0.0.0.0 themovierulz.asia
 0.0.0.0 themovierulz.bio
 0.0.0.0 themovierulz.online
 0.0.0.0 themovierulz.site
@@ -55826,6 +55945,7 @@
 0.0.0.0 themoviesmod.mobi
 0.0.0.0 themoviesmod.xyz
 0.0.0.0 themusichutch.com
+0.0.0.0 thenbastreams.xyz
 0.0.0.0 thenetheads.com
 0.0.0.0 thenftbay.org
 0.0.0.0 thenightfilmes.net
@@ -55925,6 +56045,7 @@
 0.0.0.0 thepiratebayproxy.xyz
 0.0.0.0 thepiratebayproxylist.se
 0.0.0.0 thepiratebays.cc
+0.0.0.0 thepiratebays.click
 0.0.0.0 thepiratebays.com
 0.0.0.0 thepiratebays.com.se
 0.0.0.0 thepiratebays.in
@@ -56533,6 +56654,7 @@
 0.0.0.0 torrent.bowed.net
 0.0.0.0 torrent.burgas.org
 0.0.0.0 torrent.by
+0.0.0.0 torrent.cafe
 0.0.0.0 torrent.com.mx
 0.0.0.0 torrent.ee
 0.0.0.0 torrent.email
@@ -56684,6 +56806,7 @@
 0.0.0.0 torrentapp.xyz
 0.0.0.0 torrentapplicator.com
 0.0.0.0 torrentapps.xyz
+0.0.0.0 torrentarb.xyz
 0.0.0.0 torrentart.com
 0.0.0.0 torrentasset.xyz
 0.0.0.0 torrentassets.xyz
@@ -56869,6 +56992,7 @@
 0.0.0.0 torrentdosfilmes.cyou
 0.0.0.0 torrentdosfilmes.in
 0.0.0.0 torrentdosfilmes.lol
+0.0.0.0 torrentdosfilmes.net
 0.0.0.0 torrentdosfilmes.shop
 0.0.0.0 torrentdosfilmes.tv
 0.0.0.0 torrentdosfilmes1.site
@@ -56879,7 +57003,6 @@
 0.0.0.0 torrentdosfilmes3.site
 0.0.0.0 torrentdosfilmes3.xyz
 0.0.0.0 torrentdosfilmes4.com
-0.0.0.0 torrentdosfilmeshd.site
 0.0.0.0 torrentdosfilmeshd.xyz
 0.0.0.0 torrentdosfilmeshd2.net
 0.0.0.0 torrentdosfilmeshd4.net
@@ -56973,6 +57096,7 @@
 0.0.0.0 torrentfilmeshd1.org
 0.0.0.0 torrentfilmeshd2.com
 0.0.0.0 torrentfilmeshd2.org
+0.0.0.0 torrentfilmeshd3.net
 0.0.0.0 torrentfilmeshds.net
 0.0.0.0 torrentfilmeshds.org
 0.0.0.0 torrentfilmeshdv2.org
@@ -56981,6 +57105,7 @@
 0.0.0.0 torrentfilmi.online
 0.0.0.0 torrentfilmindir.com
 0.0.0.0 torrentfilmseriestreaming.com
+0.0.0.0 torrentfind.com
 0.0.0.0 torrentfire.com
 0.0.0.0 torrentfire.net
 0.0.0.0 torrentfish.com
@@ -57088,6 +57213,7 @@
 0.0.0.0 torrentialityskeleton.surf
 0.0.0.0 torrentialmorel.homes
 0.0.0.0 torrentialplat.beer
+0.0.0.0 torrentialreign.com
 0.0.0.0 torrentialrow.study
 0.0.0.0 torrentialsecurity.com
 0.0.0.0 torrentialstorm.net
@@ -57207,6 +57333,7 @@
 0.0.0.0 torrentmac.net
 0.0.0.0 torrentmac.shop
 0.0.0.0 torrentmac.top
+0.0.0.0 torrentmac.xyz
 0.0.0.0 torrentman.fyi
 0.0.0.0 torrentman.vip
 0.0.0.0 torrentmanager.xyz
@@ -57278,6 +57405,7 @@
 0.0.0.0 torrento.co
 0.0.0.0 torrento.mx
 0.0.0.0 torrento.store
+0.0.0.0 torrento.xyz
 0.0.0.0 torrentodetective.com
 0.0.0.0 torrentoffroad.ca
 0.0.0.0 torrentofsteel.com
@@ -57300,6 +57428,7 @@
 0.0.0.0 torrentov.xyz
 0.0.0.0 torrentowash.com
 0.0.0.0 torrentoyna.xyz
+0.0.0.0 torrentoyun.net
 0.0.0.0 torrentoyun.xyz
 0.0.0.0 torrentoyundirekt.com
 0.0.0.0 torrentoyunindir.cc
@@ -57352,6 +57481,8 @@
 0.0.0.0 torrentproject.com
 0.0.0.0 torrentproject.se
 0.0.0.0 torrentproject.to
+0.0.0.0 torrentproject.xyz
+0.0.0.0 torrentproject2.net
 0.0.0.0 torrentprojects.top
 0.0.0.0 torrentproof.xyz
 0.0.0.0 torrentprotocol.com
@@ -57635,7 +57766,6 @@
 0.0.0.0 torrentsoftruth.net
 0.0.0.0 torrentsoftruth.org
 0.0.0.0 torrentsome148.com
-0.0.0.0 torrentsome160.com
 0.0.0.0 torrentsome174.com
 0.0.0.0 torrentsome177.com
 0.0.0.0 torrentsome178.com
@@ -57749,6 +57879,7 @@
 0.0.0.0 torrenttip256.top
 0.0.0.0 torrenttip257.top
 0.0.0.0 torrenttips.xyz
+0.0.0.0 torrentton.xyz
 0.0.0.0 torrenttool.com
 0.0.0.0 torrenttop102.com
 0.0.0.0 torrenttop134.com
@@ -58061,6 +58192,7 @@
 0.0.0.0 totalsportek-pro.space
 0.0.0.0 totalsportek.ac
 0.0.0.0 totalsportek.at
+0.0.0.0 totalsportek.cam
 0.0.0.0 totalsportek.cat
 0.0.0.0 totalsportek.ch
 0.0.0.0 totalsportek.me
@@ -58077,6 +58209,7 @@
 0.0.0.0 totalsporteki.rest
 0.0.0.0 totalsporteki.uno
 0.0.0.0 totalsportekk.is
+0.0.0.0 totalsportekk.pro
 0.0.0.0 totalsporteklive.net
 0.0.0.0 totalsporteks.link
 0.0.0.0 totalsporteks.net
@@ -58676,6 +58809,7 @@
 0.0.0.0 trolliz-lordfilm.ru
 0.0.0.0 trolls-lordfilms.cam
 0.0.0.0 trolls-multik-lordfilm.ru
+0.0.0.0 trollsq-lordfilm.ru
 0.0.0.0 trollss-lordfilms.ru
 0.0.0.0 trollu-lordfilm.ru
 0.0.0.0 tron-otmechennyy-bogom-lordfilm.ru
@@ -59448,6 +59582,7 @@
 0.0.0.0 unblockedapi.xyz
 0.0.0.0 unblockedbreakthrough.com
 0.0.0.0 unblockedcapital.com
+0.0.0.0 unblockedcargames.com
 0.0.0.0 unblockedchallenge.com
 0.0.0.0 unblockedchess.app
 0.0.0.0 unblockedchess.com
@@ -59848,6 +59983,7 @@
 0.0.0.0 uzasaushie-materialiq-lordfilm.ru
 0.0.0.0 uzasaushie-materialis-lordfilm.ru
 0.0.0.0 uzasaushie-materialiue-lordfilm.ru
+0.0.0.0 uzasaushie-materialiw-lordfilm.ru
 0.0.0.0 uzhas-amitivillya-lordfilm3.ru
 0.0.0.0 uzhas-amitvillyaa-lordfilm.ru
 0.0.0.0 uzhas-amitvillyad-lordfilm.ru
@@ -61800,6 +61936,7 @@
 0.0.0.0 warezbb.website
 0.0.0.0 warezbeast.net
 0.0.0.0 warezbin.com
+0.0.0.0 warezblog.xyz
 0.0.0.0 warezbomb.com
 0.0.0.0 warezbook.com
 0.0.0.0 warezbox.com
@@ -62763,6 +62900,7 @@
 0.0.0.0 xcine.hair
 0.0.0.0 xcine.info
 0.0.0.0 xcine.io
+0.0.0.0 xcine.lol
 0.0.0.0 xcine.me
 0.0.0.0 xcine.online
 0.0.0.0 xcine.ru
@@ -62922,6 +63060,7 @@
 0.0.0.0 xspeeds.eu
 0.0.0.0 xstreaming-cdn.org
 0.0.0.0 xstreaming.rip
+0.0.0.0 xstress.xyz
 0.0.0.0 xt7.pl
 0.0.0.0 xtaze.net
 0.0.0.0 xteve.de
@@ -63139,7 +63278,6 @@
 0.0.0.0 yesmovies-tv.lat
 0.0.0.0 yesmovies-us.online
 0.0.0.0 yesmovies.ag
-0.0.0.0 yesmovies.agency
 0.0.0.0 yesmovies.app
 0.0.0.0 yesmovies.asia
 0.0.0.0 yesmovies.at
@@ -64092,6 +64230,7 @@
 0.0.0.0 zhestokiy-romans-film-lordfilm.ru
 0.0.0.0 zhestokiy-romans-lordfilme.ru
 0.0.0.0 zhestokiy-stambul-lordfilme.ru
+0.0.0.0 zhibook.xyz
 0.0.0.0 zhikharka-lordfilme.ru
 0.0.0.0 zhil-byl-pes-lordfilm.ru
 0.0.0.0 zhila-byla-tsarewna-lordfilme.ru

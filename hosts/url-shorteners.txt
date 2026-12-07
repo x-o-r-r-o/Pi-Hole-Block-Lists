@@ -2,8 +2,8 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-06 11:53 UTC
-# Entries: 9570
+# Last modified: 2026-12-07 14:07 UTC
+# Entries: 9573
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -1294,7 +1294,6 @@
 0.0.0.0 bridg.ee
 0.0.0.0 bridge.dev
 0.0.0.0 brief.ly
-0.0.0.0 briefen.me
 0.0.0.0 brightestbeginning.me
 0.0.0.0 brightsci.io
 0.0.0.0 briidge.life
@@ -1540,6 +1539,7 @@
 0.0.0.0 chogoon.com
 0.0.0.0 chooze.me
 0.0.0.0 chop.ad
+0.0.0.0 choply.co
 0.0.0.0 chopurl.io
 0.0.0.0 chort.me
 0.0.0.0 chts.tw
@@ -2538,7 +2538,6 @@
 0.0.0.0 fiuhkt.com
 0.0.0.0 fixi.me
 0.0.0.0 fiy.no
-0.0.0.0 fjr24.com
 0.0.0.0 fkjp.5ab.xyz
 0.0.0.0 fl-y.com
 0.0.0.0 flameurl.com
@@ -3344,6 +3343,7 @@
 0.0.0.0 icanhaz.com
 0.0.0.0 ice.bio
 0.0.0.0 ice.bz
+0.0.0.0 ice.lol
 0.0.0.0 ichini.me
 0.0.0.0 icit.fr
 0.0.0.0 ick.li
@@ -3425,6 +3425,7 @@
 0.0.0.0 indeedhi.re
 0.0.0.0 indexure.com
 0.0.0.0 inds.me
+0.0.0.0 induknaga.xyz
 0.0.0.0 indvix.com
 0.0.0.0 indy.st
 0.0.0.0 inf.money
@@ -6036,6 +6037,7 @@
 0.0.0.0 qraus.com
 0.0.0.0 qrb.us
 0.0.0.0 qrbee.net
+0.0.0.0 qrbiolink.com
 0.0.0.0 qrcaard.com
 0.0.0.0 qrcc.io
 0.0.0.0 qrcc.me
@@ -6129,6 +6131,7 @@
 0.0.0.0 qxp.cz
 0.0.0.0 qxp.sk
 0.0.0.0 qzr2.com
+0.0.0.0 qzxva.com
 0.0.0.0 r-7.co
 0.0.0.0 r.babscon.com
 0.0.0.0 r.bioinfweb.info
@@ -6391,6 +6394,7 @@
 0.0.0.0 rtc.la
 0.0.0.0 rtfo.site
 0.0.0.0 rtk.tools
+0.0.0.0 rtr.sh
 0.0.0.0 rtube.nl
 0.0.0.0 rtvote.com
 0.0.0.0 rtxt.co
@@ -6744,7 +6748,6 @@
 0.0.0.0 short-link.me
 0.0.0.0 short-link.net
 0.0.0.0 short-ly.co
-0.0.0.0 short-me.me
 0.0.0.0 short-url.co
 0.0.0.0 short-url.link
 0.0.0.0 short-url.org
@@ -7333,6 +7336,7 @@
 0.0.0.0 snipqr.com
 0.0.0.0 snipr.com
 0.0.0.0 snipurl.com
+0.0.0.0 snipurl.me
 0.0.0.0 snipurl.net
 0.0.0.0 snipy.co
 0.0.0.0 snipzr.com
@@ -8155,7 +8159,6 @@
 0.0.0.0 tt.gt
 0.0.0.0 tt.vg
 0.0.0.0 ttad.me
-0.0.0.0 ttbad.com
 0.0.0.0 ttc.is
 0.0.0.0 ttcclear.io
 0.0.0.0 ttco.io
