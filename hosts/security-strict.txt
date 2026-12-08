@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-07 14:07 UTC
-# Entries: 3464
+# Last modified: 2026-12-08 14:24 UTC
+# Entries: 3408
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -19,7 +19,6 @@
 0.0.0.0 000free.us
 0.0.0.0 000nethost.com
 0.0.0.0 000space.com
-0.0.0.0 000webapp.com
 0.0.0.0 000webhost.com
 0.0.0.0 000webhost.info
 0.0.0.0 000webhostapp.com
@@ -82,7 +81,6 @@
 0.0.0.0 1hwy.com
 0.0.0.0 1ll.us
 0.0.0.0 1pt.co
-0.0.0.0 1qw.us
 0.0.0.0 1shop.de
 0.0.0.0 1sweethost.com
 0.0.0.0 1tt.net
@@ -156,7 +154,6 @@
 0.0.0.0 4dq.com
 0.0.0.0 4everland.app
 0.0.0.0 4everland.io
-0.0.0.0 4irc.com
 0.0.0.0 4khdcamera.com
 0.0.0.0 4kp.de
 0.0.0.0 4mydomain.com
@@ -240,7 +237,6 @@
 0.0.0.0 abhalten.de
 0.0.0.0 abhauen.de
 0.0.0.0 abklappern.de
-0.0.0.0 abledns.com
 0.0.0.0 abmetalmecanica.com
 0.0.0.0 about.lc
 0.0.0.0 abrdns.com
@@ -270,7 +266,6 @@
 0.0.0.0 aidyn.net
 0.0.0.0 aintno.info
 0.0.0.0 airlinemeals.net
-0.0.0.0 airset.com
 0.0.0.0 al6.de
 0.0.0.0 alavps.com
 0.0.0.0 albertn.ru
@@ -293,7 +288,6 @@
 0.0.0.0 amurt.org.uk
 0.0.0.0 amz.run
 0.0.0.0 an-erster-stelle.de
-0.0.0.0 anal-slavery.com
 0.0.0.0 anastasion.com
 0.0.0.0 and-friends.de
 0.0.0.0 and-you.de
@@ -339,11 +333,9 @@
 0.0.0.0 at-band-camp.net
 0.0.0.0 at.cr
 0.0.0.0 at.st
-0.0.0.0 atd.hk
 0.0.0.0 ath.cx
 0.0.0.0 atholdinginc.com
 0.0.0.0 atlantatruckdrivingschool.us
-0.0.0.0 atsnx.com
 0.0.0.0 atspace.biz
 0.0.0.0 atspace.co.uk
 0.0.0.0 atspace.com
@@ -361,7 +353,6 @@
 0.0.0.0 autumnhillsapts.com
 0.0.0.0 avandns.com
 0.0.0.0 avrupa-atakoy.com
-0.0.0.0 avrupa-koru.com
 0.0.0.0 avrupaatakoy.com
 0.0.0.0 aw3.de
 0.0.0.0 awiki.org
@@ -383,7 +374,6 @@
 0.0.0.0 bagus.org
 0.0.0.0 baikabibai.com
 0.0.0.0 bakli.ru
-0.0.0.0 bakoweb.com
 0.0.0.0 ballern.de
 0.0.0.0 bandungberita.com
 0.0.0.0 bappy.com
@@ -430,7 +420,6 @@
 0.0.0.0 blackblogs.org
 0.0.0.0 blacknapkins.org
 0.0.0.0 blankproxies.co.uk
-0.0.0.0 blatnet.com
 0.0.0.0 blink.hirebiz.com
 0.0.0.0 blinklab.com
 0.0.0.0 blinkweb.com
@@ -445,7 +434,6 @@
 0.0.0.0 bloggt.de
 0.0.0.0 blogmonster.de
 0.0.0.0 blogsite.org
-0.0.0.0 blogsite.xyz
 0.0.0.0 blogspot.ae
 0.0.0.0 blogspot.al
 0.0.0.0 blogspot.am
@@ -486,8 +474,6 @@
 0.0.0.0 blogspot.cz
 0.0.0.0 blogspot.de
 0.0.0.0 blogspot.dk
-0.0.0.0 blogspot.es
-0.0.0.0 blogspot.eu
 0.0.0.0 blogspot.fi
 0.0.0.0 blogspot.fr
 0.0.0.0 blogspot.gr
@@ -693,7 +679,6 @@
 0.0.0.0 co.gp
 0.0.0.0 co19.kr
 0.0.0.0 coalnet.ru
-0.0.0.0 coccimiglio.net
 0.0.0.0 codns.com
 0.0.0.0 colegiotorrevilano.es
 0.0.0.0 collegefan.org
@@ -713,7 +698,6 @@
 0.0.0.0 compuinter.com
 0.0.0.0 computersforpeace.net
 0.0.0.0 compy.ca
-0.0.0.0 comsui.com
 0.0.0.0 comxa.com
 0.0.0.0 con-ip.com
 0.0.0.0 conditsis.com
@@ -784,7 +768,6 @@
 0.0.0.0 darkworlds.org
 0.0.0.0 darweb.com
 0.0.0.0 daveengineer.com
-0.0.0.0 davidsagar.com
 0.0.0.0 dcr.sehlat.io
 0.0.0.0 dd-dns.de
 0.0.0.0 ddl2.pl
@@ -916,7 +899,6 @@
 0.0.0.0 dnsrd.com
 0.0.0.0 dnsup.net
 0.0.0.0 dnsupdate.info
-0.0.0.0 dnyp.com
 0.0.0.0 dob.jp
 0.0.0.0 does-it.net
 0.0.0.0 doesntexist.com
@@ -1098,7 +1080,6 @@
 0.0.0.0 edoctransfer.com
 0.0.0.0 edu.eu
 0.0.0.0 eduarmor.com
-0.0.0.0 educatorpage.com
 0.0.0.0 educatorpages.com
 0.0.0.0 edvrddns.com
 0.0.0.0 efacturas.net
@@ -1110,7 +1091,6 @@
 0.0.0.0 eicp.net
 0.0.0.0 eiresol.com
 0.0.0.0 elangtama.com
-0.0.0.0 elaynah.com
 0.0.0.0 elcano-ipfs.workers.dev
 0.0.0.0 elchemi.com
 0.0.0.0 elementfx.com
@@ -1177,7 +1157,6 @@
 0.0.0.0 eurotank.ro
 0.0.0.0 ev.de
 0.0.0.0 eva.hk
-0.0.0.0 events-games.com
 0.0.0.0 everton.com
 0.0.0.0 evils.in
 0.0.0.0 evs.net.br
@@ -1229,7 +1208,6 @@
 0.0.0.0 filedropper.com
 0.0.0.0 filelu.com
 0.0.0.0 files.bz
-0.0.0.0 fileurls.com
 0.0.0.0 filme.lc
 0.0.0.0 fin-tech.com
 0.0.0.0 financecryptoworld.com
@@ -1296,7 +1274,6 @@
 0.0.0.0 free.nf
 0.0.0.0 freeasphost.net
 0.0.0.0 freeblog.biz
-0.0.0.0 freebookspot.es
 0.0.0.0 freecities.com
 0.0.0.0 freecluster.eu
 0.0.0.0 freeddns.com
@@ -1477,7 +1454,6 @@
 0.0.0.0 gr-site.com
 0.0.0.0 gr.gp
 0.0.0.0 gr.kg
-0.0.0.0 gr8domain.biz
 0.0.0.0 gr8name.biz
 0.0.0.0 grabify.org
 0.0.0.0 graffiti.net
@@ -1509,7 +1485,6 @@
 0.0.0.0 gw1.org
 0.0.0.0 h-o-s-t.name
 0.0.0.0 h.gp
-0.0.0.0 h0stname.net
 0.0.0.0 h1x.com
 0.0.0.0 h4ck.me
 0.0.0.0 h4g3z1-dyndns.web.app
@@ -1652,7 +1627,6 @@
 0.0.0.0 id.gp
 0.0.0.0 id.web.id
 0.0.0.0 ideasciviles.com
-0.0.0.0 idigo.org
 0.0.0.0 idiot24.de
 0.0.0.0 idleplay.net
 0.0.0.0 iego.cn
@@ -1704,7 +1678,6 @@
 0.0.0.0 info-com.de
 0.0.0.0 info-home.de
 0.0.0.0 info.cm
-0.0.0.0 info.gf
 0.0.0.0 info.nu
 0.0.0.0 info.tm
 0.0.0.0 info24h.de
@@ -1756,7 +1729,6 @@
 0.0.0.0 ipv64.de
 0.0.0.0 ipv64.net
 0.0.0.0 ir.gp
-0.0.0.0 irc-chat.org
 0.0.0.0 is-a-anarchist.com
 0.0.0.0 is-a-blogger.com
 0.0.0.0 is-a-bookkeeper.com
@@ -1869,7 +1841,6 @@
 0.0.0.0 iu4ever.org
 0.0.0.0 iugaming.com
 0.0.0.0 ivc.cc
-0.0.0.0 ix.tc
 0.0.0.0 ixeo.com
 0.0.0.0 iz.rs
 0.0.0.0 j55.eu
@@ -1895,11 +1866,9 @@
 0.0.0.0 joe.dj
 0.0.0.0 jomblo.asia
 0.0.0.0 jonward.com
-0.0.0.0 joo3.com
 0.0.0.0 joomla.com
 0.0.0.0 jp.gp
 0.0.0.0 jpe.gs
-0.0.0.0 jpn.ph
 0.0.0.0 ju.mp
 0.0.0.0 jump2me.com
 0.0.0.0 jumpingcrab.com
@@ -1955,7 +1924,6 @@
 0.0.0.0 kortlink.dk
 0.0.0.0 kozow.com
 0.0.0.0 kr.gp
-0.0.0.0 kraftonevent.com
 0.0.0.0 kre.cc
 0.0.0.0 kro.kr
 0.0.0.0 ksk-saratov.ru
@@ -2032,6 +2000,7 @@
 0.0.0.0 lmy.de
 0.0.0.0 lnk.do
 0.0.0.0 lnk.ink
+0.0.0.0 lnk.ua
 0.0.0.0 lnkz.at
 0.0.0.0 loadteam.com
 0.0.0.0 loca.lt
@@ -2091,7 +2060,6 @@
 0.0.0.0 maskvpn.cc
 0.0.0.0 maskvpn.org
 0.0.0.0 maurinfor.com
-0.0.0.0 mcsoft.org
 0.0.0.0 mcv.kr
 0.0.0.0 mcwrite.net
 0.0.0.0 mdbgo.io
@@ -2132,7 +2100,6 @@
 0.0.0.0 mikecartwright.net
 0.0.0.0 mil.nf
 0.0.0.0 mindhackers.org
-0.0.0.0 mindnmagick.com
 0.0.0.0 mine.bz
 0.0.0.0 mine.nu
 0.0.0.0 minecraft.pe
@@ -2160,7 +2127,6 @@
 0.0.0.0 mobie.in
 0.0.0.0 mobile.web.tr
 0.0.0.0 mobinteg.com
-0.0.0.0 moneyash.top
 0.0.0.0 moneyhome.biz
 0.0.0.0 monopolepower.com
 0.0.0.0 moonangel.com
@@ -2239,7 +2205,6 @@
 0.0.0.0 myfunnelish.com
 0.0.0.0 mygamesonline.org
 0.0.0.0 myhome-server.de
-0.0.0.0 myhome.cx
 0.0.0.0 myhouse.tv
 0.0.0.0 myip.org
 0.0.0.0 myiphost.com
@@ -2275,7 +2240,6 @@
 0.0.0.0 mysecondarydns.com
 0.0.0.0 mysecuritycamera.com
 0.0.0.0 mysecuritycamera.net
-0.0.0.0 mysecuritycamera.org
 0.0.0.0 myserver.org
 0.0.0.0 mysite.com
 0.0.0.0 mysterium.network
@@ -2360,7 +2324,6 @@
 0.0.0.0 nodepay.org
 0.0.0.0 nodns.ca
 0.0.0.0 nofeeshost.com
-0.0.0.0 noip-monitor.com
 0.0.0.0 noip.at
 0.0.0.0 noip.biz
 0.0.0.0 noip.com
@@ -2377,7 +2340,6 @@
 0.0.0.0 noipdns.net
 0.0.0.0 noipdns.org
 0.0.0.0 noipfreedns.com
-0.0.0.0 noiptos.com
 0.0.0.0 nokojp.shop
 0.0.0.0 notici.as
 0.0.0.0 novamov.com
@@ -2385,7 +2347,6 @@
 0.0.0.0 now-dns.com
 0.0.0.0 now-dns.net
 0.0.0.0 now-dns.org
-0.0.0.0 now.im
 0.0.0.0 now.lc
 0.0.0.0 nowddns.com
 0.0.0.0 npx.de
@@ -2401,22 +2362,20 @@
 0.0.0.0 ns360.info
 0.0.0.0 nsfera.pl
 0.0.0.0 nsignal.net
-0.0.0.0 nstratus.com
 0.0.0.0 nsupdate.info
 0.0.0.0 nufszone.com
-0.0.0.0 nx.tc
 0.0.0.0 nyc.mn
 0.0.0.0 o-f.com
 0.0.0.0 o-link.top
 0.0.0.0 o-r.kr
 0.0.0.0 o.gp
 0.0.0.0 ocry.com
-0.0.0.0 ods.org
 0.0.0.0 oemdns.com
 0.0.0.0 of-love.de
 0.0.0.0 office-on-the.net
 0.0.0.0 officialsitebuilder.com
 0.0.0.0 oganilirkab.go.id
+0.0.0.0 ogj.cc
 0.0.0.0 ohbah.com
 0.0.0.0 ohi.tw
 0.0.0.0 ohw.tf
@@ -2521,7 +2480,6 @@
 0.0.0.0 pchelp-24.com
 0.0.0.0 pciqub.org
 0.0.0.0 pcriot.com
-0.0.0.0 pdns.cz
 0.0.0.0 pe.gp
 0.0.0.0 pe.hu
 0.0.0.0 peachyweb.com
@@ -2558,7 +2516,6 @@
 0.0.0.0 pihpc.net
 0.0.0.0 pihq.net
 0.0.0.0 pii.at
-0.0.0.0 piii.net
 0.0.0.0 pinggy.link
 0.0.0.0 pirchio.com
 0.0.0.0 piroge.com
@@ -2632,7 +2589,6 @@
 0.0.0.0 ptchat.net
 0.0.0.0 publicvm.com
 0.0.0.0 pudim.info
-0.0.0.0 punked.us
 0.0.0.0 pureproxies.io
 0.0.0.0 pxlme.me
 0.0.0.0 pyproxy.com
@@ -2666,8 +2622,6 @@
 0.0.0.0 radiogirl.fm
 0.0.0.0 radiola.club
 0.0.0.0 radishvpn.com
-0.0.0.0 rapidshare.com
-0.0.0.0 rapidshare.de
 0.0.0.0 rapidshare.se
 0.0.0.0 rarerental.com
 0.0.0.0 raspberryip.com
@@ -2713,7 +2667,6 @@
 0.0.0.0 royalwebhosting.net
 0.0.0.0 rplg.co
 0.0.0.0 rpz.su
-0.0.0.0 rr.nu
 0.0.0.0 rtam.net
 0.0.0.0 ru.cm
 0.0.0.0 ru.gp
@@ -2770,7 +2723,6 @@
 0.0.0.0 selfip.info
 0.0.0.0 selfip.net
 0.0.0.0 selfip.org
-0.0.0.0 sellclassics.com
 0.0.0.0 sells-for-less.com
 0.0.0.0 sells-for-u.com
 0.0.0.0 sells-it.net
@@ -2915,7 +2867,6 @@
 0.0.0.0 spide.network
 0.0.0.0 sport-pro.de
 0.0.0.0 sportsontheweb.net
-0.0.0.0 spottt.com
 0.0.0.0 spr.io
 0.0.0.0 spruz.com
 0.0.0.0 sql01.com
@@ -2984,7 +2935,6 @@
 0.0.0.0 system-ns.com
 0.0.0.0 system-ns.net
 0.0.0.0 systemsecurenow.icu
-0.0.0.0 systes.net
 0.0.0.0 sytes.net
 0.0.0.0 t.gp
 0.0.0.0 t28.net
@@ -3023,13 +2973,12 @@
 0.0.0.0 tftpd.net
 0.0.0.0 tgssys.com
 0.0.0.0 th.gp
-0.0.0.0 thaieasydns.com
 0.0.0.0 thamboli.co.za
 0.0.0.0 thatip.com
 0.0.0.0 thd.cc
 0.0.0.0 thddns.net
 0.0.0.0 the-button.com
-0.0.0.0 theblacklist.org
+0.0.0.0 the-finance-world.com
 0.0.0.0 thehomeserver.net
 0.0.0.0 themcmillans.org
 0.0.0.0 thenest.org
@@ -3099,7 +3048,6 @@
 0.0.0.0 tvlinux.com
 0.0.0.0 tw.gp
 0.0.0.0 tw1.ru
-0.0.0.0 twilight.ws
 0.0.0.0 twilightparadox.com
 0.0.0.0 twodns.de
 0.0.0.0 twsuser.com
@@ -3245,7 +3193,6 @@
 0.0.0.0 vpn64.de
 0.0.0.0 vpndns.net
 0.0.0.0 vpnplus.to
-0.0.0.0 vpntraki.com
 0.0.0.0 vpnx.nl
 0.0.0.0 vr.lt
 0.0.0.0 vuzelia.com
@@ -3342,7 +3289,6 @@
 0.0.0.0 wirevpn.cc
 0.0.0.0 wirevpn.io
 0.0.0.0 with.mirkforce.de
-0.0.0.0 wmhelp.com
 0.0.0.0 wolmerica.com
 0.0.0.0 womenclothingtoday.com
 0.0.0.0 work.gd
@@ -3441,7 +3387,6 @@
 0.0.0.0 z86.ru
 0.0.0.0 za.com
 0.0.0.0 za.gp
-0.0.0.0 zaantek.net
 0.0.0.0 zabc.net
 0.0.0.0 zaibar.ro
 0.0.0.0 zalil.ru
@@ -3453,7 +3398,6 @@
 0.0.0.0 ze.am
 0.0.0.0 zeabur.app
 0.0.0.0 zeitr.ch
-0.0.0.0 zelslonik.info
 0.0.0.0 zicp.fun
 0.0.0.0 zicp.net
 0.0.0.0 ziddu.com

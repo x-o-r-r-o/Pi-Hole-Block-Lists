@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-07 14:07 UTC
-# Entries: 3464
+# Last modified: 2026-12-08 14:24 UTC
+# Entries: 3408
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -19,7 +19,6 @@
 000free.us
 000nethost.com
 000space.com
-000webapp.com
 000webhost.com
 000webhost.info
 000webhostapp.com
@@ -82,7 +81,6 @@
 1hwy.com
 1ll.us
 1pt.co
-1qw.us
 1shop.de
 1sweethost.com
 1tt.net
@@ -156,7 +154,6 @@
 4dq.com
 4everland.app
 4everland.io
-4irc.com
 4khdcamera.com
 4kp.de
 4mydomain.com
@@ -240,7 +237,6 @@ abhacken.de
 abhalten.de
 abhauen.de
 abklappern.de
-abledns.com
 abmetalmecanica.com
 about.lc
 abrdns.com
@@ -270,7 +266,6 @@ agropeople.ru
 aidyn.net
 aintno.info
 airlinemeals.net
-airset.com
 al6.de
 alavps.com
 albertn.ru
@@ -293,7 +288,6 @@ amsprich.com
 amurt.org.uk
 amz.run
 an-erster-stelle.de
-anal-slavery.com
 anastasion.com
 and-friends.de
 and-you.de
@@ -339,11 +333,9 @@ asuscomm.com
 at-band-camp.net
 at.cr
 at.st
-atd.hk
 ath.cx
 atholdinginc.com
 atlantatruckdrivingschool.us
-atsnx.com
 atspace.biz
 atspace.co.uk
 atspace.com
@@ -361,7 +353,6 @@ autoipset.com
 autumnhillsapts.com
 avandns.com
 avrupa-atakoy.com
-avrupa-koru.com
 avrupaatakoy.com
 aw3.de
 awiki.org
@@ -383,7 +374,6 @@ badfriend.org
 bagus.org
 baikabibai.com
 bakli.ru
-bakoweb.com
 ballern.de
 bandungberita.com
 bappy.com
@@ -430,7 +420,6 @@ blackapplehost.com
 blackblogs.org
 blacknapkins.org
 blankproxies.co.uk
-blatnet.com
 blink.hirebiz.com
 blinklab.com
 blinkweb.com
@@ -445,7 +434,6 @@ blogdns.org
 bloggt.de
 blogmonster.de
 blogsite.org
-blogsite.xyz
 blogspot.ae
 blogspot.al
 blogspot.am
@@ -486,8 +474,6 @@ blogspot.com.uy
 blogspot.cz
 blogspot.de
 blogspot.dk
-blogspot.es
-blogspot.eu
 blogspot.fi
 blogspot.fr
 blogspot.gr
@@ -693,7 +679,6 @@ co.com
 co.gp
 co19.kr
 coalnet.ru
-coccimiglio.net
 codns.com
 colegiotorrevilano.es
 collegefan.org
@@ -713,7 +698,6 @@ compress.to
 compuinter.com
 computersforpeace.net
 compy.ca
-comsui.com
 comxa.com
 con-ip.com
 conditsis.com
@@ -784,7 +768,6 @@ darktech.org
 darkworlds.org
 darweb.com
 daveengineer.com
-davidsagar.com
 dcr.sehlat.io
 dd-dns.de
 ddl2.pl
@@ -916,7 +899,6 @@ dnspod.cn
 dnsrd.com
 dnsup.net
 dnsupdate.info
-dnyp.com
 dob.jp
 does-it.net
 doesntexist.com
@@ -1098,7 +1080,6 @@ edgeone.dev
 edoctransfer.com
 edu.eu
 eduarmor.com
-educatorpage.com
 educatorpages.com
 edvrddns.com
 efacturas.net
@@ -1110,7 +1091,6 @@ ehom.cn
 eicp.net
 eiresol.com
 elangtama.com
-elaynah.com
 elcano-ipfs.workers.dev
 elchemi.com
 elementfx.com
@@ -1177,7 +1157,6 @@ europa.lc
 eurotank.ro
 ev.de
 eva.hk
-events-games.com
 everton.com
 evils.in
 evs.net.br
@@ -1229,7 +1208,6 @@ filecache.de
 filedropper.com
 filelu.com
 files.bz
-fileurls.com
 filme.lc
 fin-tech.com
 financecryptoworld.com
@@ -1296,7 +1274,6 @@ free.lc
 free.nf
 freeasphost.net
 freeblog.biz
-freebookspot.es
 freecities.com
 freecluster.eu
 freeddns.com
@@ -1477,7 +1454,6 @@ govt.hu
 gr-site.com
 gr.gp
 gr.kg
-gr8domain.biz
 gr8name.biz
 grabify.org
 graffiti.net
@@ -1509,7 +1485,6 @@ gw.lt
 gw1.org
 h-o-s-t.name
 h.gp
-h0stname.net
 h1x.com
 h4ck.me
 h4g3z1-dyndns.web.app
@@ -1652,7 +1627,6 @@ ics.tw
 id.gp
 id.web.id
 ideasciviles.com
-idigo.org
 idiot24.de
 idleplay.net
 iego.cn
@@ -1704,7 +1678,6 @@ inflict.us
 info-com.de
 info-home.de
 info.cm
-info.gf
 info.nu
 info.tm
 info24h.de
@@ -1756,7 +1729,6 @@ ipv6-api.iproyal.com
 ipv64.de
 ipv64.net
 ir.gp
-irc-chat.org
 is-a-anarchist.com
 is-a-blogger.com
 is-a-bookkeeper.com
@@ -1869,7 +1841,6 @@ itzzm.com
 iu4ever.org
 iugaming.com
 ivc.cc
-ix.tc
 ixeo.com
 iz.rs
 j55.eu
@@ -1895,11 +1866,9 @@ job.ec
 joe.dj
 jomblo.asia
 jonward.com
-joo3.com
 joomla.com
 jp.gp
 jpe.gs
-jpn.ph
 ju.mp
 jump2me.com
 jumpingcrab.com
@@ -1955,7 +1924,6 @@ konubinix.eu
 kortlink.dk
 kozow.com
 kr.gp
-kraftonevent.com
 kre.cc
 kro.kr
 ksk-saratov.ru
@@ -2032,6 +2000,7 @@ llink.to
 lmy.de
 lnk.do
 lnk.ink
+lnk.ua
 lnkz.at
 loadteam.com
 loca.lt
@@ -2091,7 +2060,6 @@ mashstaffing.com
 maskvpn.cc
 maskvpn.org
 maurinfor.com
-mcsoft.org
 mcv.kr
 mcwrite.net
 mdbgo.io
@@ -2132,7 +2100,6 @@ mikata.ru
 mikecartwright.net
 mil.nf
 mindhackers.org
-mindnmagick.com
 mine.bz
 mine.nu
 minecraft.pe
@@ -2160,7 +2127,6 @@ mobi.ps
 mobie.in
 mobile.web.tr
 mobinteg.com
-moneyash.top
 moneyhome.biz
 monopolepower.com
 moonangel.com
@@ -2239,7 +2205,6 @@ myftpupload.com
 myfunnelish.com
 mygamesonline.org
 myhome-server.de
-myhome.cx
 myhouse.tv
 myip.org
 myiphost.com
@@ -2275,7 +2240,6 @@ mysaol.com
 mysecondarydns.com
 mysecuritycamera.com
 mysecuritycamera.net
-mysecuritycamera.org
 myserver.org
 mysite.com
 mysterium.network
@@ -2360,7 +2324,6 @@ nodepay.ai
 nodepay.org
 nodns.ca
 nofeeshost.com
-noip-monitor.com
 noip.at
 noip.biz
 noip.com
@@ -2377,7 +2340,6 @@ noipdns.com
 noipdns.net
 noipdns.org
 noipfreedns.com
-noiptos.com
 nokojp.shop
 notici.as
 novamov.com
@@ -2385,7 +2347,6 @@ novgaz-rzn.ru
 now-dns.com
 now-dns.net
 now-dns.org
-now.im
 now.lc
 nowddns.com
 npx.de
@@ -2401,22 +2362,20 @@ ns3.name
 ns360.info
 nsfera.pl
 nsignal.net
-nstratus.com
 nsupdate.info
 nufszone.com
-nx.tc
 nyc.mn
 o-f.com
 o-link.top
 o-r.kr
 o.gp
 ocry.com
-ods.org
 oemdns.com
 of-love.de
 office-on-the.net
 officialsitebuilder.com
 oganilirkab.go.id
+ogj.cc
 ohbah.com
 ohi.tw
 ohw.tf
@@ -2521,7 +2480,6 @@ pce-cihazlari.com.tr
 pchelp-24.com
 pciqub.org
 pcriot.com
-pdns.cz
 pe.gp
 pe.hu
 peachyweb.com
@@ -2558,7 +2516,6 @@ pihpc.com
 pihpc.net
 pihq.net
 pii.at
-piii.net
 pinggy.link
 pirchio.com
 piroge.com
@@ -2632,7 +2589,6 @@ pt.kg
 ptchat.net
 publicvm.com
 pudim.info
-punked.us
 pureproxies.io
 pxlme.me
 pyproxy.com
@@ -2666,8 +2622,6 @@ ra4wvpn.com
 radiogirl.fm
 radiola.club
 radishvpn.com
-rapidshare.com
-rapidshare.de
 rapidshare.se
 rarerental.com
 raspberryip.com
@@ -2713,7 +2667,6 @@ royal-host.com
 royalwebhosting.net
 rplg.co
 rpz.su
-rr.nu
 rtam.net
 ru.cm
 ru.gp
@@ -2770,7 +2723,6 @@ selfip.com
 selfip.info
 selfip.net
 selfip.org
-sellclassics.com
 sells-for-less.com
 sells-for-u.com
 sells-it.net
@@ -2915,7 +2867,6 @@ spelar.se
 spide.network
 sport-pro.de
 sportsontheweb.net
-spottt.com
 spr.io
 spruz.com
 sql01.com
@@ -2984,7 +2935,6 @@ sysadminetworks.com
 system-ns.com
 system-ns.net
 systemsecurenow.icu
-systes.net
 sytes.net
 t.gp
 t28.net
@@ -3023,13 +2973,12 @@ texasdollies.com
 tftpd.net
 tgssys.com
 th.gp
-thaieasydns.com
 thamboli.co.za
 thatip.com
 thd.cc
 thddns.net
 the-button.com
-theblacklist.org
+the-finance-world.com
 thehomeserver.net
 themcmillans.org
 thenest.org
@@ -3099,7 +3048,6 @@ tutorial-blog.net
 tvlinux.com
 tw.gp
 tw1.ru
-twilight.ws
 twilightparadox.com
 twodns.de
 twsuser.com
@@ -3245,7 +3193,6 @@ vpn.net.br
 vpn64.de
 vpndns.net
 vpnplus.to
-vpntraki.com
 vpnx.nl
 vr.lt
 vuzelia.com
@@ -3342,7 +3289,6 @@ wirevpn.app
 wirevpn.cc
 wirevpn.io
 with.mirkforce.de
-wmhelp.com
 wolmerica.com
 womenclothingtoday.com
 work.gd
@@ -3441,7 +3387,6 @@ z0d.eu
 z86.ru
 za.com
 za.gp
-zaantek.net
 zabc.net
 zaibar.ro
 zalil.ru
@@ -3453,7 +3398,6 @@ zapto.xyz
 ze.am
 zeabur.app
 zeitr.ch
-zelslonik.info
 zicp.fun
 zicp.net
 ziddu.com

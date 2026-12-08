@@ -3,8 +3,8 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-07 14:07 UTC
-! Entries: 3698
+! Last modified: 2026-12-08 14:24 UTC
+! Entries: 3643
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -1103,7 +1103,6 @@
 ||000free.us^
 ||000nethost.com^
 ||000space.com^
-||000webapp.com^
 ||000webhost.com^
 ||000webhost.info^
 ||000webhostapp.com^
@@ -1166,7 +1165,6 @@
 ||1hwy.com^
 ||1ll.us^
 ||1pt.co^
-||1qw.us^
 ||1shop.de^
 ||1sweethost.com^
 ||1tt.net^
@@ -1238,7 +1236,6 @@
 ||4dq.com^
 ||4everland.app^
 ||4everland.io^
-||4irc.com^
 ||4khdcamera.com^
 ||4kp.de^
 ||4mydomain.com^
@@ -1321,7 +1318,6 @@
 ||abhalten.de^
 ||abhauen.de^
 ||abklappern.de^
-||abledns.com^
 ||abmetalmecanica.com^
 ||about.lc^
 ||abrdns.com^
@@ -1350,7 +1346,6 @@
 ||aidyn.net^
 ||aintno.info^
 ||airlinemeals.net^
-||airset.com^
 ||al6.de^
 ||alavps.com^
 ||albertn.ru^
@@ -1373,7 +1368,6 @@
 ||amurt.org.uk^
 ||amz.run^
 ||an-erster-stelle.de^
-||anal-slavery.com^
 ||anastasion.com^
 ||and-friends.de^
 ||and-you.de^
@@ -1418,11 +1412,9 @@
 ||at-band-camp.net^
 ||at.cr^
 ||at.st^
-||atd.hk^
 ||ath.cx^
 ||atholdinginc.com^
 ||atlantatruckdrivingschool.us^
-||atsnx.com^
 ||atspace.co.uk^
 ||atspace.com^
 ||atspace.org^
@@ -1439,7 +1431,6 @@
 ||autumnhillsapts.com^
 ||avandns.com^
 ||avrupa-atakoy.com^
-||avrupa-koru.com^
 ||avrupaatakoy.com^
 ||aw3.de^
 ||awiki.org^
@@ -1461,7 +1452,6 @@
 ||bagus.org^
 ||baikabibai.com^
 ||bakli.ru^
-||bakoweb.com^
 ||ballern.de^
 ||bandungberita.com^
 ||bappy.com^
@@ -1508,7 +1498,6 @@
 ||blackblogs.org^
 ||blacknapkins.org^
 ||blankproxies.co.uk^
-||blatnet.com^
 ||blink.hirebiz.com^
 ||blinklab.com^
 ||blinkweb.com^
@@ -1523,7 +1512,6 @@
 ||bloggt.de^
 ||blogmonster.de^
 ||blogsite.org^
-||blogsite.xyz^
 ||blogspot.ae^
 ||blogspot.al^
 ||blogspot.am^
@@ -1562,8 +1550,6 @@
 ||blogspot.cz^
 ||blogspot.de^
 ||blogspot.dk^
-||blogspot.es^
-||blogspot.eu^
 ||blogspot.fi^
 ||blogspot.fr^
 ||blogspot.gr^
@@ -1752,7 +1738,6 @@
 ||co.gp^
 ||co19.kr^
 ||coalnet.ru^
-||coccimiglio.net^
 ||codns.com^
 ||colegiotorrevilano.es^
 ||collegefan.org^
@@ -1771,7 +1756,6 @@
 ||compuinter.com^
 ||computersforpeace.net^
 ||compy.ca^
-||comsui.com^
 ||comxa.com^
 ||con-ip.com^
 ||conditsis.com^
@@ -1836,7 +1820,6 @@
 ||darkworlds.org^
 ||darweb.com^
 ||daveengineer.com^
-||davidsagar.com^
 ||dcr.sehlat.io^
 ||dd-dns.de^
 ||ddl2.pl^
@@ -1959,7 +1942,6 @@
 ||dnsrd.com^
 ||dnsup.net^
 ||dnsupdate.info^
-||dnyp.com^
 ||dob.jp^
 ||does-it.net^
 ||doesntexist.com^
@@ -2133,7 +2115,6 @@
 ||edoctransfer.com^
 ||edu.eu^
 ||eduarmor.com^
-||educatorpage.com^
 ||educatorpages.com^
 ||edvrddns.com^
 ||efacturas.net^
@@ -2145,7 +2126,6 @@
 ||eicp.net^
 ||eiresol.com^
 ||elangtama.com^
-||elaynah.com^
 ||elcano-ipfs.workers.dev^
 ||elchemi.com^
 ||elementfx.com^
@@ -2208,7 +2188,6 @@
 ||eurotank.ro^
 ||ev.de^
 ||eva.hk^
-||events-games.com^
 ||everton.com^
 ||evils.in^
 ||evs.net.br^
@@ -2258,7 +2237,6 @@
 ||filedropper.com^
 ||filelu.com^
 ||files.bz^
-||fileurls.com^
 ||filme.lc^
 ||fin-tech.com^
 ||financecryptoworld.com^
@@ -2317,7 +2295,6 @@
 ||free.lc^
 ||free.nf^
 ||freeasphost.net^
-||freebookspot.es^
 ||freecities.com^
 ||freecluster.eu^
 ||freeddns.com^
@@ -2516,7 +2493,6 @@
 ||gw.lt^
 ||gw1.org^
 ||h.gp^
-||h0stname.net^
 ||h1x.com^
 ||h4ck.me^
 ||h4g3z1-dyndns.web.app^
@@ -2652,7 +2628,6 @@
 ||id.gp^
 ||id.web.id^
 ||ideasciviles.com^
-||idigo.org^
 ||idiot24.de^
 ||idleplay.net^
 ||iego.cn^
@@ -2703,7 +2678,6 @@
 ||inflict.us^
 ||info-com.de^
 ||info-home.de^
-||info.gf^
 ||info.nu^
 ||info.tm^
 ||info24h.de^
@@ -2754,7 +2728,6 @@
 ||ipv64.de^
 ||ipv64.net^
 ||ir.gp^
-||irc-chat.org^
 ||is-a-anarchist.com^
 ||is-a-blogger.com^
 ||is-a-bookkeeper.com^
@@ -2862,7 +2835,6 @@
 ||itzzm.com^
 ||iu4ever.org^
 ||iugaming.com^
-||ix.tc^
 ||ixeo.com^
 ||iz.rs^
 ||j55.eu^
@@ -2887,11 +2859,9 @@
 ||job.ec^
 ||joe.dj^
 ||jonward.com^
-||joo3.com^
 ||joomla.com^
 ||jp.gp^
 ||jpe.gs^
-||jpn.ph^
 ||ju.mp^
 ||jump2me.com^
 ||jumpingcrab.com^
@@ -2945,7 +2915,6 @@
 ||kortlink.dk^
 ||kozow.com^
 ||kr.gp^
-||kraftonevent.com^
 ||kro.kr^
 ||ksk-saratov.ru^
 ||kulichki.net^
@@ -3017,6 +2986,7 @@
 ||llink.to^
 ||lmy.de^
 ||lnk.do^
+||lnk.ua^
 ||lnkz.at^
 ||loadteam.com^
 ||loca.lt^
@@ -3072,7 +3042,6 @@
 ||mashstaffing.com^
 ||maskvpn.org^
 ||maurinfor.com^
-||mcsoft.org^
 ||mcv.kr^
 ||mcwrite.net^
 ||mdbgo.io^
@@ -3113,7 +3082,6 @@
 ||mikecartwright.net^
 ||mil.nf^
 ||mindhackers.org^
-||mindnmagick.com^
 ||mine.bz^
 ||mine.nu^
 ||minecraft.pe^
@@ -3213,7 +3181,6 @@
 ||myfunnelish.com^
 ||mygamesonline.org^
 ||myhome-server.de^
-||myhome.cx^
 ||myhouse.tv^
 ||myip.org^
 ||myiphost.com^
@@ -3248,7 +3215,6 @@
 ||mysecondarydns.com^
 ||mysecuritycamera.com^
 ||mysecuritycamera.net^
-||mysecuritycamera.org^
 ||myserver.org^
 ||mysite.com^
 ||mysterium.network^
@@ -3324,7 +3290,6 @@
 ||nodepay.org^
 ||nodns.ca^
 ||nofeeshost.com^
-||noip-monitor.com^
 ||noip.at^
 ||noip.com^
 ||noip.digital^
@@ -3338,14 +3303,12 @@
 ||noipdns.net^
 ||noipdns.org^
 ||noipfreedns.com^
-||noiptos.com^
 ||notici.as^
 ||novamov.com^
 ||novgaz-rzn.ru^
 ||now-dns.com^
 ||now-dns.net^
 ||now-dns.org^
-||now.im^
 ||now.lc^
 ||nowddns.com^
 ||npx.de^
@@ -3356,16 +3319,13 @@
 ||ns360.info^
 ||nsfera.pl^
 ||nsignal.net^
-||nstratus.com^
 ||nsupdate.info^
 ||nufszone.com^
-||nx.tc^
 ||nyc.mn^
 ||o-f.com^
 ||o-r.kr^
 ||o.gp^
 ||ocry.com^
-||ods.org^
 ||oemdns.com^
 ||of-love.de^
 ||office-on-the.net^
@@ -3470,7 +3430,6 @@
 ||pchelp-24.com^
 ||pciqub.org^
 ||pcriot.com^
-||pdns.cz^
 ||pe.gp^
 ||pe.hu^
 ||peachyweb.com^
@@ -3507,7 +3466,6 @@
 ||pihpc.net^
 ||pihq.net^
 ||pii.at^
-||piii.net^
 ||pinggy.link^
 ||pirchio.com^
 ||piroge.com^
@@ -3578,7 +3536,6 @@
 ||ptchat.net^
 ||publicvm.com^
 ||pudim.info^
-||punked.us^
 ||pureproxies.io^
 ||pxlme.me^
 ||pyproxy.com^
@@ -3610,8 +3567,6 @@
 ||ra4wvpn.com^
 ||radiogirl.fm^
 ||radishvpn.com^
-||rapidshare.com^
-||rapidshare.de^
 ||rapidshare.se^
 ||rarerental.com^
 ||raspberryip.com^
@@ -3654,7 +3609,6 @@
 ||royal-host.com^
 ||royalwebhosting.net^
 ||rplg.co^
-||rr.nu^
 ||rtam.net^
 ||ru.gp^
 ||ru.nu^
@@ -3706,7 +3660,6 @@
 ||selfip.info^
 ||selfip.net^
 ||selfip.org^
-||sellclassics.com^
 ||sells-for-less.com^
 ||sells-for-u.com^
 ||sells-it.net^
@@ -3844,7 +3797,6 @@
 ||spide.network^
 ||sport-pro.de^
 ||sportsontheweb.net^
-||spottt.com^
 ||spr.io^
 ||spruz.com^
 ||sql01.com^
@@ -3908,7 +3860,6 @@
 ||sysadminetworks.com^
 ||system-ns.com^
 ||system-ns.net^
-||systes.net^
 ||sytes.net^
 ||t.gp^
 ||t28.net^
@@ -3944,12 +3895,11 @@
 ||tftpd.net^
 ||tgssys.com^
 ||th.gp^
-||thaieasydns.com^
 ||thamboli.co.za^
 ||thatip.com^
 ||thddns.net^
 ||the-button.com^
-||theblacklist.org^
+||the-finance-world.com^
 ||thehomeserver.net^
 ||themcmillans.org^
 ||thenest.org^
@@ -4014,7 +3964,6 @@
 ||tvlinux.com^
 ||tw.gp^
 ||tw1.ru^
-||twilight.ws^
 ||twilightparadox.com^
 ||twodns.de^
 ||twsuser.com^
@@ -4151,7 +4100,6 @@
 ||vpn64.de^
 ||vpndns.net^
 ||vpnplus.to^
-||vpntraki.com^
 ||vpnx.nl^
 ||vr.lt^
 ||vuzelia.com^
@@ -4237,7 +4185,6 @@
 ||wirevpn.app^
 ||wirevpn.io^
 ||with.mirkforce.de^
-||wmhelp.com^
 ||wolmerica.com^
 ||womenclothingtoday.com^
 ||work.gd^
@@ -4326,7 +4273,6 @@
 ||z86.ru^
 ||za.com^
 ||za.gp^
-||zaantek.net^
 ||zabc.net^
 ||zaibar.ro^
 ||zalil.ru^
@@ -4338,7 +4284,6 @@
 ||ze.am^
 ||zeabur.app^
 ||zeitr.ch^
-||zelslonik.info^
 ||zicp.net^
 ||ziddu.com^
 ||zippyshare.com^
