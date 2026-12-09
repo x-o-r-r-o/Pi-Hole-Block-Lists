@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-08 14:24 UTC
-# Entries: 3408
+# Last modified: 2026-12-09 16:42 UTC
+# Entries: 3411
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -1386,7 +1386,6 @@
 0.0.0.0 fun.pe
 0.0.0.0 fun5.de
 0.0.0.0 fw.bz
-0.0.0.0 fwb4me.us
 0.0.0.0 fwh.is
 0.0.0.0 fxnxs.com
 0.0.0.0 g2url.com
@@ -1618,6 +1617,7 @@
 0.0.0.0 i.gp
 0.0.0.0 i8.ae
 0.0.0.0 iamallama.com
+0.0.0.0 iamgr.com
 0.0.0.0 iask.in
 0.0.0.0 ibiz.cc
 0.0.0.0 iblogger.org
@@ -2041,6 +2041,7 @@
 0.0.0.0 m.vu
 0.0.0.0 ma.gp
 0.0.0.0 macao.net
+0.0.0.0 machb.org
 0.0.0.0 macrofox.org
 0.0.0.0 maddsites.com
 0.0.0.0 madhacker.biz
@@ -2378,6 +2379,7 @@
 0.0.0.0 ogj.cc
 0.0.0.0 ohbah.com
 0.0.0.0 ohi.tw
+0.0.0.0 ohv.cc
 0.0.0.0 ohw.tf
 0.0.0.0 oicp.io
 0.0.0.0 oicp.net
@@ -2490,6 +2492,7 @@
 0.0.0.0 peer2profit.global
 0.0.0.0 peiseler.us
 0.0.0.0 pendulumaudio.com
+0.0.0.0 peoplepower.hk
 0.0.0.0 peraichi.com
 0.0.0.0 peregrineair.com
 0.0.0.0 perezsecurity.com
@@ -2606,6 +2609,7 @@
 0.0.0.0 qr.nikastic.com
 0.0.0.0 qrcodedynamic.com
 0.0.0.0 qrcodeveloper.com
+0.0.0.0 qrem.us
 0.0.0.0 qrsu.io
 0.0.0.0 qry.kr
 0.0.0.0 qthome.org
@@ -3019,7 +3023,6 @@
 0.0.0.0 tpddns.cn
 0.0.0.0 tplinkdns.com
 0.0.0.0 tr.gp
-0.0.0.0 trackfinanceworld.com
 0.0.0.0 traeumtgerade.de
 0.0.0.0 traffmonetizer.com
 0.0.0.0 trailsendlodge.org

@@ -2,7 +2,7 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-08 14:24 UTC
+# Last modified: 2026-12-09 16:42 UTC
 # Entries: 3429
 #
 # Built from these sources (see their licenses):
@@ -613,7 +613,6 @@
 0.0.0.0 be.tv.global.mi.com
 0.0.0.0 beacon-api.aliyuncs.com
 0.0.0.0 beacon.carfax.com
-0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.qq.com
 0.0.0.0 beacon.shazam.com
 0.0.0.0 beacon.ztgame.com
@@ -1878,6 +1877,7 @@
 0.0.0.0 logger.ntracecloud.com
 0.0.0.0 logger.radiatetheworld.com
 0.0.0.0 logging.api.intuit.com
+0.0.0.0 logging.zozo.com
 0.0.0.0 logrcv.adseyeservice.com
 0.0.0.0 logreport-global-dual.coolbcloud.com
 0.0.0.0 logreport-global-dual.coolhcloud.com

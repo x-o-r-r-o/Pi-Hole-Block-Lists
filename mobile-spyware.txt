@@ -2,7 +2,7 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-08 14:24 UTC
+# Last modified: 2026-12-09 16:42 UTC
 # Entries: 3429
 #
 # Built from these sources (see their licenses):
@@ -613,7 +613,6 @@ bdtelemetry.amazon
 be.tv.global.mi.com
 beacon-api.aliyuncs.com
 beacon.carfax.com
-beacon.logging.zozo.com
 beacon.qq.com
 beacon.shazam.com
 beacon.ztgame.com
@@ -1878,6 +1877,7 @@ logger.growstarry.com
 logger.ntracecloud.com
 logger.radiatetheworld.com
 logging.api.intuit.com
+logging.zozo.com
 logrcv.adseyeservice.com
 logreport-global-dual.coolbcloud.com
 logreport-global-dual.coolhcloud.com
