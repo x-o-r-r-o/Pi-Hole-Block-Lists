@@ -2,7 +2,7 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-10 18:09 UTC
+# Last modified: 2026-12-11 19:32 UTC
 # Entries: 3411
 #
 # Built from these sources (see their licenses):
@@ -1582,6 +1582,7 @@
 0.0.0.0 hostland.pro
 0.0.0.0 hot.lc
 0.0.0.0 hotfile.com
+0.0.0.0 hotmart.host
 0.0.0.0 hotshare.net
 0.0.0.0 hp.lc
 0.0.0.0 hpage.com
@@ -2938,7 +2939,6 @@
 0.0.0.0 sysadminetworks.com
 0.0.0.0 system-ns.com
 0.0.0.0 system-ns.net
-0.0.0.0 systemsecurenow.icu
 0.0.0.0 sytes.net
 0.0.0.0 t.gp
 0.0.0.0 t28.net

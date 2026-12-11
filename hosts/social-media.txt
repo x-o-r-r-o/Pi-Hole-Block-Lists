@@ -2,8 +2,8 @@
 # Description: Social networks: Facebook, Instagram, TikTok, X/Twitter, Snapchat, Reddit, LinkedIn, Pinterest, Tumblr, Threads, Bluesky, Discord and more. WhatsApp is not blocked.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-05 11:56 UTC
-# Entries: 11689
+# Last modified: 2026-12-11 19:32 UTC
+# Entries: 11685
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Social Networks (WhatsApp kept working): https://github.com/hagezi/dns-blocklists
@@ -1716,7 +1716,6 @@
 0.0.0.0 discontent.fedward.org
 0.0.0.0 discord-activities.com
 0.0.0.0 discord.co
-0.0.0.0 discord.com
 0.0.0.0 discord.design
 0.0.0.0 discord.dev
 0.0.0.0 discord.gg
@@ -1728,7 +1727,6 @@
 0.0.0.0 discord.tools
 0.0.0.0 discordactivities.com
 0.0.0.0 discordapp.com
-0.0.0.0 discordapp.io
 0.0.0.0 discordapp.net
 0.0.0.0 discordcdn.com
 0.0.0.0 discordian.social
@@ -4629,7 +4627,6 @@
 0.0.0.0 linuxhotel.social
 0.0.0.0 linuxlab.sh
 0.0.0.0 linuxrocks.online
-0.0.0.0 linuxserver.io
 0.0.0.0 linz.city
 0.0.0.0 lipn.info
 0.0.0.0 lire.im
@@ -5253,6 +5250,7 @@
 0.0.0.0 mastodon.libresilicon.com
 0.0.0.0 mastodon.liersch.it
 0.0.0.0 mastodon.linuxmuster.net
+0.0.0.0 mastodon.linuxserver.io
 0.0.0.0 mastodon.lithium03.info
 0.0.0.0 mastodon.lli.be
 0.0.0.0 mastodon.lmddc.lu
@@ -6448,7 +6446,6 @@
 0.0.0.0 nitter.iysbdt.xyz
 0.0.0.0 nitter.jaydenha.uk
 0.0.0.0 nitter.jinvic.top
-0.0.0.0 nitter.kareem.one
 0.0.0.0 nitter.klinger.codes
 0.0.0.0 nitter.kovalev.works
 0.0.0.0 nitter.kro.kr
@@ -6920,7 +6917,6 @@
 0.0.0.0 peertube.0011.lt
 0.0.0.0 peertube.10mn.space
 0.0.0.0 peertube.1312.media
-0.0.0.0 peertube.ai6yr.org
 0.0.0.0 peertube.anduin.net
 0.0.0.0 peertube.anon-kenkai.com
 0.0.0.0 peertube.arch-linux.cz
