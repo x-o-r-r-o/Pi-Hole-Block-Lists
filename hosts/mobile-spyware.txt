@@ -2,8 +2,8 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-10 18:09 UTC
-# Entries: 3428
+# Last modified: 2026-12-12 18:10 UTC
+# Entries: 3364
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -52,7 +52,6 @@
 0.0.0.0 acr-nz-prd.samsungcloud.tv
 0.0.0.0 acr-us-prd.samsungcloud.tv
 0.0.0.0 acr0.samsungcloudsolution.com
-0.0.0.0 activity.browser.intl.miui.com
 0.0.0.0 activity.hybrid.xiaomi.com
 0.0.0.0 ad-analytics-bootstrap.metaps.com
 0.0.0.0 ad-api-log.colopl.jp
@@ -323,7 +322,6 @@
 0.0.0.0 analytics.dns-shop.ru
 0.0.0.0 analytics.enjoymobiserver.com
 0.0.0.0 analytics.ff.avast.com
-0.0.0.0 analytics.ff.avast.sec.miui.com
 0.0.0.0 analytics.hardlightgames.com
 0.0.0.0 analytics.jodelapis.com
 0.0.0.0 analytics.kaltura.com
@@ -391,7 +389,6 @@
 0.0.0.0 api-access.pangolin-sdk-toutiao1.com
 0.0.0.0 api-adservices.apple.com
 0.0.0.0 api-analytics-bootstrap.metaps.com
-0.0.0.0 api-analytics-qa.samsungknox.com
 0.0.0.0 api-analytics.metaps.com
 0.0.0.0 api-analytics.prod.birdapp.com
 0.0.0.0 api-cn.cdo.heytapmobi.com
@@ -405,12 +402,10 @@
 0.0.0.0 api-id.theme.heytapmobile.com
 0.0.0.0 api-log-upload.wenext.technology
 0.0.0.0 api-rec.stellar.intl.miui.com
-0.0.0.0 api-samsung.swypeconnect.com
 0.0.0.0 api-sdk-tracking.beaconbank.jp
 0.0.0.0 api-sdk.beaconbank.jp
 0.0.0.0 api.abcsinsights.com
 0.0.0.0 api.accelerator.intl.miui.com
-0.0.0.0 api.account.preview.n.xiaomi.net
 0.0.0.0 api.ad.intl.xiaomi.com
 0.0.0.0 api.ad.xiaomi.com
 0.0.0.0 api.ads.xiaomi.com
@@ -423,7 +418,6 @@
 0.0.0.0 api.aurogon.intl.miui.com
 0.0.0.0 api.bbs.miui.com
 0.0.0.0 api.branch.io
-0.0.0.0 api.browser.intl.miui.com
 0.0.0.0 api.brs.intl.miui.com
 0.0.0.0 api.bytebrew.io
 0.0.0.0 api.calendar.intl.miui.com
@@ -476,7 +470,6 @@
 0.0.0.0 apishowstats.babybus.com
 0.0.0.0 apisnd.heytapmobi.com
 0.0.0.0 apiv2.moengage.com
-0.0.0.0 apkrep.ff.avast.sec.miui.com
 0.0.0.0 apm-ap.yun.hihonor.com
 0.0.0.0 apm-eu.yun.hihonor.com
 0.0.0.0 apm-fe.rnote.com
@@ -588,12 +581,10 @@
 0.0.0.0 au-nrt-stsdk.vivoglobal.com
 0.0.0.0 au-ort-stsdk.vivoglobal.com
 0.0.0.0 au-pnrt-stsdk.vivoglobal.com
-0.0.0.0 au.ff.avast.sec.miui.com
 0.0.0.0 au.tv.global.mi.com
 0.0.0.0 audid-api.taobao.com
 0.0.0.0 auth.api.gitv.tv
 0.0.0.0 auth.be.sec.miui.com
-0.0.0.0 auth.ff.avast.sec.miui.com
 0.0.0.0 authbe.sec.intl.miui.com
 0.0.0.0 autotrack.studyquicks.com
 0.0.0.0 aws.userlogsanalytics.com
@@ -668,7 +659,6 @@
 0.0.0.0 bss.pandora.xiaomi.com
 0.0.0.0 bstream.kzhi.tech
 0.0.0.0 bts-la.ucweb.com
-0.0.0.0 bugreport.pt.xiaomi.com
 0.0.0.0 bugreport.xiaomi.net
 0.0.0.0 business-api.tiktok.com
 0.0.0.0 business.samsungusa.com
@@ -920,7 +910,6 @@
 0.0.0.0 connect-drru.hispace.dbankcloud.ru
 0.0.0.0 connect.tapjoy.com
 0.0.0.0 consent-manager-events.ogury.io
-0.0.0.0 console.admin.xmpush.xiaomi.com
 0.0.0.0 controller.india.xiaomi.com
 0.0.0.0 conversions.appsflyer.com
 0.0.0.0 costco-adbutler.com
@@ -1004,7 +993,6 @@
 0.0.0.0 dev.api.zhuti.n.xiaomi.com
 0.0.0.0 dev.appboy.com
 0.0.0.0 dev.market.n.xiaomi.com
-0.0.0.0 dev.staging.api.developer.n.xiaomi.com
 0.0.0.0 device-ups.push.heytapmobi.com
 0.0.0.0 device.zhiliaoapp.com
 0.0.0.0 devicelog.samsungcloudsolution.net
@@ -1070,7 +1058,6 @@
 0.0.0.0 dualstack-collection.rong-edge.com
 0.0.0.0 dualstack-logs.amap.com
 0.0.0.0 dutils.com
-0.0.0.0 dvb.pandora.xiaomi.com
 0.0.0.0 dvb.pre.pandora.xiaomi.com
 0.0.0.0 dxp.baidu.com
 0.0.0.0 e-ssl.apsalar.com
@@ -1207,17 +1194,10 @@
 0.0.0.0 extlog.snssdk.com
 0.0.0.0 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
 0.0.0.0 extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com
-0.0.0.0 extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com
 0.0.0.0 extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
 0.0.0.0 extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
 0.0.0.0 extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
-0.0.0.0 extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com
 0.0.0.0 extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
-0.0.0.0 extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com
-0.0.0.0 extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com
-0.0.0.0 extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com
-0.0.0.0 extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com
-0.0.0.0 extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com
 0.0.0.0 fast.samsungsingapore.demdex.net
 0.0.0.0 fbs.smoot.apple.com
 0.0.0.0 fcm-collect-api.alyac.com
@@ -1557,7 +1537,6 @@
 0.0.0.0 internalcheck.apple.com
 0.0.0.0 intl.up.w.xk.miui.com
 0.0.0.0 intlsucus.ucweb.com
-0.0.0.0 intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 0.0.0.0 invitation.samsungiotcloud.com
 0.0.0.0 invoice.netroam.mihome.xiaomi.net
 0.0.0.0 io.narrative.io
@@ -1566,7 +1545,6 @@
 0.0.0.0 iot-eu-logser.realme.com
 0.0.0.0 iot-in-logser.realme.com
 0.0.0.0 iot-logser.realme.com
-0.0.0.0 ip-info.ff.avast.sec.miui.com
 0.0.0.0 ip.ptqy.gitv.tv
 0.0.0.0 ip.xindong.com
 0.0.0.0 iphonesubmissions-old.apple.com
@@ -1610,7 +1588,6 @@
 0.0.0.0 kz-vcode-or.vivoglobal.com
 0.0.0.0 launch.apple.com
 0.0.0.0 launches.appsflyer.com
-0.0.0.0 lbs-samsung.swypeconnect.com
 0.0.0.0 leanplum.com
 0.0.0.0 lepodownload.mediatek.com
 0.0.0.0 lg-bgp-misc.pandora.xiaomi.com
@@ -1630,10 +1607,10 @@
 0.0.0.0 lng.xiaohongshu.com
 0.0.0.0 loadus.exelator.com
 0.0.0.0 localytics.com
+0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 location-i18n.tiktokv.com
 0.0.0.0 location-ie.tiktokv.eu
 0.0.0.0 location-sg.tiktokv.com
-0.0.0.0 location-ttp2.tiktokv.eu
 0.0.0.0 location-ttp2.tiktokv.us
 0.0.0.0 location-ttp2.tiktokw.eu
 0.0.0.0 location-ttp2.tiktokw.us
@@ -1691,7 +1668,6 @@
 0.0.0.0 log-snssdk.tiktokv-us.com
 0.0.0.0 log-tb.isnssdk.com
 0.0.0.0 log-tb.sgsnssdk.com
-0.0.0.0 log-tiktok.byteoversea.net
 0.0.0.0 log-upload-eur.mihoyo.com
 0.0.0.0 log-upload-os.hoyoverse.com
 0.0.0.0 log-upload-os.mihoyo.com
@@ -1748,7 +1724,6 @@
 0.0.0.0 log.phonefreshfix.live
 0.0.0.0 log.photorecoverypicturerecovery.com
 0.0.0.0 log.pngindir.com
-0.0.0.0 log.pt.xiaomi.com
 0.0.0.0 log.pullcenter.live
 0.0.0.0 log.pvpgang.com
 0.0.0.0 log.qrscanner.live
@@ -1797,6 +1772,7 @@
 0.0.0.0 log19-applog-useast2a.tiktokv.com
 0.0.0.0 log19-applog-useast5.us.tiktokv.com
 0.0.0.0 log19-normal-alisg.tiktokv.com
+0.0.0.0 log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 log19-normal-no1a.tiktokv.eu
 0.0.0.0 log19-normal-useast1a.tiktokv.com
 0.0.0.0 log19-normal-useast2a.tiktokv.com
@@ -1819,10 +1795,6 @@
 0.0.0.0 log22-normal-zr.tiktokv.com
 0.0.0.0 log22-normal.capcutapi.com
 0.0.0.0 log22-normal.tiktokv.com
-0.0.0.0 log3-normal-c-alisg.tiktokv.com
-0.0.0.0 log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-0.0.0.0 log3-normal-c-useast1a.tiktokv.com
-0.0.0.0 log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 0.0.0.0 log31-normal-alisg.tiktokv.com
 0.0.0.0 log31-normal-no1a.tiktokv.eu
 0.0.0.0 log31-normal-sg.capcutapi.com
@@ -1889,7 +1861,6 @@
 0.0.0.0 logs.gshopper.com
 0.0.0.0 logs.ironsrc.mobi
 0.0.0.0 logs.locarta.co
-0.0.0.0 logs.n.xiaomi.com
 0.0.0.0 logs.nebulahoroscope.com
 0.0.0.0 logs.profi.ru
 0.0.0.0 logs.supersonic.com
@@ -1936,7 +1907,6 @@
 0.0.0.0 mcs-ie.tiktokw.eu
 0.0.0.0 mcs-ie2.tiktokw.eu
 0.0.0.0 mcs-normal-sg.capcutapi.com
-0.0.0.0 mcs-tiktok.byteoversea.net
 0.0.0.0 mcs-ttp2.tiktokv.us
 0.0.0.0 mcs-ttp2.us.tiktok.com
 0.0.0.0 mcs-v2-boot.capcutapi.com
@@ -2061,7 +2031,6 @@
 0.0.0.0 mercury-sdk.snssdk.com
 0.0.0.0 message-hub-svc.usw2.cordial.com
 0.0.0.0 metok.sys.miui.com
-0.0.0.0 metric.account-samsung.com
 0.0.0.0 metrics-cbslocal-com.cdn.ampproject.org
 0.0.0.0 metrics-dra.dt.dbankcloud.cn
 0.0.0.0 metrics-dra.dt.dbankcloud.com
@@ -2098,9 +2067,7 @@
 0.0.0.0 mibi.api.xiaomi.com
 0.0.0.0 mibi.stat.pt.xiaomi.com
 0.0.0.0 mibi.xiaomi.com
-0.0.0.0 micloudevents.preview.n.xiaomi.com
 0.0.0.0 migc.g.mi.com
-0.0.0.0 milink.pandora.xiaomi.com
 0.0.0.0 mintegral.net
 0.0.0.0 mis.g.mi.com
 0.0.0.0 misc.api.snaptube.app
@@ -2169,7 +2136,6 @@
 0.0.0.0 mon.byteoversea.com
 0.0.0.0 mon.capcutapi.us
 0.0.0.0 mon.isnssdk.com
-0.0.0.0 mon.n.xiaomi.com
 0.0.0.0 mon.snssdk.com
 0.0.0.0 mon.tiktokv.com
 0.0.0.0 mon.tiktokv.eu
@@ -2193,10 +2159,8 @@
 0.0.0.0 mon32-normal-zr-useast1a.tiktokv.com
 0.0.0.0 mon32-normal.capcutapi.com
 0.0.0.0 monbk.tiktokv.com
-0.0.0.0 monitor-stsdk.vivoglobal.com
 0.0.0.0 monitor.music.qq.com
 0.0.0.0 monitor.pt.ai.xiaomi.com
-0.0.0.0 monitor.scf.pt.xiaomi.com
 0.0.0.0 monitoring-sdk.experimentation.intuit.com
 0.0.0.0 monsetting.toutiao.com
 0.0.0.0 mosspf.net
@@ -2253,7 +2217,6 @@
 0.0.0.0 my.tv.global.mi.com
 0.0.0.0 native-log-collect.gryphline.com
 0.0.0.0 nativesdks.mparticle.com
-0.0.0.0 nav.sec.miui.com
 0.0.0.0 nbsdk-baichuan.taobao.com
 0.0.0.0 ndct-data.video.iqiyi.com
 0.0.0.0 nebula-collector.huawei.com
@@ -2351,7 +2314,6 @@
 0.0.0.0 onegg.site
 0.0.0.0 onelink.appsflyer.com
 0.0.0.0 online-metrix.net
-0.0.0.0 onrt-stsdk.vivoglobal.com
 0.0.0.0 oop-installer-gl.heytapmobile.com
 0.0.0.0 opay.heytapmobile.com
 0.0.0.0 open.oneplus.net
@@ -2369,7 +2331,6 @@
 0.0.0.0 opex-service-sg.allawnos.com
 0.0.0.0 orsdls.di.runestone.samsung.com
 0.0.0.0 orsfs.di.runestone.samsung.com
-0.0.0.0 ort-stsdk.vivoglobal.com
 0.0.0.0 os-mon.snssdk.com
 0.0.0.0 osb-krsvc.samsungqbe.com
 0.0.0.0 osb.samsungqbe.com
@@ -2444,8 +2405,6 @@
 0.0.0.0 plbusiness.samsung.com
 0.0.0.0 ploy.batmobi.net
 0.0.0.0 pls.prd.mz.internal.unity3d.com
-0.0.0.0 pmir.sec.miui.com
-0.0.0.0 pnrt-stsdk.vivoglobal.com
 0.0.0.0 port.sec.intl.miui.com
 0.0.0.0 port.sec.miui.com
 0.0.0.0 post-log.pushwoosh.com
@@ -2485,7 +2444,6 @@
 0.0.0.0 proxy-skadnetwork.apple.com
 0.0.0.0 proxy.sec.miui.com
 0.0.0.0 proxy.telemetry.us-ashburn-1.oci.oraclecloud.com
-0.0.0.0 prt-stsdk.vivoglobal.com
 0.0.0.0 prugskh.com
 0.0.0.0 prugskh.net
 0.0.0.0 psi.lbesecapi.com
@@ -2513,7 +2471,6 @@
 0.0.0.0 r.apkpure.net
 0.0.0.0 r.browser.intl.miui.com
 0.0.0.0 r.browser.miui.com
-0.0.0.0 r.sg.sec.miui.com
 0.0.0.0 rabbit.meitustat.com
 0.0.0.0 radarsubmissions.apple.com
 0.0.0.0 radarsubmissions.apple.com.akadns.net
@@ -2540,7 +2497,6 @@
 0.0.0.0 report.appmetrica.yandex.net
 0.0.0.0 report.duetapp.net
 0.0.0.0 report.gras.samsungdm.com
-0.0.0.0 report.n.xiaomi.com
 0.0.0.0 report.pixverse.ai
 0.0.0.0 report.starshort.online
 0.0.0.0 report.tantanapp.com
@@ -2739,7 +2695,6 @@
 0.0.0.0 samsungads.com
 0.0.0.0 samsungafrica.demdex.net
 0.0.0.0 samsungafrica.tt.omtrdc.net
-0.0.0.0 samsungallstore.com
 0.0.0.0 samsungau.api.useinsider.com
 0.0.0.0 samsungau.demdex.net
 0.0.0.0 samsungbenelux.tt.omtrdc.net
@@ -2852,7 +2807,6 @@
 0.0.0.0 searchads.apple.com
 0.0.0.0 searchads.apple.com.edgesuite.net
 0.0.0.0 searchads.lb-apple.com.akadns.net
-0.0.0.0 sec-cdn.static.intl.xiaomi.net
 0.0.0.0 sec-cdn.static.xiaomi.net
 0.0.0.0 sec.resource.xiaomi.net
 0.0.0.0 secure.report.iss.xiaomi.com
@@ -2871,11 +2825,9 @@
 0.0.0.0 sensors.snappea.com
 0.0.0.0 sensors.snaptube.app
 0.0.0.0 sensorsdata-datasink.stardust-tv.com
-0.0.0.0 sentry.be.xiaomi.com
 0.0.0.0 sentry.eks.hoyoverse.com
 0.0.0.0 sentry.pay.xiaomi.com
 0.0.0.0 sentry.pt.xiaomi.com
-0.0.0.0 sentry.sec.miui.com
 0.0.0.0 service-api.flarelane.com
 0.0.0.0 servicesupport.hicloud.com
 0.0.0.0 settings.crashlytics.com
@@ -2928,11 +2880,7 @@
 0.0.0.0 sspapi-prd.samsungrs.com
 0.0.0.0 st-ads-jssdk.vivo.com.cn
 0.0.0.0 st-sl.vivoglobal.com
-0.0.0.0 staging-analyze.pt.xiaomi.com
-0.0.0.0 staging.api.zhuti.n.xiaomi.com
-0.0.0.0 staging.appapi.n.xiaomi.com
 0.0.0.0 staging.market.n.xiaomi.com
-0.0.0.0 staging.stat.pt.xiaomi.com
 0.0.0.0 stat-analytics.mediavitrina.ru
 0.0.0.0 stat-in.dc.oppomobile.com
 0.0.0.0 stat.browser.heytapmobi.com
@@ -2997,7 +2945,6 @@
 0.0.0.0 storedl5f.nearme.com.cn
 0.0.0.0 stream-log.profilepassport.jp
 0.0.0.0 stream.snssdk.com
-0.0.0.0 streamback.ff.avast.sec.miui.com
 0.0.0.0 sts.batmobi.net
 0.0.0.0 stsdk.vivoglobal.com
 0.0.0.0 supersonicads-a.akamaihd.net
@@ -3046,7 +2993,6 @@
 0.0.0.0 teleport.soom.la
 0.0.0.0 temai.snssdk.com
 0.0.0.0 tenant-content.apm.appfolio-analytics.com
-0.0.0.0 test.admin.xmpush.xiaomi.com
 0.0.0.0 test.samsungrm.net
 0.0.0.0 testit.miui.com
 0.0.0.0 tfpodf.ars.appsflyersdk.com
@@ -3054,16 +3000,7 @@
 0.0.0.0 th.tv.global.mi.com
 0.0.0.0 thm.market.xiaomi.com
 0.0.0.0 time.video.ptqy.gitv.tv
-0.0.0.0 tj1-new.scf.pt.xiaomi.com
-0.0.0.0 tj1.master.pt.xiaomi.com
-0.0.0.0 tj1.payment.pt.xiaomi.com
-0.0.0.0 tj1.scf.pt.xiaomi.com
-0.0.0.0 tj1.staging.ins.pt.xiaomi.com
-0.0.0.0 tj1.staging.mifi.pt.xiaomi.com
-0.0.0.0 tj1.staging.nfcpay.xiaomi.com
-0.0.0.0 tj1.staging.pay.xiaomi.com
 0.0.0.0 tj1.stagingouter.pay.xiaomi.com
-0.0.0.0 tj1.test.pay.xiaomi.com
 0.0.0.0 tjinit-event.babybus.com
 0.0.0.0 tjinit-global-register.babybus.com
 0.0.0.0 tknet.rayjump.com
@@ -3327,7 +3264,6 @@
 0.0.0.0 verifysession.uxcam.com
 0.0.0.0 vgs-collect-keeper.apps.verygood.systems
 0.0.0.0 vhs.wwstat.com
-0.0.0.0 vhs.wwstat.com.ctdns.cn
 0.0.0.0 vhs.wwstat.com.eo.dnse0.com
 0.0.0.0 vhs.wwstat.com.eo.unicomcdn.com.cn
 0.0.0.0 video-api-fr.heytapmobile.com

@@ -3,8 +3,8 @@
 ! Description: Tracking and ads on smart TVs, streaming sticks and game consoles (Samsung, LG webOS, Roku, Amazon Fire, PlayStation, Xbox, Nintendo).
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-05 11:56 UTC
-! Entries: 1483
+! Last modified: 2026-12-12 18:10 UTC
+! Entries: 1466
 !
 ! Built from these sources (see their licenses):
 !   - Perflyst Smart TV: https://github.com/Perflyst/PiHoleBlocklist
@@ -129,12 +129,7 @@
 ||ad.nextlgsdp.com^
 ||ad8641f3cff742de893d919add74c2bb.ssm1.internet.sony.tv^
 ||ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv^
-||adeng-identity-prod3.bdp.roku.com^
-||adeng-looker-bi-oneview-prod-1001.bdp.roku.com^
-||adeng-looker-dev-1001.bdp.roku.com^
-||adeng-looker-dev-1003.bdp.roku.com^
 ||adgrx.com^
-||adi-airflow.bdp.roku.com^
 ||adproxy.ndmdhs.com^
 ||ads-aka-us-east-1.delivery.roku.com^
 ||ads-aka-us-west-2.delivery.roku.com^
@@ -237,14 +232,12 @@
 ||ao-info-lgsmartad-com.aws-prd.net^
 ||ao-rdx2-lgtvsdp-com.aws-prd.net^
 ||ao.nextlgsdp.com^
-||api-analytics-qa.samsungknox.com^
 ||api-gps-em.hismarttv.com^
 ||api-gps-na.hismarttv.com^
 ||api-hub.samsungyosemite.com^
 ||api-launcher-em.hismarttv.com^
 ||api-launcher-na.hismarttv.com^
 ||api-mf1.meta.ndmdhs.com^
-||api-samsung.swypeconnect.com^
 ||api.cid.samba.tv^
 ||api.distribution.hulu.com^
 ||api.eu-west-1.aiv-delivery.net^
@@ -609,7 +602,6 @@
 ||gh-info-lgsmartad-com.aws-prd.net^
 ||gh.nextlgsdp.com^
 ||gi.nextlgsdp.com^
-||giga.logs.staging.roku.com^
 ||gl.nextlgsdp.com^
 ||gld.samsungosp.com^
 ||global.prod.telemetry.taskei.amazon.dev^
@@ -757,6 +749,7 @@
 ||ke.nextlgsdp.com^
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kg.nextlgsdp.com^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-info-lgsmartad-com.aws-prd.net^
@@ -784,7 +777,6 @@
 ||lb-ad-lgsmartad-com.aws-prd.net^
 ||lb-info-lgsmartad-com.aws-prd.net^
 ||lb.nextlgsdp.com^
-||lbs-samsung.swypeconnect.com^
 ||lc.nextlgsdp.com^
 ||legacyportal.nettvservices.com^
 ||lgad.cjpowercast.com.edgesuite.net^
@@ -802,10 +794,9 @@
 ||lk-info-lgsmartad-com.aws-prd.net^
 ||lk.nextlgsdp.com^
 ||log.internetat.tv^
-||logs.dev.sr.roku.com^
 ||logs.prod.ap.int.roku.com^
 ||logs.roku.com^
-||logs.sr.roku.com^
+||logs.staging.roku.com^
 ||logs1409.xiti.com^
 ||lp.americas.business.samsung.com^
 ||lp.apac.business.samsung.com^
@@ -860,7 +851,6 @@
 ||me-info-lgsmartad-com.aws-prd.net^
 ||me.nextlgsdp.com^
 ||mercury.dl.playstation.net^
-||metric.account-samsung.com^
 ||metrics.eu-central-1.iris.apx.amazon.dev^
 ||metrics.eu-south-2.iris.apx.amazon.dev^
 ||metrics.eu-west-1.iris.apx.amazon.dev^
@@ -1105,7 +1095,6 @@
 ||samsungads.com^
 ||samsungafrica.demdex.net^
 ||samsungafrica.tt.omtrdc.net^
-||samsungallstore.com^
 ||samsungau.api.useinsider.com^
 ||samsungau.demdex.net^
 ||samsungbenelux.tt.omtrdc.net^
@@ -1246,23 +1235,17 @@
 ||sponsored-ads-euc-1.amazon-adsystem.com^
 ||sponsored-ads-fe.amazon-adsystem.com^
 ||sponsored-ads-na.amazon-adsystem.com^
-||sponsored-ads.amazon.ae^
 ||sponsored-ads.amazon.ca^
 ||sponsored-ads.amazon.co.jp^
 ||sponsored-ads.amazon.co.uk^
-||sponsored-ads.amazon.co.za^
 ||sponsored-ads.amazon.com^
 ||sponsored-ads.amazon.com.au^
 ||sponsored-ads.amazon.com.br^
 ||sponsored-ads.amazon.com.mx^
-||sponsored-ads.amazon.com.tr^
-||sponsored-ads.amazon.de^
-||sponsored-ads.amazon.eg^
 ||sponsored-ads.amazon.es^
 ||sponsored-ads.amazon.fr^
 ||sponsored-ads.amazon.in^
 ||sponsored-ads.amazon.it^
-||sponsored-ads.amazon.sa^
 ||sponsored-ads.amazon.sg^
 ||sprofile-lp1.cdn.nintendo.net^
 ||sq-tungsten-ts-eu.amazon-adsystem.com^

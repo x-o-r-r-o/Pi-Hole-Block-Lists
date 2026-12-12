@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-11 19:32 UTC
-# Entries: 3411
+# Last modified: 2026-12-12 18:10 UTC
+# Entries: 3398
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -214,7 +214,6 @@
 0.0.0.0 9down.com
 0.0.0.0 9gb.de
 0.0.0.0 9k.com
-0.0.0.0 9vpsta1.com
 0.0.0.0 a-loch.de
 0.0.0.0 a.gp
 0.0.0.0 a0001.net
@@ -257,7 +256,6 @@
 0.0.0.0 adlinkfly.mightyscripts.xyz
 0.0.0.0 admarketlocation.com
 0.0.0.0 adultdns.net
-0.0.0.0 aeonjp.shop
 0.0.0.0 aeza.network
 0.0.0.0 afraid.org
 0.0.0.0 ag.gp
@@ -326,7 +324,6 @@
 0.0.0.0 ask2ask.com
 0.0.0.0 asocks.com
 0.0.0.0 aspiregroup.org
-0.0.0.0 asset-cdn.dev
 0.0.0.0 astrabus.ru
 0.0.0.0 astraltech.org
 0.0.0.0 asuscomm.com
@@ -400,7 +397,6 @@
 0.0.0.0 bgdsupport.com
 0.0.0.0 bget.ru
 0.0.0.0 bhms.com
-0.0.0.0 bidiurl.com
 0.0.0.0 bigbluezoo.com
 0.0.0.0 bigheadhosting.net
 0.0.0.0 bilder.lc
@@ -735,7 +731,6 @@
 0.0.0.0 ctempurl.com
 0.0.0.0 cuesinc.com
 0.0.0.0 cupddns.net
-0.0.0.0 curryfielddistribution.com
 0.0.0.0 custom-gaming.net
 0.0.0.0 cut.vin
 0.0.0.0 cutedrive.com
@@ -1389,7 +1384,6 @@
 0.0.0.0 fwh.is
 0.0.0.0 fxnxs.com
 0.0.0.0 g2url.com
-0.0.0.0 gajukogyxywahu.com
 0.0.0.0 gakken.shop
 0.0.0.0 galeon.com
 0.0.0.0 galleonvpn.com
@@ -1499,7 +1493,6 @@
 0.0.0.0 hanefra7bikiemta.com
 0.0.0.0 happyforever.com
 0.0.0.0 hardbin.com
-0.0.0.0 harise.shop
 0.0.0.0 hase.in
 0.0.0.0 hashnode.dev
 0.0.0.0 hatenboer.org
@@ -2001,7 +1994,6 @@
 0.0.0.0 lmy.de
 0.0.0.0 lnk.do
 0.0.0.0 lnk.ink
-0.0.0.0 lnk.ua
 0.0.0.0 lnkz.at
 0.0.0.0 loadteam.com
 0.0.0.0 loca.lt
@@ -2042,7 +2034,6 @@
 0.0.0.0 m.vu
 0.0.0.0 ma.gp
 0.0.0.0 macao.net
-0.0.0.0 machb.org
 0.0.0.0 macrofox.org
 0.0.0.0 maddsites.com
 0.0.0.0 madhacker.biz
@@ -2304,7 +2295,6 @@
 0.0.0.0 nhlfan.net
 0.0.0.0 nicepage.io
 0.0.0.0 nichesite.org
-0.0.0.0 nikoha.shop
 0.0.0.0 ninth.biz
 0.0.0.0 nip.io
 0.0.0.0 nl.gp
@@ -2445,7 +2435,6 @@
 0.0.0.0 orleto.com
 0.0.0.0 orskkino.ru
 0.0.0.0 otzo.com
-0.0.0.0 oundhertobeconsist.org
 0.0.0.0 ourhobby.com
 0.0.0.0 over-blog.com
 0.0.0.0 own-free-website.com
@@ -2609,7 +2598,6 @@
 0.0.0.0 qr.nikastic.com
 0.0.0.0 qrcodedynamic.com
 0.0.0.0 qrcodeveloper.com
-0.0.0.0 qrem.us
 0.0.0.0 qrsu.io
 0.0.0.0 qry.kr
 0.0.0.0 qthome.org
@@ -3201,7 +3189,6 @@
 0.0.0.0 vuzelia.com
 0.0.0.0 vxe6.net
 0.0.0.0 vz.lc
-0.0.0.0 w0of-woof.com
 0.0.0.0 w3s.link
 0.0.0.0 w3spaces.com
 0.0.0.0 wakingmoon.com

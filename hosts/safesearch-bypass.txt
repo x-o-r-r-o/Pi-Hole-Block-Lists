@@ -2,8 +2,8 @@
 # Description: Search engines that can't enforce SafeSearch. Use with `adult` so explicit results can't be reached through other search engines.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-05 11:56 UTC
-# Entries: 103
+# Last modified: 2026-12-12 18:10 UTC
+# Entries: 101
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi No SafeSearch: https://github.com/hagezi/dns-blocklists
@@ -62,7 +62,6 @@
 0.0.0.0 search.internetsucks.net
 0.0.0.0 search.ipsys.bf
 0.0.0.0 search.kokomo.cloud
-0.0.0.0 search.laksith.dev
 0.0.0.0 search.minus27315.dev
 0.0.0.0 search.modalogi.com
 0.0.0.0 search.oh64.moe
@@ -97,7 +96,6 @@
 0.0.0.0 searx.space
 0.0.0.0 searx.work
 0.0.0.0 searx.zapashcanon.fr
-0.0.0.0 searxng.biz
 0.0.0.0 searxng.canine.tools
 0.0.0.0 searxng.cups.moe
 0.0.0.0 searxng.nicfab.eu

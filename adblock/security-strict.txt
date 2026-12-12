@@ -3,8 +3,8 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-11 19:32 UTC
-! Entries: 3646
+! Last modified: 2026-12-12 18:10 UTC
+! Entries: 3636
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -514,6 +514,7 @@
 @@||leaphealth.fitness^
 @@||lecture.new^
 @@||lemmings.world^
+@@||lemmy.fan^
 @@||lemmy.ml^
 @@||lemmy.today^
 @@||lemmy.world^
@@ -666,7 +667,6 @@
 @@||nssm.cc^
 @@||ntc.party^
 @@||nura.eco^
-@@||nuvioapp.space^
 @@||nvidia.partners^
 @@||nyarchlinux.moe^
 @@||objection.lol^
@@ -1297,7 +1297,6 @@
 ||9down.com^
 ||9gb.de^
 ||9k.com^
-||9vpsta1.com^
 ||a-loch.de^
 ||a.gp^
 ||a0001.net^
@@ -1407,7 +1406,6 @@
 ||ask2ask.com^
 ||asocks.com^
 ||aspiregroup.org^
-||asset-cdn.dev^
 ||astrabus.ru^
 ||astraltech.org^
 ||asuscomm.com^
@@ -1480,7 +1478,6 @@
 ||bgdsupport.com^
 ||bget.ru^
 ||bhms.com^
-||bidiurl.com^
 ||bigbluezoo.com^
 ||bigheadhosting.net^
 ||bilder.lc^
@@ -1793,7 +1790,6 @@
 ||ctempurl.com^
 ||cuesinc.com^
 ||cupddns.net^
-||curryfielddistribution.com^
 ||custom-gaming.net^
 ||cutedrive.com^
 ||cw03.ru^
@@ -2407,7 +2403,6 @@
 ||fwh.is^
 ||fxnxs.com^
 ||g2url.com^
-||gajukogyxywahu.com^
 ||galeon.com^
 ||galleonvpn.com^
 ||gally.jp^
@@ -2989,7 +2984,6 @@
 ||llink.to^
 ||lmy.de^
 ||lnk.do^
-||lnk.ua^
 ||lnkz.at^
 ||loadteam.com^
 ||loca.lt^
@@ -3028,7 +3022,6 @@
 ||m.vu^
 ||ma.gp^
 ||macao.net^
-||machb.org^
 ||macrofox.org^
 ||maddsites.com^
 ||madpath.com^
@@ -3396,7 +3389,6 @@
 ||orleto.com^
 ||orskkino.ru^
 ||otzo.com^
-||oundhertobeconsist.org^
 ||ourhobby.com^
 ||over-blog.com^
 ||own-free-website.com^
@@ -3556,7 +3548,6 @@
 ||qr.nikastic.com^
 ||qrcodedynamic.com^
 ||qrcodeveloper.com^
-||qrem.us^
 ||qrsu.io^
 ||qry.kr^
 ||qthome.org^
@@ -4110,7 +4101,6 @@
 ||vuzelia.com^
 ||vxe6.net^
 ||vz.lc^
-||w0of-woof.com^
 ||w3s.link^
 ||w3spaces.com^
 ||wakingmoon.com^
