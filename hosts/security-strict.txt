@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-12 18:10 UTC
-# Entries: 3398
+# Last modified: 2026-12-14 19:56 UTC
+# Entries: 3394
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -50,7 +50,6 @@
 0.0.0.0 103.chtsite.com
 0.0.0.0 10dv.com
 0.0.0.0 10gbfreehost.com
-0.0.0.0 10x.es
 0.0.0.0 110mb.com
 0.0.0.0 114.at
 0.0.0.0 115.at
@@ -2040,7 +2039,6 @@
 0.0.0.0 madpath.com
 0.0.0.0 mail.ht
 0.0.0.0 majesticbank.at
-0.0.0.0 majesticbank.de
 0.0.0.0 make.com.ar
 0.0.0.0 malam.or.id
 0.0.0.0 maminforum.com
@@ -2648,7 +2646,6 @@
 0.0.0.0 ro.lt
 0.0.0.0 robinhud.com
 0.0.0.0 robot-armies.com
-0.0.0.0 rockingwranchinc.com
 0.0.0.0 ron.si
 0.0.0.0 root.sx
 0.0.0.0 root64.de
@@ -3057,7 +3054,6 @@
 0.0.0.0 udp64.de
 0.0.0.0 ueuo.com
 0.0.0.0 ufcfan.org
-0.0.0.0 ufodns.com
 0.0.0.0 ugo.si
 0.0.0.0 ugu.pl
 0.0.0.0 uicp.cn

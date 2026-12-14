@@ -2,8 +2,8 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-13 17:40 UTC
-# Entries: 9409
+# Last modified: 2026-12-14 19:56 UTC
+# Entries: 9403
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -34,7 +34,6 @@
 0.0.0.0 0vo.me
 0.0.0.0 0x.re
 0.0.0.0 0x3.me
-0.0.0.0 0xy.me
 0.0.0.0 1000ps.to
 0.0.0.0 1001giris.com
 0.0.0.0 100freeonlinetools.vercel.app
@@ -115,7 +114,6 @@
 0.0.0.0 1u2.ru
 0.0.0.0 1un.fr
 0.0.0.0 1url.co.uk
-0.0.0.0 1url.com
 0.0.0.0 1url.cz
 0.0.0.0 1url.it
 0.0.0.0 1url.my
@@ -2314,7 +2312,6 @@
 0.0.0.0 entm.ag
 0.0.0.0 eohelp.link
 0.0.0.0 epicureanrecipevault.one
-0.0.0.0 eplt.net
 0.0.0.0 epmlnk.io
 0.0.0.0 epochtim.es
 0.0.0.0 ept.ms
@@ -2564,7 +2561,6 @@
 0.0.0.0 forr.com
 0.0.0.0 forsakenx.live
 0.0.0.0 fortheinfo.net
-0.0.0.0 fortunium.xyz
 0.0.0.0 fossibot.pro
 0.0.0.0 found.ee
 0.0.0.0 fourshort.com
@@ -2953,7 +2949,6 @@
 0.0.0.0 goodmoejo.art
 0.0.0.0 goodpics.net
 0.0.0.0 goodwinlink.com
-0.0.0.0 googl.my.id
 0.0.0.0 google-url.com
 0.0.0.0 googleidmaps.live
 0.0.0.0 goolink.cc
@@ -3059,6 +3054,7 @@
 0.0.0.0 ha4l.com
 0.0.0.0 haa.su
 0.0.0.0 hab.cx
+0.0.0.0 hadej.co
 0.0.0.0 hadshq.com
 0.0.0.0 hala.li
 0.0.0.0 halloit.eu
@@ -6238,7 +6234,6 @@
 0.0.0.0 rls.my
 0.0.0.0 rlu.ru
 0.0.0.0 rmmlink.com
-0.0.0.0 rmocy.com
 0.0.0.0 rmsc.io
 0.0.0.0 rmuti.me
 0.0.0.0 rmv.io
@@ -7508,7 +7503,6 @@
 0.0.0.0 t2r.lv
 0.0.0.0 t77reg.click
 0.0.0.0 ta.co
-0.0.0.0 ta.gd
 0.0.0.0 taajir.me
 0.0.0.0 taam.io
 0.0.0.0 taap.it
@@ -9235,6 +9229,7 @@
 0.0.0.0 yrkus.com
 0.0.0.0 ysear.ch
 0.0.0.0 yt.cool
+0.0.0.0 yt.vu
 0.0.0.0 yts.nu
 0.0.0.0 ytube.io
 0.0.0.0 ytubl.ink
@@ -9316,7 +9311,6 @@
 0.0.0.0 zight-shortner.replit.app
 0.0.0.0 zight.com
 0.0.0.0 zik.link
-0.0.0.0 zim.ad
 0.0.0.0 zimy.pw
 0.0.0.0 zinlly.pro
 0.0.0.0 zip.link

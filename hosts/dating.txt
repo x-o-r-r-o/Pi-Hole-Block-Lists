@@ -2,8 +2,8 @@
 # Description: Dating sites and apps: Tinder, Bumble, Badoo, Hinge, OkCupid, Plenty of Fish, Match, Grindr, Tantan, happn, Hily, Boo, Taimi, Muzz, Coffee Meets Bagel and ~10,000 dating websites.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-07 14:07 UTC
-# Entries: 13362
+# Last modified: 2026-12-14 19:56 UTC
+# Entries: 13445
 #
 # Built from these sources (see their licenses):
 #   - Université Toulouse Capitole: dating: https://dsi.ut-capitole.fr/blacklists/
@@ -12,6 +12,7 @@
 #   - AdGuard Home Blocked Services: tinder, grindr, plenty_of_fish: https://github.com/AdguardTeam/HostlistsRegistry
 
 0.0.0.0 007agent-russian-women.net
+0.0.0.0 01ecde46708b840a1320342727d2ab30.pof.com
 0.0.0.0 06i0c3.top
 0.0.0.0 1-800-flirt.com
 0.0.0.0 1.lk.de-turn.jaumo.com
@@ -182,6 +183,7 @@
 0.0.0.0 1v1-dating.com
 0.0.0.0 2-brides.com
 0.0.0.0 2-hearts-dating.com
+0.0.0.0 2.api.pof.com
 0.0.0.0 2.lk.de-turn.jaumo.com
 0.0.0.0 2.lk.de.jaumo.com
 0.0.0.0 2.lk.latam-turn.jaumo.com
@@ -262,6 +264,7 @@
 0.0.0.0 3somedatingsites.com
 0.0.0.0 3somedatingxp.com
 0.0.0.0 3x2.com
+0.0.0.0 4.api.pof.com
 0.0.0.0 4.lk.de-turn.jaumo.com
 0.0.0.0 4.lk.de.jaumo.com
 0.0.0.0 4.lk.latam-turn.jaumo.com
@@ -568,6 +571,8 @@
 0.0.0.0 adressgirls.ifrance.com
 0.0.0.0 ads.datingyes.com
 0.0.0.0 ads.millionairemate.com
+0.0.0.0 ads.pof.com
+0.0.0.0 ads2.ads.pof.com
 0.0.0.0 adsbackend.com
 0.0.0.0 adult-alberta-dating-personals.thiennhan.info
 0.0.0.0 adult-classifieds-online-dating.com
@@ -748,6 +753,7 @@
 0.0.0.0 adventurepassions.com
 0.0.0.0 advocatehub.com
 0.0.0.0 adxpartner.com
+0.0.0.0 adyen-pn.pof.com
 0.0.0.0 adyen-pn.pof.pof.com
 0.0.0.0 adyen.callback.lovoo.com
 0.0.0.0 aegte-dates.com
@@ -913,6 +919,7 @@
 0.0.0.0 aimerworld.com
 0.0.0.0 aimez.net
 0.0.0.0 ainori.org
+0.0.0.0 air.pof.com
 0.0.0.0 airlinedatingservice.com
 0.0.0.0 airlinedatingsite.com
 0.0.0.0 airupdate.zcdn1.zoosk.com
@@ -1267,13 +1274,13 @@
 0.0.0.0 api-ipad.zoosk.com
 0.0.0.0 api-iphone.zoosk.com
 0.0.0.0 api-legacy.meetme.com
-0.0.0.0 api-preprod-gw.happn.com
 0.0.0.0 api-preprod.happn.com
 0.0.0.0 api-stage.cloud.bumble.com
 0.0.0.0 api.as1.gotinder.com
 0.0.0.0 api.cloud.bumble.com
 0.0.0.0 api.eharmony.com
 0.0.0.0 api.feeld.co
+0.0.0.0 api.gateway.pof.com
 0.0.0.0 api.gotinder.com
 0.0.0.0 api.happn.fr
 0.0.0.0 api.jaumo.com
@@ -1289,9 +1296,13 @@
 0.0.0.0 api.stg.zoosk.com
 0.0.0.0 api.tagged.com
 0.0.0.0 api.trulymadly.com
+0.0.0.0 api.usw2.in.aws.pof.com
 0.0.0.0 api.usw2.pd.aws.pof.com
+0.0.0.0 api.usw2.qa.aws.pof.com
+0.0.0.0 api.van1.pd.pof.com
 0.0.0.0 api.zoosk.com
 0.0.0.0 apibaking.coffeemeetsbagel.com
+0.0.0.0 apistg.pof.com
 0.0.0.0 apiteamn.com
 0.0.0.0 apk.tantanapp.com
 0.0.0.0 apluscaribbeandating.app
@@ -1319,6 +1330,7 @@
 0.0.0.0 appdates.org
 0.0.0.0 appdatesradar.com
 0.0.0.0 appdatinglab.com
+0.0.0.0 appl-pn.pof.com
 0.0.0.0 applepay.match.com
 0.0.0.0 applevalleysingles.com
 0.0.0.0 appstorenotifications-dev.okcupid.com
@@ -1451,7 +1463,9 @@
 0.0.0.0 assets.grindr.com
 0.0.0.0 assets.hinge.co
 0.0.0.0 assets.meetme.com
+0.0.0.0 assets.pof.com
 0.0.0.0 assets.tagged.com
+0.0.0.0 assets.video.pof.com
 0.0.0.0 association-trf-antibes-juan-les-pins.com
 0.0.0.0 astarfleyid.com
 0.0.0.0 astraction.com
@@ -1475,6 +1489,7 @@
 0.0.0.0 atlantadating.com
 0.0.0.0 atlantagaymatchmaker.com
 0.0.0.0 atlantasingles.com
+0.0.0.0 atlantis-sandbox.in.aws.pof.com
 0.0.0.0 atlantis.pd.gcp.pof.com
 0.0.0.0 atolin.ru
 0.0.0.0 atoutcoeur-nc.com
@@ -1509,6 +1524,7 @@
 0.0.0.0 aubanelasongretpocs.net
 0.0.0.0 aubelia.com
 0.0.0.0 audio.meetme.com
+0.0.0.0 audio.pof.com
 0.0.0.0 audio.tagged.com
 0.0.0.0 audrey.hinge.co
 0.0.0.0 aufregendedates.at
@@ -1534,6 +1550,7 @@
 0.0.0.0 auth-dev.cloud.bumble.com
 0.0.0.0 auth-stage.cloud.bumble.com
 0.0.0.0 auth.cloud.bumble.com
+0.0.0.0 auth.gateway.pof.com
 0.0.0.0 authapi.match.com
 0.0.0.0 authority.callback.meetme.com
 0.0.0.0 authority.callback.tagged.com
@@ -1542,7 +1559,6 @@
 0.0.0.0 autisticdating.com.au
 0.0.0.0 autoconfig.shop.bumble.com
 0.0.0.0 autodiscover.aisle.co
-0.0.0.0 autodiscover.immomo.com
 0.0.0.0 autodiscover.match.com
 0.0.0.0 autodiscover.tantan.com
 0.0.0.0 autumn-kiss.com
@@ -1555,6 +1571,7 @@
 0.0.0.0 aws.zoosk.com
 0.0.0.0 az-rencontre.com
 0.0.0.0 azdating.com
+0.0.0.0 azr.pof.com
 0.0.0.0 azubispeeddating.app
 0.0.0.0 azurlove.com
 0.0.0.0 azzawaj.com
@@ -2049,16 +2066,6 @@
 0.0.0.0 bj-dzc-nps04.immomo.com
 0.0.0.0 bj-gh-nps-01.tantanapp.com
 0.0.0.0 bj-gh-nps-02.tantanapp.com
-0.0.0.0 bj-pic-nps01.immomo.com
-0.0.0.0 bj-pic-nps02.immomo.com
-0.0.0.0 bj-wj-nps-03.immomo.com
-0.0.0.0 bj-wj-nps-04.immomo.com
-0.0.0.0 bj-wj-nps01.immomo.com
-0.0.0.0 bj-wj-nps02.immomo.com
-0.0.0.0 bj-wj-nps03.immomo.com
-0.0.0.0 bj-wj-nps04.immomo.com
-0.0.0.0 bj-wj-radius-01.immomo.com
-0.0.0.0 bj-wj-radius-02.immomo.com
 0.0.0.0 bkkescortservice.com
 0.0.0.0 bl.grannyspace.com
 0.0.0.0 black-christian-dating-service.chatkamer.be
@@ -2652,6 +2659,7 @@
 0.0.0.0 blog-origin.match.com
 0.0.0.0 blog-rencontre.org
 0.0.0.0 blog-rencontres.fr
+0.0.0.0 blog.ads.pof.com
 0.0.0.0 blog.aisle.co
 0.0.0.0 blog.bumble.com
 0.0.0.0 blog.coffeemeetsbagel.com
@@ -2662,6 +2670,7 @@
 0.0.0.0 blog.match.com
 0.0.0.0 blog.okcupid.com
 0.0.0.0 blog.ourtime.com
+0.0.0.0 blog.pof.com
 0.0.0.0 blog.quackquack.in
 0.0.0.0 blog.test.trulymadly.com
 0.0.0.0 blog.trulymadly.com
@@ -2917,8 +2926,6 @@
 0.0.0.0 ccelibat.com
 0.0.0.0 ccm1.corp.badoo.com
 0.0.0.0 ccpa.grindr.com
-0.0.0.0 cd-tt-nps01.immomo.com
-0.0.0.0 cd-tt-nps02.immomo.com
 0.0.0.0 cdating.app
 0.0.0.0 cdating.at
 0.0.0.0 cdn-dating.tevo.app
@@ -2959,6 +2966,7 @@
 0.0.0.0 centraloffershub.com
 0.0.0.0 cercaschiavo.com
 0.0.0.0 cerocompromiso.com
+0.0.0.0 cf.pof.com
 0.0.0.0 ch.europe.ourtime.com
 0.0.0.0 ch.ourtime.com
 0.0.0.0 chaat.fr
@@ -2976,6 +2984,9 @@
 0.0.0.0 charming-lady.net
 0.0.0.0 charmingdate.com
 0.0.0.0 charmlezzies.com
+0.0.0.0 chat-1.pof.com
+0.0.0.0 chat-2.pof.com
+0.0.0.0 chat-3.pof.com
 0.0.0.0 chat-de-rencontre-adulte.com
 0.0.0.0 chat-direct.org
 0.0.0.0 chat-paradise.com
@@ -3163,6 +3174,7 @@
 0.0.0.0 clicpartners.fr
 0.0.0.0 cliquesurmoi.com
 0.0.0.0 cloud.tantanapp.com
+0.0.0.0 cloudflare.pof.com
 0.0.0.0 cloudromance.com
 0.0.0.0 clownpassions.com
 0.0.0.0 club-annonces-rencontres.fr
@@ -3297,6 +3309,7 @@
 0.0.0.0 content.eharmony.com
 0.0.0.0 content.gotinder.com
 0.0.0.0 contents.nifty.com
+0.0.0.0 contest-up.pof.com
 0.0.0.0 contextipdating.com
 0.0.0.0 continentalsingles.com
 0.0.0.0 cookingpassions.com
@@ -3395,6 +3408,7 @@
 0.0.0.0 csajokespasik.hu
 0.0.0.0 cscs2.com
 0.0.0.0 csldssingles.org
+0.0.0.0 csr.pof.com
 0.0.0.0 ctdating.com
 0.0.0.0 ctk.hu
 0.0.0.0 cu-ty.com
@@ -3406,6 +3420,7 @@
 0.0.0.0 culturesofwestafrica.com
 0.0.0.0 cum.fr
 0.0.0.0 cumplegenial.com
+0.0.0.0 cumulus.pof.com
 0.0.0.0 cuoregemello.it
 0.0.0.0 cup1.corp.badoo.com
 0.0.0.0 cupiboom.com
@@ -3476,11 +3491,18 @@
 0.0.0.0 czech-woman.com
 0.0.0.0 d-clubs.com
 0.0.0.0 d-date.nl
+0.0.0.0 d.ads.pof.com
 0.0.0.0 d.tantanapp.com
 0.0.0.0 d.ue1az.gotinder.com
 0.0.0.0 d1t13vwmbdrp1.cloudfront.net
 0.0.0.0 d2cxe615jwk4sg.cloudfront.net
 0.0.0.0 d2zh3kxlwenffrxx7pjc.lesgrandesfemmes.bumble.com
+0.0.0.0 d6y1.ads.pof.com
+0.0.0.0 d6y2.ads.pof.com
+0.0.0.0 d6y3.ads.ads.pof.com
+0.0.0.0 d6y3.ads.pof.com
+0.0.0.0 d6y4.ads.pof.com
+0.0.0.0 d6y5.ads.pof.com
 0.0.0.0 d8me.co.uk
 0.0.0.0 d8u.com
 0.0.0.0 d8uk.com
@@ -4495,6 +4517,7 @@
 0.0.0.0 dialogues.o-sexe.net
 0.0.0.0 dialweb.fr
 0.0.0.0 diamond-dating.co.uk
+0.0.0.0 diamonds.video.pof.com
 0.0.0.0 diana-le.com
 0.0.0.0 diaporama-a-la-con.com
 0.0.0.0 diaporamasalacon.free.fr
@@ -4544,7 +4567,6 @@
 0.0.0.0 discutchat.net
 0.0.0.0 disonsdemain.fr
 0.0.0.0 display.ourtime.com
-0.0.0.0 distributecenter.immomo.com
 0.0.0.0 ditchordate.com
 0.0.0.0 ditui.tantanapp.com
 0.0.0.0 divinapalavra.com
@@ -4563,7 +4585,6 @@
 0.0.0.0 dk.match.com
 0.0.0.0 dk.ourtime.com
 0.0.0.0 dl.dilmil.co
-0.0.0.0 dl.immomo.com
 0.0.0.0 dmflirt.app
 0.0.0.0 dmpet.imgix.net
 0.0.0.0 dmvmatchmakers.com
@@ -4576,6 +4597,8 @@
 0.0.0.0 dnadev.lovoo.com
 0.0.0.0 dnafindvp.com
 0.0.0.0 dnaromance.com
+0.0.0.0 dns1.pof.com
+0.0.0.0 dns2.pof.com
 0.0.0.0 do-it-candidates.at
 0.0.0.0 do312.com
 0.0.0.0 dobretesty.cz
@@ -4677,7 +4700,6 @@
 0.0.0.0 e2p-okc-qa1.api.okcupid.com
 0.0.0.0 e2p-okc-qa2.api.okcupid.com
 0.0.0.0 e2p.okcupid.com
-0.0.0.0 eap.immomo.com
 0.0.0.0 eastern-europe-woman.com
 0.0.0.0 eastern-european-bride.com
 0.0.0.0 easterndream.com
@@ -4777,6 +4799,7 @@
 0.0.0.0 edenclub-rencontres.com
 0.0.0.0 edenlady.com
 0.0.0.0 edesirs.fr
+0.0.0.0 edge.grindr.com
 0.0.0.0 edinasingles.com
 0.0.0.0 edmontondatenight.com
 0.0.0.0 edmontonmatchmaker.com
@@ -4855,6 +4878,7 @@
 0.0.0.0 emootion.com
 0.0.0.0 emopassions.com
 0.0.0.0 emosingles.com.au
+0.0.0.0 employee.pof.com
 0.0.0.0 emqtt.kubernetes.dus6.jaumo.com
 0.0.0.0 emsites.eharmony.com
 0.0.0.0 emu.joyie.com
@@ -5659,7 +5683,6 @@
 0.0.0.0 frienifits.com
 0.0.0.0 friscosingles.com
 0.0.0.0 frivole.net
-0.0.0.0 front-miniapp.taimi.com
 0.0.0.0 front.hornetapp.com
 0.0.0.0 frozm.click
 0.0.0.0 frugalpassions.com
@@ -5707,7 +5730,9 @@
 0.0.0.0 gagnerargent.com
 0.0.0.0 galleries.somebabe.com
 0.0.0.0 galsdating.co.uk
-0.0.0.0 gameplatform-api-me-online.immomo.com
+0.0.0.0 gamelobby-signalr.in.azr.pof.com
+0.0.0.0 gamelobby-signalr.pd.azr.pof.com
+0.0.0.0 gamelobby-signalr.qa.azr.pof.com
 0.0.0.0 gamerdating.com.au
 0.0.0.0 games.meetme.com
 0.0.0.0 gamesadmin.sdk.match.com
@@ -5721,6 +5746,7 @@
 0.0.0.0 gatekeepercasino.com
 0.0.0.0 gateway.lovoo.com
 0.0.0.0 gateway.meetme.com
+0.0.0.0 gateway.pof.com
 0.0.0.0 gateway.tagged.com
 0.0.0.0 gateway1.dilmil.co
 0.0.0.0 gateway2.dilmil.co
@@ -6084,8 +6110,6 @@
 0.0.0.0 getonce.com
 0.0.0.0 getyourcoat.co.uk
 0.0.0.0 gew3.bapi.bumble.com
-0.0.0.0 ghl-tt-nps01.immomo.com
-0.0.0.0 ghl-tt-nps02.immomo.com
 0.0.0.0 ghpage.com
 0.0.0.0 gidora.org
 0.0.0.0 gingerdating.app
@@ -6179,6 +6203,7 @@
 0.0.0.0 goodmenproject.com
 0.0.0.0 goodsex.pl
 0.0.0.0 goodteensex.porninc.net
+0.0.0.0 google-pn.pof.com
 0.0.0.0 gopaktor.com
 0.0.0.0 gopromenad.com
 0.0.0.0 gorgeous-networks.com
@@ -6227,6 +6252,7 @@
 0.0.0.0 grannysexfriend.com
 0.0.0.0 grannysingles.com
 0.0.0.0 grannyswipe.com
+0.0.0.0 graphjet.air.pof.com
 0.0.0.0 grapps.me
 0.0.0.0 gratis-flirt.at
 0.0.0.0 gratis-smscontact.com
@@ -6584,17 +6610,17 @@
 0.0.0.0 img2.hily.com
 0.0.0.0 img2.taimi.com
 0.0.0.0 imgsrv.shared-backend.dev.ue1.aws.okcupid.com
+0.0.0.0 imgup.pof.com
 0.0.0.0 imhaha.com
 0.0.0.0 imlive.com
 0.0.0.0 immomo.com
 0.0.0.0 imnoviplay.com
 0.0.0.0 imperialdating.com.au
 0.0.0.0 impersonals.net
-0.0.0.0 implatform-lab.immomo.com
-0.0.0.0 implatform.immomo.com
 0.0.0.0 import.meetme.com
 0.0.0.0 imujeresrusas.com
 0.0.0.0 imvu.com
+0.0.0.0 in.azr.pof.com
 0.0.0.0 in.gcp.pof.com
 0.0.0.0 in.match.com
 0.0.0.0 inbound.grindr.com
@@ -6858,6 +6884,7 @@
 0.0.0.0 jexist.fr
 0.0.0.0 jiayuan.com
 0.0.0.0 jira.gotinder.com
+0.0.0.0 jira.pof.com
 0.0.0.0 jiskreni.cz
 0.0.0.0 jkarma.com
 0.0.0.0 jlife.jdate.com
@@ -6989,6 +7016,7 @@
 0.0.0.0 justsydneysingles.com
 0.0.0.0 justtennesseedating.com
 0.0.0.0 justtexasdating.com
+0.0.0.0 justthe.api.pof.com
 0.0.0.0 justtucsondating.com
 0.0.0.0 justutahdating.com
 0.0.0.0 justvereenigingdating.co.za
@@ -7057,7 +7085,6 @@
 0.0.0.0 keumzone.com
 0.0.0.0 keydates.app
 0.0.0.0 keywestdating.com
-0.0.0.0 kfim.immomo.com
 0.0.0.0 khersongirls.com
 0.0.0.0 ki-dating.app
 0.0.0.0 kibana-test.kubernetes.dus6.jaumo.com
@@ -7363,13 +7390,10 @@
 0.0.0.0 lite.tinder.com
 0.0.0.0 littlerockmatchmaking.com
 0.0.0.0 live-439.com
-0.0.0.0 live-api.immomo.com
-0.0.0.0 live-ext.immomo.com
-0.0.0.0 live-log.immomo.com
-0.0.0.0 live-m.immomo.com
 0.0.0.0 live.jaumo.com
 0.0.0.0 live.match.com
 0.0.0.0 live.meetme.com
+0.0.0.0 live.pof.com
 0.0.0.0 livedatelove.com
 0.0.0.0 livedoor.match.com
 0.0.0.0 livestreaming-dev.okcupid.com
@@ -7382,7 +7406,9 @@
 0.0.0.0 llename.com
 0.0.0.0 lnkml.com
 0.0.0.0 load-tst.quackquack.in
+0.0.0.0 load.usw2.in.aws.pof.com
 0.0.0.0 lobby.api.pof.com
+0.0.0.0 lobby.pof.com
 0.0.0.0 local-blind-dates.com
 0.0.0.0 local-hotsite.com
 0.0.0.0 localdates.app
@@ -7422,6 +7448,7 @@
 0.0.0.0 login.dev.jdate.com
 0.0.0.0 login.elitesingles.com
 0.0.0.0 login.jdate.com
+0.0.0.0 login.pof.com
 0.0.0.0 login.stg.christianmingle.com
 0.0.0.0 login.stg.elitesingles.com
 0.0.0.0 login.stg.jdate.com
@@ -7681,6 +7708,7 @@
 0.0.0.0 lovetripper.com
 0.0.0.0 lovewantu.com
 0.0.0.0 loveway.ru
+0.0.0.0 lovewhilepregnant.com
 0.0.0.0 lovez.jp
 0.0.0.0 lovezoid.com
 0.0.0.0 lovin-date.com
@@ -7700,6 +7728,8 @@
 0.0.0.0 lpc.tantanapp.com
 0.0.0.0 lpourl.com
 0.0.0.0 lr2000mag.com
+0.0.0.0 lsa-api.in.aws.pof.com
+0.0.0.0 lsa-api.qa.aws.pof.com
 0.0.0.0 lu.europe.ourtime.com
 0.0.0.0 lu.gayid.eu
 0.0.0.0 lu.ourtime.com
@@ -7727,6 +7757,7 @@
 0.0.0.0 lyad.com
 0.0.0.0 lyad.fr
 0.0.0.0 lykkadating.app
+0.0.0.0 lyncdiscover.pof.com
 0.0.0.0 lynchburgdating.com
 0.0.0.0 lyon-rencontre.org
 0.0.0.0 m.aoljp.match.com
@@ -7771,7 +7802,6 @@
 0.0.0.0 mail.christianmingle.com
 0.0.0.0 mail.eharmony.com
 0.0.0.0 mail.elitesingles.com
-0.0.0.0 mail.immomo.com
 0.0.0.0 mail.jdate.com
 0.0.0.0 mail.lovoo.com
 0.0.0.0 mail.mamba.ru
@@ -8499,10 +8529,10 @@
 0.0.0.0 mecacroquer.com
 0.0.0.0 medating.com
 0.0.0.0 medcentr-pobeda.ru
-0.0.0.0 media-preprod.happn.com
 0.0.0.0 media.aisle.co
 0.0.0.0 media.elitesingles.com
 0.0.0.0 media.match.com
+0.0.0.0 media.pof.com
 0.0.0.0 media1.zoosk.com
 0.0.0.0 mediakit.lnu.edu.ua
 0.0.0.0 medicalpassions.com
@@ -8985,6 +9015,7 @@
 0.0.0.0 mpwh.com
 0.0.0.0 ms.int.tantanapp.com
 0.0.0.0 msdating.com
+0.0.0.0 msdumps.pof.com
 0.0.0.0 mshot.badoo.com
 0.0.0.0 mshot.bumble.com
 0.0.0.0 mshoteu.badoo.com
@@ -9071,7 +9102,6 @@
 0.0.0.0 myvegetariandating.com
 0.0.0.0 mywavehome.net
 0.0.0.0 myweby.com
-0.0.0.0 n.taimi.com
 0.0.0.0 nadia-rencontres.fr
 0.0.0.0 naijapals.com
 0.0.0.0 nairmatrimony.com
@@ -9179,7 +9209,6 @@
 0.0.0.0 news.elitesingles.com
 0.0.0.0 news.jdate.com
 0.0.0.0 news.lgbti.org
-0.0.0.0 news.taimi.com
 0.0.0.0 news.zoosk.com
 0.0.0.0 newso.ru
 0.0.0.0 newsroom.hily.com
@@ -9292,6 +9321,7 @@
 0.0.0.0 nz.match.com
 0.0.0.0 nzdating.com
 0.0.0.0 nzsexdating.com
+0.0.0.0 o52.sends.research.pof.com
 0.0.0.0 oaklandmatchmaker.com
 0.0.0.0 oaklandmatchmakers.com
 0.0.0.0 oasisactive.com
@@ -9320,6 +9350,7 @@
 0.0.0.0 ohiopassions.com
 0.0.0.0 ohmydial.com
 0.0.0.0 oho.lv
+0.0.0.0 oiuwhuth3ut.pof.com
 0.0.0.0 ok-rencontre.com
 0.0.0.0 okccdn.com
 0.0.0.0 okcdating.com
@@ -9496,6 +9527,7 @@
 0.0.0.0 p.mamba.ru
 0.0.0.0 p1.badoocdn.com
 0.0.0.0 p1.match.com
+0.0.0.0 p2.pof.com
 0.0.0.0 pacacoquin.com
 0.0.0.0 pacificcoastmatchmakers.com
 0.0.0.0 padating.com
@@ -9597,7 +9629,9 @@
 0.0.0.0 paystaging.tinder.com
 0.0.0.0 pazintys.lt
 0.0.0.0 pcmax.jp
+0.0.0.0 pd.azr.pof.com
 0.0.0.0 pd.gcp.pof.com
+0.0.0.0 pd.pof.com
 0.0.0.0 pe.match.com
 0.0.0.0 peachdating.app
 0.0.0.0 pearlandsingles.com
@@ -9664,8 +9698,6 @@
 0.0.0.0 phoenixgaymatchmaker.com
 0.0.0.0 phoenixsingles.com
 0.0.0.0 phonesex.com.pl
-0.0.0.0 photo-analysis-preprod.happn.com
-0.0.0.0 photo-analysis.happn.com
 0.0.0.0 photo-faces.com
 0.0.0.0 photo.zcdn1.zoosk.com
 0.0.0.0 photo.zcdn2.zoosk.com
@@ -9685,7 +9717,17 @@
 0.0.0.0 picachat.com
 0.0.0.0 pickleballdatingclub.com.au
 0.0.0.0 pics.pof.com
+0.0.0.0 pics1.pof.com
+0.0.0.0 pics10.pof.com
 0.0.0.0 pics11.pof.com
+0.0.0.0 pics2.pof.com
+0.0.0.0 pics3.pof.com
+0.0.0.0 pics4.pof.com
+0.0.0.0 pics5.pof.com
+0.0.0.0 pics6.pof.com
+0.0.0.0 pics7.pof.com
+0.0.0.0 pics8.pof.com
+0.0.0.0 pics9.pof.com
 0.0.0.0 picturedate.nl
 0.0.0.0 pictures.match.com
 0.0.0.0 piczo.com
@@ -9731,6 +9773,7 @@
 0.0.0.0 plans.cloud.bumble.com
 0.0.0.0 plassexdating.com
 0.0.0.0 platform.meetme.com
+0.0.0.0 platform2027.taimi.com
 0.0.0.0 platinum-class.com
 0.0.0.0 platinumdating.ru
 0.0.0.0 playdates.ai
@@ -9759,7 +9802,9 @@
 0.0.0.0 pof.com.br
 0.0.0.0 pof.de
 0.0.0.0 pof.fr
+0.0.0.0 pofassistant.api.pof.com
 0.0.0.0 pofevents.pof.com
+0.0.0.0 poflogin.pof.com
 0.0.0.0 pointscommuns.com
 0.0.0.0 poiski.pro
 0.0.0.0 pokerfaces.net
@@ -9825,7 +9870,6 @@
 0.0.0.0 premiumcasualdating.at
 0.0.0.0 premiumdates.at
 0.0.0.0 premiumvideoupdating.be
-0.0.0.0 preprod-images.happn.com
 0.0.0.0 preprod1.grindr.com
 0.0.0.0 preprod2.quackquack.in
 0.0.0.0 presbyterianpeoplemeet.com
@@ -9865,7 +9909,6 @@
 0.0.0.0 professionalpeoplemeet.com
 0.0.0.0 professionalpeoplemeet.mobi
 0.0.0.0 professionalsingles.app
-0.0.0.0 profile-verification-preprod.happn.com
 0.0.0.0 profile.meetme.com
 0.0.0.0 profile.speeddate.tinder.com
 0.0.0.0 progressivedate.com
@@ -9903,6 +9946,7 @@
 0.0.0.0 pwa.trulymadly.com
 0.0.0.0 pyometrack.com
 0.0.0.0 q2w.net
+0.0.0.0 qa.azr.pof.com
 0.0.0.0 qa.gcp.pof.com
 0.0.0.0 qa1.match.com
 0.0.0.0 qa2.match.com
@@ -9910,6 +9954,7 @@
 0.0.0.0 qaapi.cloud.bumble.com
 0.0.0.0 qax-cdns-cf.grindr.com
 0.0.0.0 qax-cdns.grindr.com
+0.0.0.0 qo2zlncjg35j.pof.com
 0.0.0.0 qqimages.quackquack.in
 0.0.0.0 quackquack.in
 0.0.0.0 quality-singles.com
@@ -10093,6 +10138,7 @@
 0.0.0.0 register.co.za
 0.0.0.0 register2.match.com
 0.0.0.0 register3.match.com
+0.0.0.0 registration.pof.com
 0.0.0.0 registry.sbx.ue1.aws.okcupid.com
 0.0.0.0 reifefickdates.at
 0.0.0.0 reifeflirts.at
@@ -10538,14 +10584,17 @@
 0.0.0.0 republicanpassions.com
 0.0.0.0 republicanpeoplemeet.com
 0.0.0.0 research.parship.com
+0.0.0.0 research.pof.com
 0.0.0.0 reseauamour.com
 0.0.0.0 reseaucontact.com
 0.0.0.0 rest-gateway.meetme.com
 0.0.0.0 rest-gateway.tagged.com
+0.0.0.0 rest.van1.pd.pof.com
 0.0.0.0 retrouve-moi.fr
 0.0.0.0 reveuse.fr
 0.0.0.0 review.co.za
 0.0.0.0 revolutiondating.com
+0.0.0.0 rewards.video.pof.com
 0.0.0.0 rezog.com
 0.0.0.0 rhodeislanddating.com
 0.0.0.0 rhodeislandmatchmaker.com
@@ -10658,6 +10707,7 @@
 0.0.0.0 rustop.link
 0.0.0.0 rvsp.com.au
 0.0.0.0 ryerose.net
+0.0.0.0 s.ads.pof.com
 0.0.0.0 s.tantanapp.com
 0.0.0.0 s2s-api.mamba.ru
 0.0.0.0 sacramentointroductions.com
@@ -10785,7 +10835,7 @@
 0.0.0.0 securethumbnails.intl.match.com
 0.0.0.0 securethumbnails.match.com
 0.0.0.0 security-sign-on.firebaseapp.com
-0.0.0.0 security.immomo.com
+0.0.0.0 secwebviews.pof.com
 0.0.0.0 seducciononline.org.forcegay.si
 0.0.0.0 seduction.fr
 0.0.0.0 sedulove.com
@@ -10983,8 +11033,8 @@
 0.0.0.0 shop.bumble.com
 0.0.0.0 shop.dilmil.co
 0.0.0.0 shop.grindr.com
+0.0.0.0 shop.pof.com
 0.0.0.0 shop.scruff.com
-0.0.0.0 shop.taimi.com
 0.0.0.0 shop.weareher.com
 0.0.0.0 shortpassions.com
 0.0.0.0 shoshannasmatches.com
@@ -11155,6 +11205,7 @@
 0.0.0.0 sinsflirt.com
 0.0.0.0 siouxcitydating.com
 0.0.0.0 siouxfallsmatchmaker.com
+0.0.0.0 sip.pof.com
 0.0.0.0 sis.match.com
 0.0.0.0 sissydating.com.au
 0.0.0.0 site-2-rencontres.com
@@ -11200,6 +11251,7 @@
 0.0.0.0 slowdating.app
 0.0.0.0 slowdating.com
 0.0.0.0 slowdatingevents.at
+0.0.0.0 sm.pof.com
 0.0.0.0 smartdate.co.za
 0.0.0.0 smartdatinguk.com
 0.0.0.0 smartpersonals.com
@@ -11376,7 +11428,6 @@
 0.0.0.0 stachepassions.com
 0.0.0.0 stacks-photos.gotinder.com
 0.0.0.0 stage.cloud.bumble.com
-0.0.0.0 stage.taimi.com
 0.0.0.0 staging-2.tinder.com
 0.0.0.0 staging-cdni.trulymadly.com
 0.0.0.0 staging-cdns.trulymadly.com
@@ -11414,6 +11465,7 @@
 0.0.0.0 stagingblog.dilmil.co
 0.0.0.0 stamfordmatchmaker.com
 0.0.0.0 starescort.co.uk
+0.0.0.0 start.pof.com
 0.0.0.0 start.rencontresmatures.fr
 0.0.0.0 starting-dating-today.com
 0.0.0.0 startupspace.us
@@ -11430,6 +11482,7 @@
 0.0.0.0 static2.eharmony.com
 0.0.0.0 static3.zoosk.com
 0.0.0.0 stats.aisle.co
+0.0.0.0 stats01.pof.com
 0.0.0.0 status-test.feeld.co
 0.0.0.0 status.coffeemeetsbagel.com
 0.0.0.0 status.feeld.co
@@ -11452,6 +11505,7 @@
 0.0.0.0 stlouismatchmaker.com
 0.0.0.0 stlouissingles.com
 0.0.0.0 stocktonmatchmaker.com
+0.0.0.0 store.pof.com
 0.0.0.0 store.zoosk.com
 0.0.0.0 storefront.ad.badoo.com
 0.0.0.0 stories2.lovoo.com
@@ -11524,11 +11578,13 @@
 0.0.0.0 surfingpassions.com
 0.0.0.0 surgeapp.com
 0.0.0.0 surprisesingles.com
+0.0.0.0 surveys.pof.com
 0.0.0.0 svc.a.ue1az.gotinder.com
 0.0.0.0 svc.b.ue1az.gotinder.com
 0.0.0.0 svc.c.ue1az.gotinder.com
 0.0.0.0 svc.d.ue1az.gotinder.com
 0.0.0.0 svetlana-spb.net
+0.0.0.0 swag.pof.com
 0.0.0.0 swarrnim.edu.in
 0.0.0.0 swedenpassions.com
 0.0.0.0 swedishsingles.com.au
@@ -11574,6 +11630,7 @@
 0.0.0.0 t-dev.cloud.bumble.com
 0.0.0.0 t-rencontres.com
 0.0.0.0 t-stage.cloud.bumble.com
+0.0.0.0 t.ads.pof.com
 0.0.0.0 t.cloud.bumble.com
 0.0.0.0 t.eharmony.com
 0.0.0.0 t.yesware.com
@@ -11591,6 +11648,7 @@
 0.0.0.0 tahirazam.com
 0.0.0.0 taimi.com
 0.0.0.0 takes2.co.uk
+0.0.0.0 talent.video.pof.com
 0.0.0.0 talksaferdating.com
 0.0.0.0 tallahasseematchmaker.com
 0.0.0.0 tallbbwdating.com
@@ -11692,8 +11750,8 @@
 0.0.0.0 terrehautedating.com
 0.0.0.0 test-api.feeld.co
 0.0.0.0 test-rencontre-amour-amitie-voyance-ohanah.com
-0.0.0.0 test-us.taimi.com
 0.0.0.0 test.aisle.co
+0.0.0.0 test.api.pof.com
 0.0.0.0 test.christianmingle.com
 0.0.0.0 test.dev.okcupid.com
 0.0.0.0 test.elitesingles.com
@@ -11839,6 +11897,7 @@
 0.0.0.0 tj-bh-nps02.immomo.com
 0.0.0.0 tm-love.com
 0.0.0.0 tmg-gateway-usw2.meetme.com
+0.0.0.0 tmg-stream.gateway.pof.com
 0.0.0.0 tms.eharmony.com
 0.0.0.0 tms.parship.com
 0.0.0.0 tndating.com
@@ -11907,7 +11966,6 @@
 0.0.0.0 toyboydating.com.au
 0.0.0.0 traffabiker.com
 0.0.0.0 trail.hily.com
-0.0.0.0 trail.taimi.com
 0.0.0.0 traitdunion.ca
 0.0.0.0 trangend.com
 0.0.0.0 trannie.de
@@ -11946,6 +12004,7 @@
 0.0.0.0 trennungsschmerzen.de
 0.0.0.0 trentonmatchmaker.com
 0.0.0.0 tresor-sexe.com
+0.0.0.0 triage.pof.com
 0.0.0.0 trinity-cf.grindr.com
 0.0.0.0 triocontactos.es
 0.0.0.0 trioespana.com
@@ -12092,6 +12151,7 @@
 0.0.0.0 unrencontre.com
 0.0.0.0 unscripteddating.app
 0.0.0.0 unwrapped.grindr.com
+0.0.0.0 up.pof.com
 0.0.0.0 up4net.com
 0.0.0.0 updating-flash.cloudapp.net
 0.0.0.0 updating-informaion-now.starryeyedlaughter.com
@@ -12433,6 +12493,10 @@
 0.0.0.0 usgay.org
 0.0.0.0 usmarketing.coffeemeetsbagel.com
 0.0.0.0 ussupport.coffeemeetsbagel.com
+0.0.0.0 usw2.dv.aws.pof.com
+0.0.0.0 usw2.in.aws.pof.com
+0.0.0.0 usw2.pd.aws.pof.com
+0.0.0.0 usw2.qa.aws.pof.com
 0.0.0.0 usw2.sp.aws.pof.com
 0.0.0.0 utahdates.com
 0.0.0.0 utahdating.com
@@ -12442,6 +12506,7 @@
 0.0.0.0 utahonlinepersonals.com
 0.0.0.0 utahpassions.com
 0.0.0.0 utdating.com
+0.0.0.0 v.pof.com
 0.0.0.0 vacancespourcelibataires.com
 0.0.0.0 vacationdating.app
 0.0.0.0 vachement.fr
@@ -12513,8 +12578,11 @@
 0.0.0.0 victoriamilan.com
 0.0.0.0 victoriasagency.com.ua
 0.0.0.0 vidaselect.com
+0.0.0.0 video-api.gateway.pof.com
+0.0.0.0 video-live.gateway.pof.com
 0.0.0.0 video-manele.ro.tl
 0.0.0.0 video.lovoo.com
+0.0.0.0 video.pof.com
 0.0.0.0 video.tagged.com
 0.0.0.0 videopornostarsmaturedvd.sbn.bz
 0.0.0.0 videos-zoophile.com
@@ -12537,6 +12605,7 @@
 0.0.0.0 virginiapassions.com
 0.0.0.0 virtua-live.com
 0.0.0.0 virtualdating.eu
+0.0.0.0 virtualgallery.pof.com
 0.0.0.0 virtumatch.com
 0.0.0.0 visio-drague.com
 0.0.0.0 visio9.com
@@ -12553,7 +12622,6 @@
 0.0.0.0 vmalert-helper.mamba.ru
 0.0.0.0 vn.match.com
 0.0.0.0 vocaldating.app
-0.0.0.0 voga-api-online.immomo.com
 0.0.0.0 voksenkontakt.com
 0.0.0.0 volosdate.com
 0.0.0.0 vooboo.ru
@@ -12573,6 +12641,7 @@
 0.0.0.0 vpn.gotinder.com
 0.0.0.0 vpn.match.com
 0.0.0.0 vpn.meetme.com
+0.0.0.0 vpn.pof.com
 0.0.0.0 vpn01.scs.meetme.com
 0.0.0.0 vpn02.scs.meetme.com
 0.0.0.0 vrooda.com
@@ -12581,6 +12650,16 @@
 0.0.0.0 vsegda.love
 0.0.0.0 vtdating.com
 0.0.0.0 w-ru.com
+0.0.0.0 w1.pof.com
+0.0.0.0 w10.pof.com
+0.0.0.0 w2.pof.com
+0.0.0.0 w3.pof.com
+0.0.0.0 w4.pof.com
+0.0.0.0 w5.pof.com
+0.0.0.0 w6.pof.com
+0.0.0.0 w7.pof.com
+0.0.0.0 w8.pof.com
+0.0.0.0 w9.pof.com
 0.0.0.0 wacodating.com
 0.0.0.0 wacomatchmaker.com
 0.0.0.0 wadating.com
@@ -12729,6 +12808,7 @@
 0.0.0.0 windycitymatchmaker.com
 0.0.0.0 wineloverspassions.com
 0.0.0.0 winetourdating.com.au
+0.0.0.0 wingtip.api.pof.com
 0.0.0.0 winkerdating.com
 0.0.0.0 winnipegmatchmaker.com
 0.0.0.0 winstonmatchmaker.com
@@ -12743,8 +12823,6 @@
 0.0.0.0 wishesmsg.com
 0.0.0.0 with.is
 0.0.0.0 withlovefromvoronezh.com
-0.0.0.0 wj-nps02.immomo.com
-0.0.0.0 wj-office-nps02.immomo.com
 0.0.0.0 women2love.com
 0.0.0.0 womendating.com.au
 0.0.0.0 wonderdates.ai
@@ -12806,6 +12884,7 @@
 0.0.0.0 www.aisle.co
 0.0.0.0 www.api.gotinder.com
 0.0.0.0 www.app.lovoo.com
+0.0.0.0 www.appl-pn.pof.com
 0.0.0.0 www.ar.match.com
 0.0.0.0 www.at.match.com
 0.0.0.0 www.at.ourtime.com
@@ -12836,6 +12915,7 @@
 0.0.0.0 www.ch.match.com
 0.0.0.0 www.ch.ourtime.com
 0.0.0.0 www.chat.coffeemeetsbagel.com
+0.0.0.0 www.checkout.pof.com
 0.0.0.0 www.chispaapp.com
 0.0.0.0 www.christianmingle.com
 0.0.0.0 www.cl.match.com
@@ -12865,6 +12945,7 @@
 0.0.0.0 www.fi.ourtime.com
 0.0.0.0 www.fr.match.com
 0.0.0.0 www.fr.ourtime.com
+0.0.0.0 www.google-pn.pof.com
 0.0.0.0 www.gp.gotinder.com
 0.0.0.0 www.grindr.com
 0.0.0.0 www.happn.com
@@ -12878,7 +12959,6 @@
 0.0.0.0 www.icdnaws.zoosk.com
 0.0.0.0 www.icdnawssjc.zoosk.com
 0.0.0.0 www.ie.ourtime.com
-0.0.0.0 www.immomo.com
 0.0.0.0 www.infoblox.office.okcupid.com
 0.0.0.0 www.int.tantanapp.com
 0.0.0.0 www.investors.grindr.com
@@ -12898,6 +12978,7 @@
 0.0.0.0 www.lesgrandesfemmes.bumble.com
 0.0.0.0 www.lite-test.grindr.com
 0.0.0.0 www.lite.grindr.com
+0.0.0.0 www.login.pof.com
 0.0.0.0 www.love.hornetapp.com
 0.0.0.0 www.lu.ourtime.com
 0.0.0.0 www.m.hinge.co
@@ -12906,7 +12987,6 @@
 0.0.0.0 www.mosteligible.hinge.co
 0.0.0.0 www.muzz.com
 0.0.0.0 www.mx.match.com
-0.0.0.0 www.news.taimi.com
 0.0.0.0 www.newsroom.hily.com
 0.0.0.0 www.nextdate.meetme.com
 0.0.0.0 www.nl.match.com
@@ -12948,7 +13028,6 @@
 0.0.0.0 www.support.scruff.com
 0.0.0.0 www.swipenight.tinder.com
 0.0.0.0 www.tagged.com
-0.0.0.0 www.taimi.com
 0.0.0.0 www.tantan.com
 0.0.0.0 www.tantanapp.com
 0.0.0.0 www.tech.coffeemeetsbagel.com
@@ -13301,6 +13380,10 @@
 0.0.0.0 zendate.com
 0.0.0.0 zendating.com
 0.0.0.0 zendatingcoach.com
+0.0.0.0 zendesk1.pof.com
+0.0.0.0 zendesk2.pof.com
+0.0.0.0 zendesk3.pof.com
+0.0.0.0 zendesk4.pof.com
 0.0.0.0 zendradating.com
 0.0.0.0 zentaidating.com
 0.0.0.0 zephyr.zcdn1.zoosk.com
