@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-14 19:56 UTC
-# Entries: 3394
+# Last modified: 2026-12-15 23:04 UTC
+# Entries: 3374
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -136,7 +136,6 @@
 0.0.0.0 36f.de
 0.0.0.0 384dee85-d31d-400a-af26-93c109ceb17b.mobile.createdevserver.com
 0.0.0.0 3bbddns.com
-0.0.0.0 3blogger.com
 0.0.0.0 3d-game.com
 0.0.0.0 3dxtras.com
 0.0.0.0 3n.cc
@@ -184,7 +183,6 @@
 0.0.0.0 6bc.us
 0.0.0.0 6te.net
 0.0.0.0 7.je
-0.0.0.0 741.com
 0.0.0.0 766.at
 0.0.0.0 7766.org
 0.0.0.0 77uam.com
@@ -331,7 +329,6 @@
 0.0.0.0 at.st
 0.0.0.0 ath.cx
 0.0.0.0 atholdinginc.com
-0.0.0.0 atlantatruckdrivingschool.us
 0.0.0.0 atspace.biz
 0.0.0.0 atspace.co.uk
 0.0.0.0 atspace.com
@@ -703,7 +700,6 @@
 0.0.0.0 cool.lc
 0.0.0.0 coolfreepages.com
 0.0.0.0 coolpage.biz
-0.0.0.0 coplien.org
 0.0.0.0 corbina.ru
 0.0.0.0 coreytech.com
 0.0.0.0 corolain.ru
@@ -929,7 +925,6 @@
 0.0.0.0 dreamstation.com
 0.0.0.0 dreht-auf.de
 0.0.0.0 drivehq.com
-0.0.0.0 dropfiles.net
 0.0.0.0 drunkensailor.org
 0.0.0.0 dsmtp.com
 0.0.0.0 dtdns.com
@@ -1117,7 +1112,6 @@
 0.0.0.0 epicgamer.org
 0.0.0.0 epicmilk.com
 0.0.0.0 epizy.com
-0.0.0.0 eptechguys.com
 0.0.0.0 erlegen.de
 0.0.0.0 es.gp
 0.0.0.0 esel.in
@@ -1222,7 +1216,6 @@
 0.0.0.0 flazio.com
 0.0.0.0 flazzard.com
 0.0.0.0 fleek.co
-0.0.0.0 fleetmanagement.biz
 0.0.0.0 flexiblegeeks.com
 0.0.0.0 flf.li
 0.0.0.0 fli.so
@@ -1251,7 +1244,6 @@
 0.0.0.0 fortidyndns.com
 0.0.0.0 forum.lc
 0.0.0.0 forum7.de
-0.0.0.0 forumil.com
 0.0.0.0 forumz.info
 0.0.0.0 fotos.lc
 0.0.0.0 fpr.net
@@ -1302,7 +1294,6 @@
 0.0.0.0 freeweb.me
 0.0.0.0 freewebhosting4u.com
 0.0.0.0 freewebhostingarea.com
-0.0.0.0 freewebhostmost.com
 0.0.0.0 freewebpages.org
 0.0.0.0 freewebportal.com
 0.0.0.0 freewebs.com
@@ -1448,7 +1439,6 @@
 0.0.0.0 gr.kg
 0.0.0.0 gr8name.biz
 0.0.0.0 grabify.org
-0.0.0.0 graffiti.net
 0.0.0.0 grandmasgossip.com
 0.0.0.0 grass.io
 0.0.0.0 gratis.lc
@@ -1494,7 +1484,6 @@
 0.0.0.0 hardbin.com
 0.0.0.0 hase.in
 0.0.0.0 hashnode.dev
-0.0.0.0 hatenboer.org
 0.0.0.0 hbmc.net
 0.0.0.0 health-carereform.com
 0.0.0.0 healthyemployee.me
@@ -1604,7 +1593,6 @@
 0.0.0.0 hunnur.com
 0.0.0.0 hyderabadadda.com
 0.0.0.0 hyip.com
-0.0.0.0 hyperhost.icu
 0.0.0.0 hyperphp.com
 0.0.0.0 hz.cz
 0.0.0.0 i.gp
@@ -2407,7 +2395,6 @@
 0.0.0.0 ooguy.com
 0.0.0.0 opent2.com
 0.0.0.0 opik.net
-0.0.0.0 opior.com
 0.0.0.0 opisial.com
 0.0.0.0 oray.com
 0.0.0.0 oray.com.cn
@@ -2629,7 +2616,6 @@
 0.0.0.0 redirme.com
 0.0.0.0 redundantdns.com
 0.0.0.0 regruhosting.ru
-0.0.0.0 reijn.org
 0.0.0.0 remoteaccess.me
 0.0.0.0 remotecam.nu
 0.0.0.0 remotewire.net
@@ -2722,7 +2708,6 @@
 0.0.0.0 seo.id.lv
 0.0.0.0 sequoiapartners.com
 0.0.0.0 serendipityshores.com
-0.0.0.0 serprise.com
 0.0.0.0 serv00.net
 0.0.0.0 servebbs.com
 0.0.0.0 servebbs.net
@@ -2960,7 +2945,6 @@
 0.0.0.0 testingnow.me
 0.0.0.0 texasdollies.com
 0.0.0.0 tftpd.net
-0.0.0.0 tgssys.com
 0.0.0.0 th.gp
 0.0.0.0 thamboli.co.za
 0.0.0.0 thatip.com
@@ -2969,13 +2953,11 @@
 0.0.0.0 the-button.com
 0.0.0.0 the-finance-world.com
 0.0.0.0 thehomeserver.net
-0.0.0.0 themcmillans.org
 0.0.0.0 thenest.org
 0.0.0.0 thenme.net
 0.0.0.0 theoceanforest.com
 0.0.0.0 thesemmels.com
 0.0.0.0 theworkpc.com
-0.0.0.0 thingsnewandused.com
 0.0.0.0 thoughtlanes.net
 0.0.0.0 thruhere.net
 0.0.0.0 ticp.net
@@ -3080,7 +3062,6 @@
 0.0.0.0 uni.cx
 0.0.0.0 unibutton.com
 0.0.0.0 unitedhardwood.com
-0.0.0.0 universalonline.com
 0.0.0.0 unknownproxies.com
 0.0.0.0 unl.one
 0.0.0.0 unusualperson.com
@@ -3344,7 +3325,6 @@
 0.0.0.0 ygrrvlvvgf.top
 0.0.0.0 ygto.com
 0.0.0.0 yi.org
-0.0.0.0 yiannamarie.com
 0.0.0.0 yicp.fun
 0.0.0.0 yiff.fi
 0.0.0.0 yip.su

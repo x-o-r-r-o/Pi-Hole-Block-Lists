@@ -3,8 +3,8 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Last modified: 2026-12-14 19:56 UTC
-! Entries: 3632
+! Last modified: 2026-12-15 23:04 UTC
+! Entries: 3614
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -109,6 +109,7 @@
 @@||blink.online^
 @@||blinko.space^
 @@||bliq.energy^
+@@||blueteamlabs.online^
 @@||bodyreset.online^
 @@||bolero.bar^
 @@||bolt.new^
@@ -1221,7 +1222,6 @@
 ||36f.de^
 ||384dee85-d31d-400a-af26-93c109ceb17b.mobile.createdevserver.com^
 ||3bbddns.com^
-||3blogger.com^
 ||3d-game.com^
 ||3dxtras.com^
 ||3trust.com^
@@ -1267,7 +1267,6 @@
 ||6bc.us^
 ||6te.net^
 ||7.je^
-||741.com^
 ||766.at^
 ||7766.org^
 ||77uam.com^
@@ -1413,7 +1412,6 @@
 ||at.st^
 ||ath.cx^
 ||atholdinginc.com^
-||atlantatruckdrivingschool.us^
 ||atspace.co.uk^
 ||atspace.com^
 ||atspace.org^
@@ -1763,7 +1761,6 @@
 ||cool.hn^
 ||cool.lc^
 ||coolfreepages.com^
-||coplien.org^
 ||corbina.ru^
 ||coreytech.com^
 ||corolain.ru^
@@ -1973,7 +1970,6 @@
 ||dreamstation.com^
 ||dreht-auf.de^
 ||drivehq.com^
-||dropfiles.net^
 ||drunkensailor.org^
 ||dsmtp.com^
 ||dtdns.com^
@@ -2155,7 +2151,6 @@
 ||epicgamer.org^
 ||epicmilk.com^
 ||epizy.com^
-||eptechguys.com^
 ||erlegen.de^
 ||es.gp^
 ||esel.in^
@@ -2277,7 +2272,6 @@
 ||fortidyndns.com^
 ||forum.lc^
 ||forum7.de^
-||forumil.com^
 ||forumz.info^
 ||fotos.lc^
 ||fpr.net^
@@ -2325,7 +2319,6 @@
 ||freeweb.me^
 ||freewebhosting4u.com^
 ||freewebhostingarea.com^
-||freewebhostmost.com^
 ||freewebpages.org^
 ||freewebportal.com^
 ||freewebs.com^
@@ -2460,7 +2453,6 @@
 ||gr.gp^
 ||gr.kg^
 ||grabify.org^
-||graffiti.net^
 ||grandmasgossip.com^
 ||grass.io^
 ||gratis.lc^
@@ -2505,7 +2497,6 @@
 ||hardbin.com^
 ||hase.in^
 ||hashnode.dev^
-||hatenboer.org^
 ||hbmc.net^
 ||health-carereform.com^
 ||healthyemployee.me^
@@ -3362,7 +3353,6 @@
 ||ooguy.com^
 ||opent2.com^
 ||opik.net^
-||opior.com^
 ||opisial.com^
 ||oray.com^
 ||oray.com.cn^
@@ -3578,7 +3568,6 @@
 ||redirme.com^
 ||redundantdns.com^
 ||regruhosting.ru^
-||reijn.org^
 ||remoteaccess.me^
 ||remotecam.nu^
 ||remotewire.net^
@@ -3663,7 +3652,6 @@
 ||seo.id.lv^
 ||sequoiapartners.com^
 ||serendipityshores.com^
-||serprise.com^
 ||serv00.net^
 ||servebbs.com^
 ||servebbs.net^
@@ -3887,7 +3875,6 @@
 ||testingnow.me^
 ||texasdollies.com^
 ||tftpd.net^
-||tgssys.com^
 ||th.gp^
 ||thamboli.co.za^
 ||thatip.com^
@@ -3895,13 +3882,11 @@
 ||the-button.com^
 ||the-finance-world.com^
 ||thehomeserver.net^
-||themcmillans.org^
 ||thenest.org^
 ||thenme.net^
 ||theoceanforest.com^
 ||thesemmels.com^
 ||theworkpc.com^
-||thingsnewandused.com^
 ||thoughtlanes.net^
 ||thruhere.net^
 ||ticp.net^
@@ -3999,7 +3984,6 @@
 ||uni.cx^
 ||unibutton.com^
 ||unitedhardwood.com^
-||universalonline.com^
 ||unknownproxies.com^
 ||unl.one^
 ||unusualperson.com^
@@ -4239,7 +4223,6 @@
 ||yellowflashvpn.com^
 ||ygto.com^
 ||yi.org^
-||yiannamarie.com^
 ||yiff.fi^
 ||yj.ae^
 ||ykm.de^

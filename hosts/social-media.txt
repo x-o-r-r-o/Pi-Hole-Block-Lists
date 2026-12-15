@@ -2,8 +2,8 @@
 # Description: Social networks: Facebook, Instagram, TikTok, X/Twitter, Snapchat, Reddit, LinkedIn, Pinterest, Tumblr, Threads, Bluesky, Discord and more. WhatsApp is not blocked.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-12-12 18:10 UTC
-# Entries: 11640
+# Last modified: 2026-12-15 23:04 UTC
+# Entries: 11701
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Social Networks (WhatsApp kept working): https://github.com/hagezi/dns-blocklists
@@ -704,6 +704,9 @@
 0.0.0.0 asos.m.facebook.com
 0.0.0.0 asozialesnetzwerk.social
 0.0.0.0 asphodel.rip
+0.0.0.0 assets-cologne.b-cdn.net
+0.0.0.0 assets-ravenation.b-cdn.net
+0.0.0.0 assets.land
 0.0.0.0 assets.pinterest.com
 0.0.0.0 assets.tumblr.com
 0.0.0.0 assets.twitch.tv
@@ -755,6 +758,7 @@
 0.0.0.0 aurorign.social
 0.0.0.0 aus.social
 0.0.0.0 aussie.zone
+0.0.0.0 aussocialstatic.b-cdn.net
 0.0.0.0 autistics.life
 0.0.0.0 autodiscover.linkedin.com
 0.0.0.0 autonomous.zone
@@ -821,6 +825,7 @@
 0.0.0.0 badge.facebook.com
 0.0.0.0 badges.instagram.com
 0.0.0.0 badoo.com
+0.0.0.0 bae.st
 0.0.0.0 bagarrosphere.fr
 0.0.0.0 bagua.social
 0.0.0.0 bahn.social
@@ -939,6 +944,7 @@
 0.0.0.0 birds.town
 0.0.0.0 biscuit.town
 0.0.0.0 bitbang.social
+0.0.0.0 bitcoinhackers.org
 0.0.0.0 bitlyfool.us
 0.0.0.0 bitmoji.api.snapchat.com
 0.0.0.0 bits.social
@@ -1082,8 +1088,11 @@
 0.0.0.0 bol.social
 0.0.0.0 bolha.blog
 0.0.0.0 bolha.forum
+0.0.0.0 bolha.one
 0.0.0.0 bolha.photos
 0.0.0.0 bolha.us
+0.0.0.0 bolhinha-assets.b-cdn.net
+0.0.0.0 bolhinha.b-cdn.net
 0.0.0.0 bologna.one
 0.0.0.0 bolubo.com
 0.0.0.0 bonequest.net
@@ -1149,6 +1158,9 @@
 0.0.0.0 brettiverse.com
 0.0.0.0 brettspiel.space
 0.0.0.0 brien.hosted.spacebear.ee
+0.0.0.0 brighteon.com
+0.0.0.0 brighteon.social
+0.0.0.0 brighto.io
 0.0.0.0 bringinyourparents.linkedin.com
 0.0.0.0 brinjal.org
 0.0.0.0 brioco.art
@@ -1259,6 +1271,7 @@
 0.0.0.0 cards.twitter.com
 0.0.0.0 careers.linkedin.com
 0.0.0.0 careersatfb.com
+0.0.0.0 carfree.city
 0.0.0.0 carhenge.club
 0.0.0.0 carstagram.com
 0.0.0.0 cas.social
@@ -1272,11 +1285,13 @@
 0.0.0.0 catlogic.me
 0.0.0.0 catsocial.fyi
 0.0.0.0 catwithaclari.net
+0.0.0.0 cawfee.club
 0.0.0.0 cb.ameuma.net
 0.0.0.0 ccamatil.m.facebook.com
 0.0.0.0 cccwi.social
 0.0.0.0 cd.linkedin.com
 0.0.0.0 cdg2.fbcdn.net
+0.0.0.0 cdn.as215080.de
 0.0.0.0 cdn.fbsbx.com
 0.0.0.0 cdn.syndication.twimg.com
 0.0.0.0 cdn.syndication.twitter.com
@@ -1424,6 +1439,7 @@
 0.0.0.0 comms.gsd.foundation
 0.0.0.0 commsconnect.linkedin.com
 0.0.0.0 communick.news
+0.0.0.0 communities.win
 0.0.0.0 community-test.linkedin.com
 0.0.0.0 community.ahavaproductions.org
 0.0.0.0 community.asin-hhc.org
@@ -1567,6 +1583,7 @@
 0.0.0.0 d.vvv.facebook.com
 0.0.0.0 d0nuts.im
 0.0.0.0 d2rdfnizen5apl.cloudfront.net
+0.0.0.0 d33v01l5fa8hi7.cloudfront.net
 0.0.0.0 d3f4ult.space
 0.0.0.0 d3stodon.com
 0.0.0.0 da-dk.facebook.com
@@ -1639,6 +1656,7 @@
 0.0.0.0 desposseits.com
 0.0.0.0 det.social
 0.0.0.0 detmi.social
+0.0.0.0 detroitriotcity.com
 0.0.0.0 dev-about.twitter.com
 0.0.0.0 dev-blog.twitter.com
 0.0.0.0 dev-brand.twitter.com
@@ -1684,6 +1702,7 @@
 0.0.0.0 die-partei.social
 0.0.0.0 digforfire.org
 0.0.0.0 diggita.com
+0.0.0.0 digipres.club
 0.0.0.0 digiscoping.club
 0.0.0.0 digisociety.social
 0.0.0.0 digitalcourage.photo
@@ -1742,6 +1761,7 @@
 0.0.0.0 dissidencetv.video
 0.0.0.0 dizl.de
 0.0.0.0 djs.social
+0.0.0.0 djsumdog.com
 0.0.0.0 djtv.es
 0.0.0.0 dju.social
 0.0.0.0 dk.linkedin.com
@@ -2333,6 +2353,7 @@
 0.0.0.0 europe.pub
 0.0.0.0 euskirchen.social
 0.0.0.0 eva.openjw.com
+0.0.0.0 eveningzoo.club
 0.0.0.0 eventfrontier.com
 0.0.0.0 events.linkedin.com
 0.0.0.0 events.myspace.com
@@ -2862,6 +2883,7 @@
 0.0.0.0 fedi.mandarynki.eu
 0.0.0.0 fedi.miawgogo.me
 0.0.0.0 fedi.moegirl.live
+0.0.0.0 fedi.monster
 0.0.0.0 fedi.mousey.world
 0.0.0.0 fedi.munir.tokyo
 0.0.0.0 fedi.notesbylex.com
@@ -2882,12 +2904,14 @@
 0.0.0.0 fedi.topaz.id.au
 0.0.0.0 fedi.turbofish.cc
 0.0.0.0 fedi.tyil.nl
+0.0.0.0 fedi.uni.horse
 0.0.0.0 fedi.video
 0.0.0.0 fedi.wondernetwork.com
 0.0.0.0 fedi.worf.win
 0.0.0.0 fedi.xamk.fi
 0.0.0.0 fedi.yutakobayashi.com
 0.0.0.0 fedia.social
+0.0.0.0 fedibird.com
 0.0.0.0 fediblog.parleur.net
 0.0.0.0 fedibook.de
 0.0.0.0 fedidb.org
@@ -3107,6 +3131,7 @@
 0.0.0.0 freeradical.zone
 0.0.0.0 freesewing.social
 0.0.0.0 freeski.msnis.net
+0.0.0.0 freesoftwareextremist.com
 0.0.0.0 freiburg.social
 0.0.0.0 freie-radios.org
 0.0.0.0 freie-re.de
@@ -3153,6 +3178,7 @@
 0.0.0.0 frontier-va.tiktokv.com
 0.0.0.0 frontier.tiktokv.com
 0.0.0.0 frontrange.co
+0.0.0.0 froth.zone
 0.0.0.0 fru.bar
 0.0.0.0 frulink.kr
 0.0.0.0 fsacebok.com
@@ -3200,12 +3226,14 @@
 0.0.0.0 g00n.cloud
 0.0.0.0 g0v.social
 0.0.0.0 g2.twimg.com
+0.0.0.0 gab.com
 0.0.0.0 gabbaskey.com
 0.0.0.0 gacebook.com
 0.0.0.0 gade.o-k-i.net
 0.0.0.0 galacticsocial.network
 0.0.0.0 gamedev.lgbt
 0.0.0.0 gameguard.moe
+0.0.0.0 gameliberty.club
 0.0.0.0 gamelinks007.net
 0.0.0.0 gamemaking.social
 0.0.0.0 gamepad.club
@@ -3245,6 +3273,7 @@
 0.0.0.0 ge.linkedin.com
 0.0.0.0 gearfeed.org
 0.0.0.0 gearhead.town
+0.0.0.0 gearlandia.haus
 0.0.0.0 gecko-sg.tiktokv.com
 0.0.0.0 gecko-va.tiktokv.com
 0.0.0.0 gecko-va.tiktokv.com.edgesuite.net
@@ -3302,6 +3331,7 @@
 0.0.0.0 global.poe.live-video.net
 0.0.0.0 globalskywatch.social
 0.0.0.0 gloria.social
+0.0.0.0 glowers.club
 0.0.0.0 glowing.garden
 0.0.0.0 gluck.cc
 0.0.0.0 gmajna.social
@@ -3893,6 +3923,7 @@
 0.0.0.0 invite.myspace.com
 0.0.0.0 inyour-slb-01-05-ash3.facebook.com
 0.0.0.0 inyour.facebook.com
+0.0.0.0 ioc-files.b-cdn.net
 0.0.0.0 ioc.exchange
 0.0.0.0 ios.joinclubhouse.com
 0.0.0.0 iosdev.space
@@ -4082,6 +4113,7 @@
 0.0.0.0 kitty.haus
 0.0.0.0 kitty.ly
 0.0.0.0 kiwi.soda.jp.eu.org
+0.0.0.0 kiwifarms.cc
 0.0.0.0 kjas.no
 0.0.0.0 klacker.org
 0.0.0.0 klezmor.im
@@ -4177,6 +4209,7 @@
 0.0.0.0 lacommu.net
 0.0.0.0 lacra.ia.br
 0.0.0.0 ladies.community
+0.0.0.0 lain.com
 0.0.0.0 lajna.si
 0.0.0.0 lake.naru.cafe
 0.0.0.0 lalomartins.info
@@ -5191,7 +5224,6 @@
 0.0.0.0 mastodon.iow.social
 0.0.0.0 mastodon.ir0k.de
 0.0.0.0 mastodon.irex.aretex.ca
-0.0.0.0 mastodon.iriseden.eu
 0.0.0.0 mastodon.is-hardly.online
 0.0.0.0 mastodon.isentropic.org
 0.0.0.0 mastodon.j-makoto.online
@@ -5519,9 +5551,11 @@
 0.0.0.0 mecha.garden
 0.0.0.0 meclis.maamut95.com
 0.0.0.0 media-akam.licdn.com
+0.0.0.0 media-cologne.b-cdn.net
 0.0.0.0 media-ecst.licdn.com
 0.0.0.0 media-exp1.licdn.com
 0.0.0.0 media-exp3.licdn.com
+0.0.0.0 media-ravenation.b-cdn.net
 0.0.0.0 media.cm.licdn.com
 0.0.0.0 media.interior.edu.uy
 0.0.0.0 media.kimbook.cc
@@ -5578,6 +5612,7 @@
 0.0.0.0 mercur.ing
 0.0.0.0 mergl.in
 0.0.0.0 merovingian.club
+0.0.0.0 merveilles.town
 0.0.0.0 meshed.cloud
 0.0.0.0 mesmerized.online
 0.0.0.0 message.myspace.com
@@ -5708,6 +5743,7 @@
 0.0.0.0 mimiclem.me
 0.0.0.0 minazukey.uk
 0.0.0.0 mindly.social
+0.0.0.0 mindlycdn.com
 0.0.0.0 mineskey.xyz
 0.0.0.0 mini.tail7c626b.ts.net
 0.0.0.0 miniwa.moe
@@ -6196,6 +6232,7 @@
 0.0.0.0 mtouch.facebook.com
 0.0.0.0 mtrichardson.com
 0.0.0.0 mu.linkedin.com
+0.0.0.0 mu.zaitcev.nu
 0.0.0.0 mublog.nl
 0.0.0.0 mudhut.social
 0.0.0.0 muenchen.social
@@ -6374,6 +6411,7 @@
 0.0.0.0 nic.facebook.com
 0.0.0.0 nicagram.com
 0.0.0.0 nicaloro.com
+0.0.0.0 nicecrew.digital
 0.0.0.0 nicecrew.tv
 0.0.0.0 nicknisi.com
 0.0.0.0 nicomedkey.cc
@@ -6478,6 +6516,7 @@
 0.0.0.0 no.lastname.nz
 0.0.0.0 no.linkedin.com
 0.0.0.0 no.pinterest.com
+0.0.0.0 noagendasocial.com
 0.0.0.0 noauthority.social
 0.0.0.0 noblogo.org
 0.0.0.0 noc.ski
@@ -6874,6 +6913,7 @@
 0.0.0.0 paw.photo
 0.0.0.0 pawb.fun
 0.0.0.0 pawb.social
+0.0.0.0 pawoo.net
 0.0.0.0 pawsitiv.space
 0.0.0.0 paxation.info
 0.0.0.0 pay.facebook.com
@@ -7115,6 +7155,7 @@
 0.0.0.0 piefed.zeromedia.vip
 0.0.0.0 piefed.zip
 0.0.0.0 piefeed.com
+0.0.0.0 pieville.net
 0.0.0.0 pieville.org
 0.0.0.0 pigeon.place
 0.0.0.0 pigeons.club
@@ -7336,6 +7377,7 @@
 0.0.0.0 pixlb.de
 0.0.0.0 pixls.courat.fr
 0.0.0.0 pixtagram.me
+0.0.0.0 pizzacdn.b-cdn.net
 0.0.0.0 pk.linkedin.com
 0.0.0.0 pkm.social
 0.0.0.0 pkteerium.xyz
@@ -7346,6 +7388,7 @@
 0.0.0.0 pl.linkedin.com
 0.0.0.0 pl.m0e.space
 0.0.0.0 pl.pinterest.com
+0.0.0.0 pl.slash.cl
 0.0.0.0 pl.starnix.network
 0.0.0.0 pl.ugh.im
 0.0.0.0 pl.wire.garden
@@ -7399,6 +7442,9 @@
 0.0.0.0 pnoom.gallery
 0.0.0.0 pnw-mastodon.com
 0.0.0.0 pnw.zone
+0.0.0.0 poa.st
+0.0.0.0 poast.org
+0.0.0.0 poastcdn.org
 0.0.0.0 pobierz.net
 0.0.0.0 pocketpixels.club
 0.0.0.0 podcaster.social
@@ -7414,7 +7460,6 @@
 0.0.0.0 pokemon.men
 0.0.0.0 pokeski.fd-sns.com
 0.0.0.0 poky.party
-0.0.0.0 pol.social
 0.0.0.0 polaroid.absturztau.be
 0.0.0.0 policy.pinterest.com
 0.0.0.0 poliversity.it
@@ -7458,6 +7503,7 @@
 0.0.0.0 postb.org
 0.0.0.0 posthat.ca
 0.0.0.0 postin.dumbgeon.gay
+0.0.0.0 posting.lolicon.rocks
 0.0.0.0 posting.onl
 0.0.0.0 postmaster.facebook.com
 0.0.0.0 posts.dship.biz
@@ -7680,6 +7726,7 @@
 0.0.0.0 pxlfd.plus
 0.0.0.0 pxlfed.de
 0.0.0.0 pxlmo.com
+0.0.0.0 pxscdn.com
 0.0.0.0 py.linkedin.com
 0.0.0.0 pynews.com.br
 0.0.0.0 pyq.difeimao.ca
@@ -7693,6 +7740,7 @@
 0.0.0.0 qlub.dev.fedihost.ca
 0.0.0.0 qlub.social
 0.0.0.0 qn.krig.jp
+0.0.0.0 qoto.org
 0.0.0.0 qth.social
 0.0.0.0 qua.name
 0.0.0.0 quack.social
@@ -7943,6 +7991,7 @@
 0.0.0.0 s10y.eu
 0.0.0.0 s16.tiktokcdn.com
 0.0.0.0 s20.tiktokcdn.com
+0.0.0.0 s3-toot-io.b-cdn.net
 0.0.0.0 sa.linkedin.com
 0.0.0.0 sac-h-ct-m-fbx.fbsbx.com.online-metrix.net
 0.0.0.0 sachsen-medien.social
@@ -8564,6 +8613,7 @@
 0.0.0.0 seattle.pink
 0.0.0.0 sechtor.social
 0.0.0.0 secrets.brussels
+0.0.0.0 sect.sunbutt.faith
 0.0.0.0 secure-media-snc1.fbcdn.net
 0.0.0.0 secure-media.fbcdn.net
 0.0.0.0 secure-profile.facebook.com
@@ -8968,7 +9018,6 @@
 0.0.0.0 social.deltayeet.net
 0.0.0.0 social.desbasques.com
 0.0.0.0 social.detektor.fm
-0.0.0.0 social.dev-wiki.de
 0.0.0.0 social.devanooga.com
 0.0.0.0 social.devilplan.com
 0.0.0.0 social.devnamic.com
@@ -9074,6 +9123,7 @@
 0.0.0.0 social.heihei.ch
 0.0.0.0 social.heise.de
 0.0.0.0 social.helios42.de
+0.0.0.0 social.hendrixgames.com
 0.0.0.0 social.hessen.de
 0.0.0.0 social.hever.de
 0.0.0.0 social.highenergymagic.net
@@ -9170,6 +9220,7 @@
 0.0.0.0 social.mobile-adenum.fr
 0.0.0.0 social.mochi.academy
 0.0.0.0 social.moment.at
+0.0.0.0 social.mondoweiss.net
 0.0.0.0 social.mootech.eu
 0.0.0.0 social.mrtoto.net
 0.0.0.0 social.muchametow.de
@@ -9251,6 +9302,7 @@
 0.0.0.0 social.python.it
 0.0.0.0 social.quackmail.com.au
 0.0.0.0 social.qunn.eu
+0.0.0.0 social.quodverum.com
 0.0.0.0 social.radiofg.com
 0.0.0.0 social.raytec.co
 0.0.0.0 social.realnephestate.xyz
@@ -9323,6 +9375,7 @@
 0.0.0.0 social.team-prism.rocks
 0.0.0.0 social.technology
 0.0.0.0 social.techreclaimers.club
+0.0.0.0 social.teci.world
 0.0.0.0 social.tedium.co
 0.0.0.0 social.tepitus.de
 0.0.0.0 social.tgjb.org
@@ -9378,6 +9431,7 @@
 0.0.0.0 social.wickedsalem.com
 0.0.0.0 social.wieser-hv.de
 0.0.0.0 social.wikimedia.de
+0.0.0.0 social.wildeboer.net
 0.0.0.0 social.winter.pe
 0.0.0.0 social.wiredancer.hu
 0.0.0.0 social.wisepoint.org
@@ -9417,6 +9471,7 @@
 0.0.0.0 socialnetworks.rodeo
 0.0.0.0 socialontario.ca
 0.0.0.0 society.oftrolls.com
+0.0.0.0 socnet.supes.com
 0.0.0.0 socorro.social
 0.0.0.0 sofre.ch
 0.0.0.0 softnoise.space
@@ -10111,6 +10166,7 @@
 0.0.0.0 trashbrain.org
 0.0.0.0 travel-friends.chat
 0.0.0.0 travelling-lurtles.world
+0.0.0.0 treehouse.systems
 0.0.0.0 treehouse.technopagans.de
 0.0.0.0 trees.social
 0.0.0.0 trekkies.social
@@ -10321,6 +10377,7 @@
 0.0.0.0 twimg.twitter.map.fastly.net
 0.0.0.0 twimg0-0.akamaihd.net
 0.0.0.0 twincities.online
+0.0.0.0 twingyeo.kr
 0.0.0.0 twipped.social
 0.0.0.0 twit.social
 0.0.0.0 twitch-shadow.net
@@ -10378,6 +10435,7 @@
 0.0.0.0 ucb.social
 0.0.0.0 uddannelse.social
 0.0.0.0 udon.icu
+0.0.0.0 udongein.xyz
 0.0.0.0 uesantandreu.social
 0.0.0.0 uestc.social
 0.0.0.0 uff.rip
@@ -10512,9 +10570,11 @@
 0.0.0.0 vapers.jp
 0.0.0.0 varese.social
 0.0.0.0 vargar.org
+0.0.0.0 varis.social
 0.0.0.0 varis.tv
 0.0.0.0 varishangout.net
 0.0.0.0 vault76.pikaser.net
+0.0.0.0 vcldn.s3.amazonaws.com
 0.0.0.0 ve.linkedin.com
 0.0.0.0 vedimak.ru
 0.0.0.0 vee.seedy.cc
@@ -10901,6 +10961,7 @@
 0.0.0.0 webcast16-normal-c-useast2a.tiktokv.com
 0.0.0.0 webdav.facebook.com
 0.0.0.0 webtoo.ls
+0.0.0.0 weeaboo.space
 0.0.0.0 weekly.org
 0.0.0.0 wehavecookies.social
 0.0.0.0 weibo.cn
