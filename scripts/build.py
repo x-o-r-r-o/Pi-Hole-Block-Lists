@@ -14,10 +14,12 @@ import concurrent.futures
 import datetime
 import ipaddress
 import json
+import os
 import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -104,11 +106,33 @@ def parse(text):
     return blocked, exceptions
 
 
+def source_key(source):
+    """The key a source needs ("key_env" names the environment variable), or "" if it isn't set."""
+    return os.environ.get(source.get("key_env", ""), "").strip()
+
+
+def drop_sources_without_key(lists, sources):
+    """Leave out sources whose key isn't set, so the build also works without any keys."""
+    skipped = sorted(s for s, src in sources.items() if src.get("key_env") and not source_key(src))
+    for meta in lists.values():
+        meta["sources"] = [s for s in meta["sources"] if s not in skipped]
+    return skipped
+
+
+def error_text(error, source):
+    """An error message that never shows the source's key (build logs are public)."""
+    key, text = source_key(source), str(error)
+    for secret in {key, urllib.parse.quote(key, safe="")} - {""}:
+        text = text.replace(secret, "***")
+    return text
+
+
 def fetch(source):
     """Return a source's text: a repo file ("path") or a download ("url")."""
     if "path" in source:
         return (ROOT / source["path"]).read_text(encoding="utf-8")
-    req = urllib.request.Request(source["url"], headers={"User-Agent": USER_AGENT})
+    url = source["url"].replace("{key}", urllib.parse.quote(source_key(source), safe=""))
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     for attempt in range(1, FETCH_TRIES + 1):
         try:
             with urllib.request.urlopen(req, timeout=120) as resp:
@@ -438,6 +462,10 @@ def main():
     if unknown:
         sys.exit("Unknown source ids in lists.json: %s" % ", ".join(unknown))
 
+    for sid in drop_sources_without_key(lists, sources):
+        print("  note %-27s left out: %s is not set" % (sid, sources[sid]["key_env"]))
+    needed = sorted({s for l in lists.values() for s in l["sources"]})
+
     results, failed = {}, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(fetch, sources[s]): s for s in needed}
@@ -472,8 +500,8 @@ def main():
                 print("  ok   %-28s %8d domains %s" % (sid, len(blocked) or len(exceptions),
                                                      "(%d TLDs)" % len(tlds) if tlds else ""))
             except Exception as e:  # noqa: BLE001 - report and keep going
-                failed[sid] = str(e)
-                print("  FAIL %-28s %s" % (sid, e))
+                failed[sid] = error_text(e, sources[sid])
+                print("  FAIL %-28s %s" % (sid, failed[sid]))
 
     problems = []
     for name, meta in lists.items():

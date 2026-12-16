@@ -1,9 +1,11 @@
 """Quick checks of scripts/build.py (no downloads). Run: python3 -m unittest discover tests"""
 import json
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -38,6 +40,29 @@ class FailedSources(unittest.TestCase):
         self.assertTrue(build.shrank_too_much(100, 40, False))
         self.assertTrue(build.shrank_too_much(100, 60, True))
         self.assertFalse(build.shrank_too_much(100, 95, True))
+
+
+class Keys(unittest.TestCase):
+    source = {"url": "https://example.com/{key}/hosts.txt", "key_env": "TEST_KEY"}
+
+    def test_left_out_without_a_key(self):
+        for value, expected in (("", ["open"]), (" \n", ["open"]), ("abc", ["open", "keyed"])):
+            lists = {"x": {"sources": ["open", "keyed"]}}
+            with mock.patch.dict(os.environ, {"TEST_KEY": value}):
+                build.drop_sources_without_key(lists, {"open": {}, "keyed": self.source})
+            self.assertEqual(lists["x"]["sources"], expected)
+
+    def test_key_goes_in_the_url_but_not_in_errors(self):
+        with mock.patch.dict(os.environ, {"TEST_KEY": "a/b c\n"}), \
+                mock.patch("urllib.request.urlopen") as urlopen:
+            urlopen.return_value.__enter__.return_value.read.return_value = b"0.0.0.0 a.com"
+            self.assertEqual(build.fetch(self.source), "0.0.0.0 a.com")
+            self.assertEqual(urlopen.call_args[0][0].full_url, "https://example.com/a%2Fb%20c/hosts.txt")
+            self.assertEqual(build.error_text("bad a/b c and a%2Fb%20c", self.source), "bad *** and ***")
+
+    def test_no_key_is_written_in_sources(self):
+        for sid, src in json.loads((ROOT / "sources.json").read_text()).items():
+            self.assertEqual("key_env" in src, "{key}" in src.get("url", ""), sid)
 
 
 class Version(unittest.TestCase):

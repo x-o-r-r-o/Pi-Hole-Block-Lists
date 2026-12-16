@@ -258,6 +258,13 @@
     "home": "https://gitlab.com/malware-filter/urlhaus-filter",
     "license": "MIT / CC0"
   },
+  "threatfox": {
+    "name": "abuse.ch ThreatFox (malware hosts)",
+    "url": "https://threatfox-api.abuse.ch/v2/files/exports/{key}/hostfile.txt",
+    "key_env": "ABUSE_CH_KEY",
+    "home": "https://threatfox.abuse.ch",
+    "license": "[abuse.ch terms](https://abuse.ch/terms-of-use/) (not-for-profit)"
+  },
   "phishing-army-extended": {
     "name": "Phishing Army Extended",
     "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",

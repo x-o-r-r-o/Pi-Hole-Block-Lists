@@ -9,6 +9,7 @@
 - [For maintainers](#for-maintainers)
   - [Adding your own domains](#adding-your-own-domains)
   - [How it updates](#how-it-updates)
+  - [Sources that need a key](#sources-that-need-a-key)
   - [Adding a new list or source](#adding-a-new-list-or-source)
 <!-- TOC:END -->
 
@@ -213,6 +214,20 @@ Run it locally:
 ```
 python3 scripts/build.py
 ```
+
+<div align="right"><a href="#contents">↑ Back to top</a></div>
+
+### Sources that need a key
+
+ThreatFox needs a free [abuse.ch key](https://auth.abuse.ch/). Never write a key into a file: this repo is public. Save it as a
+repository secret named `ABUSE_CH_KEY` (*Settings › Secrets and variables › Actions*). Without the secret, ThreatFox is left out
+and everything else still builds.
+
+abuse.ch's [terms](https://abuse.ch/terms-of-use/) allow not-for-profit use and forbid derivative works without consent, so ask
+them before publishing a list that includes ThreatFox.
+
+For another source like this, put `{key}` in its `url` and the secret's name in `key_env`, then pass the secret to the *Build
+lists* step in `update.yml`.
 
 <div align="right"><a href="#contents">↑ Back to top</a></div>
 
