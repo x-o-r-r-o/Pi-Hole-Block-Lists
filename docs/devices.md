@@ -35,9 +35,9 @@ every list above, lets you pick one or several, backs up your original hosts fil
 
 **Good to know before you start**
 - Pick only what you need. The hosts file has no wildcards, so every server name is listed one by one.
-  - **macOS and Linux** handle big lists fine: `ads-and-tracking` + `security` is a good start.
-  - **Windows gets slow above ~150,000 names** (the script warns you), so pick smaller lists there, such as
-    `mobile-ads`, `smart-tv`, `youtube-ads`, `live-streaming` or `dating`. For the big ad and security lists on Windows,
+  - **macOS and Linux** handle big lists fine: the recommended choice, `starter`, is a good start.
+  - **Windows gets slow above ~150,000 names** (the script warns you), so the recommended choice there is
+    `mini`. Other small lists are fine too, such as `mobile-ads`, `smart-tv`, `youtube-ads`, `live-streaming` or `dating`. For the big ad and security lists on Windows,
     run [AdGuard Home on the PC](servers.md#adguard-home-on-a-windows-or-mac-computer) instead: it handles millions of names and
     can protect just that PC.
 - It works in every app. A browser set to its own "secure DNS" may skip it; see [Is it working?](troubleshooting.md#is-it-working), step 3.
@@ -59,14 +59,14 @@ every list above, lets you pick one or several, backs up your original hosts fil
    ```bash
    sudo bash macos.sh
    ```
-4. Type the numbers of the lists you want (for example `1 12 14`) and press Enter. Press Enter alone for the
-   recommended set (Ads & Tracking + Security).
+4. Press **Enter** for the recommended choice, or type **2** for a home with children, **3** for an old or slow computer, or
+   **4** to pick from all the lists.
 5. Answer **y** to "Update these lists automatically every day?" if you want that.
 6. Restart your browser.
 
 Later: `sudo bash macos.sh --update` (refresh now), `sudo bash macos.sh` (choose different lists),
 `sudo bash macos.sh --remove` (undo everything), `sudo bash macos.sh --auto-update off`.
-You can also skip the menu: `sudo bash macos.sh --lists ads-and-tracking,security,adult`.
+You can also skip the menu: `sudo bash macos.sh --lists starter,adult`.
 
 <div align="right"><a href="#contents">↑ Back to top</a></div>
 
@@ -82,7 +82,7 @@ You can also skip the menu: `sudo bash macos.sh --lists ads-and-tracking,securit
    powershell -ExecutionPolicy Bypass -File .\windows.ps1
    ```
    A second PowerShell window opens with administrator rights; the rest happens there.
-4. A window lists every block list. Click the ones you want (hold **Ctrl** to pick several), then click **OK**. Keep the
+4. Press **Enter** for the recommended choice and skip to step 5. Or type **2**: a window then lists every block list. Click the ones you want (hold **Ctrl** to pick several), then click **OK**. Keep the
    total under ~150,000 names (see the *Domains* column) or Windows may get slow.
 5. Answer **y** to the daily-update question if you want that, then restart your browser.
 
@@ -111,7 +111,7 @@ these lists directly and blocks them through a local VPN (nothing leaves your ph
 
 1. Install AdAway from [adaway.org](https://adaway.org) or F-Droid and open it. Choose **VPN-based ad blocking**.
 2. Go to **Hosts sources → +** and add the link of each list you want, in the `hosts/` format:
-   `https://raw.githubusercontent.com/x-o-r-r-o/Pi-Hole-Block-Lists/master/hosts/<list>.txt` (for example `.../hosts/ads-and-tracking.txt`).
+   `https://raw.githubusercontent.com/x-o-r-r-o/Pi-Hole-Block-Lists/master/hosts/<list>.txt` (for example `.../hosts/mini.txt`, a good first choice for a phone).
 3. Tap the update button. AdAway keeps the lists up to date.
 4. Set **Settings → Network & internet → Private DNS** to **Off** or **Automatic**: a named Private DNS provider makes
    Android skip AdAway.

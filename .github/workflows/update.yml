@@ -11,6 +11,7 @@ on:
       - lists.json
       - sources.json
       - allowlist.txt
+      - protected.txt
       - custom/**
       - apps/**
       - ips.json
@@ -19,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # to report failing sources (last step)
 
 concurrency:
   group: update-lists
@@ -45,7 +47,8 @@ jobs:
       - name: Build lists
         id: build
         continue-on-error: true
-        run: python3 scripts/build.py
+        shell: bash # with pipefail, so a failed build still counts as failed
+        run: python3 scripts/build.py 2>&1 | tee "$RUNNER_TEMP/build.log"
 
       - name: Build YouTube browser filter lists
         id: browser
@@ -72,6 +75,30 @@ jobs:
               echo "::error::Could not push the updated lists."
               exit 1
             fi
+          fi
+
+      # One open issue while something is wrong, closed by itself when the build is healthy again.
+      - name: Open or close the "sources failing" issue
+        if: always() && steps.build.outcome != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Daily build: some sources are failing"
+          OK: ${{ steps.build.outcome == 'success' && steps.browser.outcome == 'success' }}
+        run: |
+          number="$(gh issue list --state open --limit 200 --json number,title -q '[.[] | select(.title == env.TITLE)][0].number // empty')"
+          if [ "$OK" = true ]; then
+            if [ -n "$number" ]; then gh issue close "$number" --comment "All sources work again."; fi
+          elif [ -z "$number" ]; then
+            {
+              echo "The daily build could not use every source, so some lists may be out of date:"
+              echo '```'
+              grep -E '^(WARNING|  FAIL)' "$RUNNER_TEMP/build.log" || echo "See the run's log."
+              echo '```'
+              echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+              echo
+              echo "Fix or replace the source in sources.json. This issue closes by itself when the build is healthy again."
+            } > "$RUNNER_TEMP/issue.md"
+            gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md"
           fi
 
       - name: Report failed sources

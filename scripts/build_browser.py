@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import REPO_URL, USER_AGENT, existing_count, write_if_changed  # noqa: E402
+from build import REPO_URL, USER_AGENT, existing_count, version, write_if_changed  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 UBO = "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/%s"
@@ -131,6 +131,7 @@ def main():
             "! Homepage: %s" % REPO_URL,
             "! License: GPL-3.0 (same as the source lists)",
             "! Expires: 1 day",
+            "! Version: %s" % version(built),
             "! Last modified: %s" % built,
             "! Entries: %d" % len(rules),
             "",

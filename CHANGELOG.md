@@ -3,6 +3,29 @@
 Notable changes to the lists, tools and guides. The lists' contents also refresh every day from their sources; those
 automatic updates aren't listed here. Dates are UTC.
 
+## 2026-12-16
+
+### Added
+- **One-link lists:** `starter` (everyone), `family` (kid-safe) and `mini` (single computers and slow devices).
+- **`dns-bypass`:** only encrypted-DNS servers, so VPNs keep working (unlike `vpn-proxy-bypass`).
+- **Version number** in the header of every list that has one, e.g. `2026.12.16.0317`. It changes only when the contents
+  change. (`unifi/` files can't hold comments, so they have none.)
+- **Tests** for the build script, and an issue that opens by itself when the daily build has failing sources.
+
+### Changed
+- **Installers** first ask a simple 1-2-3-4 question (1-2 on Windows); the full menu is the last choice. Pressing Enter picks
+  `starter` on macOS and Linux, and `mini` on Windows, Android and EdgeRouter.
+- **One dead source no longer freezes a list:** it's rebuilt from the others if it loses less than 10%. Downloads are retried.
+- **README:** a shorter Quick start.
+
+### Fixed
+- **`security` stopped updating on 2026-10-21**, when abuse.ch began requiring a key for URLhaus and ThreatFox downloads.
+  URLhaus now comes from the malware-filter mirror; ThreatFox was removed.
+- **Normal sites blocked by mistake:** Gravatar, Netflix video servers, Pocket, Pastebin, amazon.ie, name.com, AWS Amplify
+  and others are now protected.
+- **Installers cancelled their own recommended choice** (over the size limit), including with `--yes`.
+- Changes to `protected.txt` now start a build.
+
 ## 2026-10-10
 
 ### Added

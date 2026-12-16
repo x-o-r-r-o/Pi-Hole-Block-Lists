@@ -1,0 +1,17 @@
+name: Test build scripts
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+    paths: [scripts/**, tests/**, lists.json, sources.json, .github/workflows/tests.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
