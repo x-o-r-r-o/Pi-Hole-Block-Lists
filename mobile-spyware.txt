@@ -2,9 +2,9 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 3364
+# Version: 2026.12.17.0944
+# Last modified: 2026-12-17 09:44 UTC
+# Entries: 3367
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -1035,6 +1035,7 @@ dnkeeper.platform.dbankcloud.cn
 dns-clientinfo.cbsivideo.com
 do-not-tracker.org
 download-samsung.dtignite.com
+dp-collect.elementagames.com
 dpu.samsungelectronics.com
 dqa-auth.di.atlas.samsung.com
 dragate-br.dc.oppomobile.com
@@ -1186,6 +1187,7 @@ events3alt.adcolony.com
 eventsv2balanced.malpagames.com
 eviltracker.net
 evt.mxplay.com
+evt.red-conversion.com
 ex-adreq-asia.vivoglobal.com
 ex-adreq-in.vivoglobal.com
 ex-romsp-unifyconfig.vivoglobal.com
@@ -1700,6 +1702,7 @@ log.down61.com
 log.dramaboxdb.com
 log.droid4x.cn
 log.easy39.com
+log.elementagames.com
 log.espn.com
 log.estand.jp
 log.eufylife.com

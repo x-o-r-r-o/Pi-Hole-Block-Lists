@@ -220,8 +220,8 @@ python3 scripts/build.py
 ### Sources that need a key
 
 ThreatFox needs a free [abuse.ch key](https://auth.abuse.ch/). Never write a key into a file: this repo is public. Save it as a
-repository secret named `ABUSE_CH_KEY` (*Settings › Secrets and variables › Actions*). Without the secret, ThreatFox is left out
-and everything else still builds.
+repository secret named `ABUSE_CH_KEY` (*Settings › Secrets and variables › Actions*) and uncomment the `ABUSE_CH_KEY` lines in
+`update.yml`. ThreatFox is off until both are done; everything else still builds.
 
 abuse.ch's [terms](https://abuse.ch/terms-of-use/) allow not-for-profit use and forbid derivative works without consent, so ask
 them before publishing a list that includes ThreatFox.

@@ -20,8 +20,8 @@ automatic updates aren't listed here. Dates are UTC.
 
 ### Fixed
 - **`security` stopped updating on 2026-10-21**, when abuse.ch began requiring a key for URLhaus and ThreatFox downloads.
-  URLhaus now comes from the malware-filter mirror; ThreatFox is only used when an abuse.ch key is set
-  (the `ABUSE_CH_KEY` secret).
+  URLhaus now comes from the malware-filter mirror; ThreatFox is off for now, as it needs a key and
+  abuse.ch's permission.
 - **Normal sites blocked by mistake:** Gravatar, Netflix video servers, Pocket, Pastebin, amazon.ie, name.com, AWS Amplify
   and others are now protected.
 - **Installers cancelled their own recommended choice** (over the size limit), including with `--yes`.

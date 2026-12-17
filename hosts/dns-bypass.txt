@@ -2,9 +2,9 @@
 # Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 5490
+# Version: 2026.12.17.0944
+# Last modified: 2026-12-17 09:44 UTC
+# Entries: 5464
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -650,9 +650,6 @@
 0.0.0.0 ae-fuj-w-2.nashkan.net
 0.0.0.0 ae-fuj-w-3.nashkan.net
 0.0.0.0 ae-fuj-w-4.nashkan.net
-0.0.0.0 ae-fuj-w-p-1.nashkan.net
-0.0.0.0 ae-fuj-w-p-2.nashkan.net
-0.0.0.0 ae-fuj-w-p-3.nashkan.net
 0.0.0.0 aesop8824.duckdns.org
 0.0.0.0 affsoft.cc
 0.0.0.0 africadns1.liquidtelecom.net
@@ -859,7 +856,6 @@
 0.0.0.0 au-syd-w-2.nashkan.net
 0.0.0.0 au-syd-w-3.nashkan.net
 0.0.0.0 au-syd-w-f-1.nashkan.net
-0.0.0.0 au-syd-w-p-1.nashkan.net
 0.0.0.0 au.rslvr.eu
 0.0.0.0 au.teradns.org
 0.0.0.0 aucnier.my.id
@@ -1211,10 +1207,6 @@
 0.0.0.0 ddrneckk1.asuscomm.com
 0.0.0.0 dds.wpme.pl
 0.0.0.0 de-adguard.dr3ff1c13nt.com
-0.0.0.0 de-fra-w-f-1.nashkan.net
-0.0.0.0 de-fra-w-f-2.nashkan.net
-0.0.0.0 de-fra-w-f-3.nashkan.net
-0.0.0.0 de-fra-w-p-1.nashkan.net
 0.0.0.0 de-fsn-i-5.tegant.net
 0.0.0.0 de-fsn-o-1.nashkan.net
 0.0.0.0 de-fsn-o-2.nashkan.net
@@ -3424,15 +3416,9 @@
 0.0.0.0 gateway.mcebox.com
 0.0.0.0 gb-bir-w-1.nashkan.net
 0.0.0.0 gb-cov-w-1.nashkan.net
-0.0.0.0 gb-cov-w-f-1.nashkan.net
-0.0.0.0 gb-cov-w-f-2.nashkan.net
-0.0.0.0 gb-cov-w-p-1.nashkan.net
 0.0.0.0 gb-lon-w-1.nashkan.net
 0.0.0.0 gb-lon-w-4.nashkan.net
 0.0.0.0 gb-lon-w-5.nashkan.net
-0.0.0.0 gb-lon-w-f-1.nashkan.net
-0.0.0.0 gb-lon-w-p-1.nashkan.net
-0.0.0.0 gb-lon-w-p-2.nashkan.net
 0.0.0.0 gc.cyberbeta.cn
 0.0.0.0 gclouddns.com
 0.0.0.0 gcpddns.duckdns.org
@@ -3705,6 +3691,7 @@
 0.0.0.0 httpsdns.baidu.com
 0.0.0.0 hubertdns.com
 0.0.0.0 hubsora.eastasia.cloudapp.azure.com
+0.0.0.0 hungary.privacy-dns.pw
 0.0.0.0 huntllcx.cn
 0.0.0.0 huv01.dnscry.pt
 0.0.0.0 hydra.plan9-ns1.com
@@ -3743,6 +3730,7 @@
 0.0.0.0 inadsware.ddns.net
 0.0.0.0 incaseineeditoneday.com
 0.0.0.0 ind01.dnscry.pt
+0.0.0.0 india.privacy-dns.pw
 0.0.0.0 ines.zfn.uni-bremen.de
 0.0.0.0 inf-wan.vip.meituan.com
 0.0.0.0 info-hub.de
@@ -3822,7 +3810,6 @@
 0.0.0.0 jp-dns1.bancuh.com
 0.0.0.0 jp-to.foxyfy.net
 0.0.0.0 jp-tyo-w-1.nashkan.net
-0.0.0.0 jp-tyo-w-p-1.nashkan.net
 0.0.0.0 jp.559299366.xyz
 0.0.0.0 jp.68360612.xyz
 0.0.0.0 jp.95576.app
@@ -4257,9 +4244,7 @@
 0.0.0.0 ninny.duckdns.org
 0.0.0.0 nitter.ujwie.co
 0.0.0.0 nl-ams-w-3.nashkan.net
-0.0.0.0 nl-ams-w-p-1.nashkan.net
-0.0.0.0 nl-dro-w-f-1.nashkan.net
-0.0.0.0 nl-dro-w-p-1.nashkan.net
+0.0.0.0 nl-nod2.mineweb.cc
 0.0.0.0 nl.berov.ru
 0.0.0.0 nl.dns.privex.io
 0.0.0.0 nl.dns.shx.su
@@ -4728,8 +4713,6 @@
 0.0.0.0 ro-bu.foxyfy.net
 0.0.0.0 ro-buc-w-1.nashkan.net
 0.0.0.0 ro-buc-w-2.nashkan.net
-0.0.0.0 ro-buc-w-f-1.nashkan.net
-0.0.0.0 ro-buc-w-p-1.nashkan.net
 0.0.0.0 roadesdyn.go.ro
 0.0.0.0 roboticsbenchmarking.xyz
 0.0.0.0 roc.net.sys.of.icu
@@ -4754,7 +4737,6 @@
 0.0.0.0 ru2.vnetwork.cyou
 0.0.0.0 rudolphdesigns.com
 0.0.0.0 rumpelsepp.org
-0.0.0.0 russia5992.duckdns.org
 0.0.0.0 rwkdwpwsyv48.mikopono.nl
 0.0.0.0 rx.techomespace.com
 0.0.0.0 s.101818.xyz
@@ -5005,6 +4987,7 @@
 0.0.0.0 sw1.cloud-test.ru
 0.0.0.0 swagatosikdar.in
 0.0.0.0 swe.try-dns.com
+0.0.0.0 sweden.privacy-dns.pw
 0.0.0.0 sweethome.in.eu.org
 0.0.0.0 switzerland.privacy-dns.pw
 0.0.0.0 swoletux.ave.zone
@@ -5178,8 +5161,6 @@
 0.0.0.0 us-chi-w-2.nashkan.net
 0.0.0.0 us-chi-w-3.nashkan.net
 0.0.0.0 us-chi-w-4.nashkan.net
-0.0.0.0 us-chi-w-f-1.nashkan.net
-0.0.0.0 us-chi-w-p-1.nashkan.net
 0.0.0.0 us-dal-w-1.nashkan.net
 0.0.0.0 us-dal-w-3.nashkan.net
 0.0.0.0 us-dal-w-4.nashkan.net
@@ -5190,19 +5171,12 @@
 0.0.0.0 us-hil-w-f-1.nashkan.net
 0.0.0.0 us-hil-w-p-1.nashkan.net
 0.0.0.0 us-jac-w-1.nashkan.net
-0.0.0.0 us-jac-w-f-1.nashkan.net
-0.0.0.0 us-jac-w-p-1.nashkan.net
-0.0.0.0 us-kan-w-f-1.nashkan.net
-0.0.0.0 us-kan-w-p-1.nashkan.net
 0.0.0.0 us-la-w-4.nashkan.net
 0.0.0.0 us-la-w-5.nashkan.net
-0.0.0.0 us-lax-w-f-1.nashkan.net
 0.0.0.0 us-ny-alula.heliumcloud.cc
 0.0.0.0 us-ny.foxyfy.net
 0.0.0.0 us-nyc-w-1.nashkan.net
 0.0.0.0 us-nyc-w-3.nashkan.net
-0.0.0.0 us-nyc-w-f-1.nashkan.net
-0.0.0.0 us-nyc-w-p-1.nashkan.net
 0.0.0.0 us-saj-w-f-1.nashkan.net
 0.0.0.0 us-saj-w-p-1.nashkan.net
 0.0.0.0 us-sea-w-5.nashkan.net

@@ -3,9 +3,9 @@
 ! Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.16.0048
-! Last modified: 2026-12-16 00:48 UTC
-! Entries: 5407
+! Version: 2026.12.17.0944
+! Last modified: 2026-12-17 09:44 UTC
+! Entries: 5381
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -640,9 +640,6 @@
 ||ae-fuj-w-2.nashkan.net^
 ||ae-fuj-w-3.nashkan.net^
 ||ae-fuj-w-4.nashkan.net^
-||ae-fuj-w-p-1.nashkan.net^
-||ae-fuj-w-p-2.nashkan.net^
-||ae-fuj-w-p-3.nashkan.net^
 ||aesop8824.duckdns.org^
 ||affsoft.cc^
 ||africadns1.liquidtelecom.net^
@@ -846,7 +843,6 @@
 ||au-syd-w-2.nashkan.net^
 ||au-syd-w-3.nashkan.net^
 ||au-syd-w-f-1.nashkan.net^
-||au-syd-w-p-1.nashkan.net^
 ||au.rslvr.eu^
 ||au.teradns.org^
 ||aucnier.my.id^
@@ -1197,10 +1193,6 @@
 ||ddrneckk1.asuscomm.com^
 ||dds.wpme.pl^
 ||de-adguard.dr3ff1c13nt.com^
-||de-fra-w-f-1.nashkan.net^
-||de-fra-w-f-2.nashkan.net^
-||de-fra-w-f-3.nashkan.net^
-||de-fra-w-p-1.nashkan.net^
 ||de-fsn-i-5.tegant.net^
 ||de-fsn-o-1.nashkan.net^
 ||de-fsn-o-2.nashkan.net^
@@ -3365,15 +3357,9 @@
 ||gateway.mcebox.com^
 ||gb-bir-w-1.nashkan.net^
 ||gb-cov-w-1.nashkan.net^
-||gb-cov-w-f-1.nashkan.net^
-||gb-cov-w-f-2.nashkan.net^
-||gb-cov-w-p-1.nashkan.net^
 ||gb-lon-w-1.nashkan.net^
 ||gb-lon-w-4.nashkan.net^
 ||gb-lon-w-5.nashkan.net^
-||gb-lon-w-f-1.nashkan.net^
-||gb-lon-w-p-1.nashkan.net^
-||gb-lon-w-p-2.nashkan.net^
 ||gc.cyberbeta.cn^
 ||gclouddns.com^
 ||gcpddns.duckdns.org^
@@ -3642,6 +3628,7 @@
 ||httpsdns.baidu.com^
 ||hubertdns.com^
 ||hubsora.eastasia.cloudapp.azure.com^
+||hungary.privacy-dns.pw^
 ||huntllcx.cn^
 ||huv01.dnscry.pt^
 ||hydra.plan9-ns1.com^
@@ -3680,6 +3667,7 @@
 ||inadsware.ddns.net^
 ||incaseineeditoneday.com^
 ||ind01.dnscry.pt^
+||india.privacy-dns.pw^
 ||ines.zfn.uni-bremen.de^
 ||inf-wan.vip.meituan.com^
 ||info-hub.de^
@@ -3757,7 +3745,6 @@
 ||joy096speed.pp.ua^
 ||jp-to.foxyfy.net^
 ||jp-tyo-w-1.nashkan.net^
-||jp-tyo-w-p-1.nashkan.net^
 ||jp.559299366.xyz^
 ||jp.68360612.xyz^
 ||jp.95576.app^
@@ -4191,9 +4178,7 @@
 ||ninny.duckdns.org^
 ||nitter.ujwie.co^
 ||nl-ams-w-3.nashkan.net^
-||nl-ams-w-p-1.nashkan.net^
-||nl-dro-w-f-1.nashkan.net^
-||nl-dro-w-p-1.nashkan.net^
+||nl-nod2.mineweb.cc^
 ||nl.berov.ru^
 ||nl.dns.privex.io^
 ||nl.dns.shx.su^
@@ -4660,8 +4645,6 @@
 ||ro-bu.foxyfy.net^
 ||ro-buc-w-1.nashkan.net^
 ||ro-buc-w-2.nashkan.net^
-||ro-buc-w-f-1.nashkan.net^
-||ro-buc-w-p-1.nashkan.net^
 ||roadesdyn.go.ro^
 ||roboticsbenchmarking.xyz^
 ||roc.net.sys.of.icu^
@@ -4686,7 +4669,6 @@
 ||ru2.vnetwork.cyou^
 ||rudolphdesigns.com^
 ||rumpelsepp.org^
-||russia5992.duckdns.org^
 ||rwkdwpwsyv48.mikopono.nl^
 ||rx.techomespace.com^
 ||s.101818.xyz^
@@ -4930,6 +4912,7 @@
 ||sw1.cloud-test.ru^
 ||swagatosikdar.in^
 ||swe.try-dns.com^
+||sweden.privacy-dns.pw^
 ||sweethome.in.eu.org^
 ||switzerland.privacy-dns.pw^
 ||swoletux.ave.zone^
@@ -5096,8 +5079,6 @@
 ||us-chi-w-2.nashkan.net^
 ||us-chi-w-3.nashkan.net^
 ||us-chi-w-4.nashkan.net^
-||us-chi-w-f-1.nashkan.net^
-||us-chi-w-p-1.nashkan.net^
 ||us-dal-w-1.nashkan.net^
 ||us-dal-w-3.nashkan.net^
 ||us-dal-w-4.nashkan.net^
@@ -5108,19 +5089,12 @@
 ||us-hil-w-f-1.nashkan.net^
 ||us-hil-w-p-1.nashkan.net^
 ||us-jac-w-1.nashkan.net^
-||us-jac-w-f-1.nashkan.net^
-||us-jac-w-p-1.nashkan.net^
-||us-kan-w-f-1.nashkan.net^
-||us-kan-w-p-1.nashkan.net^
 ||us-la-w-4.nashkan.net^
 ||us-la-w-5.nashkan.net^
-||us-lax-w-f-1.nashkan.net^
 ||us-ny-alula.heliumcloud.cc^
 ||us-ny.foxyfy.net^
 ||us-nyc-w-1.nashkan.net^
 ||us-nyc-w-3.nashkan.net^
-||us-nyc-w-f-1.nashkan.net^
-||us-nyc-w-p-1.nashkan.net^
 ||us-saj-w-f-1.nashkan.net^
 ||us-saj-w-p-1.nashkan.net^
 ||us-sea-w-5.nashkan.net^
