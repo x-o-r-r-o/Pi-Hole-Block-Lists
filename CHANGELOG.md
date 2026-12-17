@@ -3,6 +3,13 @@
 Notable changes to the lists, tools and guides. The lists' contents also refresh every day from their sources; those
 automatic updates aren't listed here. Dates are UTC.
 
+## 2026-12-17
+
+### Fixed
+- **App server search:** `messaging` and `video-streaming` never got their turn, and `live-streaming` only sometimes, because
+  the weekly search ran out of time. Each app domain is now checked about once a week, in short daily runs, and names found
+  before are kept.
+
 ## 2026-12-16
 
 ### Added

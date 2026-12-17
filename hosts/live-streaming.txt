@@ -2,9 +2,9 @@
 # Description: Bigo Live, Likee, MICO, SUGO, Poppo, Chamet, Tango, StreamKar, LiveMe, 17LIVE, Uplive, Hago, Yalla, SoulChill, Azar, HOLLA, Mango, GOGO LIVE, SuperLive, Kumu, Ahlan, Ola Party, Hiya, Nimo TV and ~30 more paid live/video-chat apps (see [notes](docs/lists.md#live-streaming)).
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 2321
+# Version: 2026.12.17.1228
+# Last modified: 2026-12-17 12:28 UTC
+# Entries: 2324
 #
 # Built from these sources (see their licenses):
 #   - Live-streaming & video-chat app servers (researched app domains + Certificate Transparency discovery): https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists/blob/master/apps/live-streaming.json
@@ -153,11 +153,14 @@
 0.0.0.0 app1.olamet.net
 0.0.0.0 apple-now-1.int.tango.me
 0.0.0.0 application.olamet.net
+0.0.0.0 arcade.bunnylive.in
 0.0.0.0 argocd.17app.co
 0.0.0.0 article-test.nimo.tv
 0.0.0.0 article.nimo.tv
 0.0.0.0 asiainnovations.com
 0.0.0.0 asset.17.media
+0.0.0.0 atlantis-nonprod.17app.co
+0.0.0.0 atlantis-prod.17app.co
 0.0.0.0 att-1-gifts.int.tango.me
 0.0.0.0 audio.micous.com
 0.0.0.0 audit.micous.com

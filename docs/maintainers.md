@@ -191,7 +191,10 @@ Put extra domains in `custom/<list>.txt` (in your own copy / fork of this reposi
 ### How it updates
 
 A GitHub Action ([`.github/workflows/update.yml`](../.github/workflows/update.yml)) runs daily, plus whenever
-the config changes, and runs [`scripts/build.py`](../scripts/build.py) (Python standard library only):
+the config changes. First, [`scripts/discover_apps.py`](../scripts/discover_apps.py) looks for new server names of the apps in
+[`apps/`](../apps) for up to 30 minutes. The domains checked longest ago go first, so each one gets its turn about once a week
+([`data/last-checked.json`](../data/last-checked.json) keeps the dates). Then
+[`scripts/build.py`](../scripts/build.py) (Python standard library only):
 
 1. Downloads every source in [`sources.json`](../sources.json). Hosts, plain-domain and adblock formats are all understood.
 2. Merges the sources for each list as defined in [`lists.json`](../lists.json), honouring upstream `@@` exceptions.

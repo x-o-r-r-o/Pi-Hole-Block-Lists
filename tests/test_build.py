@@ -1,8 +1,10 @@
 """Quick checks of scripts/build.py (no downloads). Run: python3 -m unittest discover tests"""
+import datetime
 import json
 import os
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -10,6 +12,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import build  # noqa: E402
+import discover_apps  # noqa: E402
 
 
 class Parse(unittest.TestCase):
@@ -80,6 +83,45 @@ class Version(unittest.TestCase):
             path.write_text("# Last modified: x\na.com\n")  # older file without a version gets one
             build.write_if_changed(path, "# Version: 3\n# Last modified: y\na.com\n")
             self.assertIn("Version: 3", path.read_text())
+
+
+class AppSearch(unittest.TestCase):
+    today = datetime.date(2026, 12, 17)
+
+    def test_longest_unchecked_domains_go_first(self):
+        checked = {"fresh.com": "2026-12-16", "old.com": "2026-12-01", "week.com": "2026-12-10"}
+        self.assertEqual(discover_apps.due_domains(["fresh.com", "week.com", "old.com", "new.com"], checked, self.today),
+                         ["new.com", "old.com", "week.com"])
+
+    def test_failed_lookup_is_retried_without_holding_up_others(self):
+        calls = []
+
+        def flaky(domain):
+            calls.append(domain)
+            if domain == "busy.com" and calls.count(domain) < 3:
+                raise OSError("502")
+            return {"www." + domain}
+        with mock.patch("builtins.print"), mock.patch.object(discover_apps, "WORKERS", 1):
+            found, errors = discover_apps.look_up(["busy.com", "a.com", "b.com"], flaky, None, time.time() + 9, 0)
+        self.assertEqual(calls, ["busy.com", "a.com", "b.com", "busy.com", "busy.com"])
+        self.assertEqual((len(found), errors), (3, {}))
+
+    def test_backup_and_time_limit(self):
+        broken = mock.Mock(side_effect=OSError("502"))
+        with mock.patch("builtins.print"):
+            found, _ = discover_apps.look_up(["a.com"], broken, lambda d: {d}, time.time() + 9, 0)
+            self.assertEqual(found, {"a.com": {"a.com"}})
+            found, errors = discover_apps.look_up(["a.com"], broken, broken, time.time() + 9, 0)
+            self.assertEqual((found, list(errors)), ({}, ["a.com"]))
+            self.assertEqual(discover_apps.look_up(["a.com"], broken, broken, time.time() - 1), ({}, {}))
+
+    def test_old_names_are_kept(self):
+        apps = {"App": {"domains": ["a.com", "b.com"]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp, "x.txt")
+            out.write_text("# App\na.com\nold.a.com\nx.b.com\ngone.removed.com\n")
+            discover_apps.write_names(out, "x.json", apps, {"a.com": {"new.a.com"}}, self.today)
+            self.assertEqual(discover_apps.previous_names(out), {"a.com", "b.com", "old.a.com", "new.a.com", "x.b.com"})
 
 
 class Config(unittest.TestCase):
