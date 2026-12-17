@@ -3,9 +3,9 @@
 ! Description: Ad networks used inside Android and iOS apps.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.16.0048
-! Last modified: 2026-12-16 00:48 UTC
-! Entries: 5431
+! Version: 2026.12.17.1028
+! Last modified: 2026-12-17 10:28 UTC
+! Entries: 5433
 !
 ! Built from these sources (see their licenses):
 !   - AdAway Default: https://adaway.org
@@ -1003,6 +1003,7 @@
 ||api.getdrip.com^
 ||api.growthbeat.com^
 ||api.growthpush.com^
+||api.haobird.site^
 ||api.hdtv.letv.com^
 ||api.htp.hubcloud.com.cn^
 ||api.huqindustries.co.uk^
@@ -3286,6 +3287,7 @@
 ||merciless.localstars.com^
 ||message-hub-svc.usw2.cordial.com^
 ||messaging.influencemobile.com^
+||meta.rtb.hurelax.com^
 ||metabet.api.areyouwatchingthis.com^
 ||metabet.static.api.areyouwatchingthis.com^
 ||metabet.static.areyouwatchingthis.com^
