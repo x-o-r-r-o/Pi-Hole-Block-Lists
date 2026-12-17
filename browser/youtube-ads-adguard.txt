@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
 ! License: GPL-3.0 (same as the source lists)
 ! Expires: 1 day
-! Version: 2026.12.16.0057
-! Last modified: 2026-12-16 00:57 UTC
+! Version: 2026.12.17.1445
+! Last modified: 2026-12-17 14:45 UTC
 ! Entries: 114
 
 youtube.com#@##player-ads
@@ -89,7 +89,7 @@ m.youtube.com##lazy-list > ad-slot-renderer
 youtube.com##yt-overlay-product-sticker
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
 m.youtube.com##ytm-companion-slot[data-content-type] > ytm-companion-ad-renderer
-m.youtube.com##ytm-rich-item-renderer > ad-slot-renderer
+m.youtube.com##ytm-rich-item-renderer:has(> ad-slot-renderer)
 youtube.com##.grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer
 youtube.com##.ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope
 youtube.com##ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope
