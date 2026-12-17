@@ -1,7 +1,48 @@
 {
+  "starter": {
+    "title": "Starter (all-in-one)",
+    "description": "Start here: one link for everyone. Ads, trackers, malware, phishing and scams in a single list. Contains all of `ads-and-tracking` and the most important part of `security`.",
+    "includes": [
+      "ads-and-tracking"
+    ],
+    "sources": [
+      "hagezi-tif-medium",
+      "hagezi-fake",
+      "urlhaus"
+    ]
+  },
+  "family": {
+    "title": "Family (all-in-one, kid-safe)",
+    "description": "One link for homes with children. Everything in `starter`, plus adult, gambling, dating, drugs, violence and stranger-chat sites. Social media, YouTube and games keep working.",
+    "includes": [
+      "starter",
+      "dating",
+      "drugs",
+      "violence-hate",
+      "chat-strangers",
+      "safesearch-bypass"
+    ],
+    "sources": [
+      "hagezi-nsfw",
+      "stevenblack-porn",
+      "hagezi-gambling-mini",
+      "stevenblack-gambling"
+    ]
+  },
+  "mini": {
+    "title": "Mini (all-in-one, small)",
+    "description": "One small link for a single computer, an old router or a slow device. The most common ads, trackers, malware and scams.",
+    "sources": [
+      "stevenblack",
+      "adaway",
+      "peterlowe",
+      "hagezi-fake",
+      "urlhaus"
+    ]
+  },
   "ads-and-tracking": {
     "title": "Ads & Tracking",
-    "description": "Ads and trackers with few false positives. Start here.",
+    "description": "Ads and trackers with few false positives.",
     "sources": [
       "hagezi-light",
       "stevenblack",
@@ -191,8 +232,8 @@
       "hagezi-tif-medium",
       "hagezi-fake",
       "urlhaus",
-      "phishing-army-extended",
       "threatfox",
+      "phishing-army-extended",
       "dandelion-antimalware",
       "hacked-malware-sites",
       "shadowwhisperer-malware",
@@ -261,6 +302,18 @@
       "dns.google",
       "cloudflare-dns.com",
       "nordvpn.com"
+    ]
+  },
+  "dns-bypass": {
+    "title": "Encrypted-DNS Bypass",
+    "description": "Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.",
+    "sources": [
+      "hagezi-doh",
+      "ut1-doh"
+    ],
+    "may_block": [
+      "dns.google",
+      "cloudflare-dns.com"
     ]
   },
   "piracy": {
@@ -351,7 +404,8 @@
       "adguard-services-video"
     ],
     "may_block": [
-      "netflix.com"
+      "netflix.com",
+      "nflxvideo.net"
     ]
   },
   "messaging": {
@@ -368,7 +422,8 @@
       "telegram.org",
       "discord.com",
       "signal.org",
-      "imo.im"
+      "imo.im",
+      "telegra.ph"
     ]
   },
   "chat-strangers": {
@@ -445,7 +500,9 @@
       "adguard-services-shopping"
     ],
     "may_block": [
-      "amazon.com"
+      "amazon.com",
+      "mercadolibre.com.ar",
+      "amazon.ie"
     ]
   },
   "fake-news": {

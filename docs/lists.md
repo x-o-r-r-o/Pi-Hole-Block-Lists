@@ -17,15 +17,19 @@
 ## What each list blocks (and what it doesn't)
 
 **No single list blocks everything, on purpose.** Each list has one job, so you choose exactly what to block. Turning on
-all of them would also block YouTube, WhatsApp, Netflix, shopping, Dropbox and more. The lists come in three kinds:
+all of them would also block YouTube, WhatsApp, Netflix, shopping, Dropbox and more. The lists come in four kinds:
 
 | Kind | Lists | Who should use them |
 |---|---|---|
+| **All-in-one**: pick just one | `starter`, `family`, `mini` | Everyone; the easiest choice |
 | **Protection**: ads, trackers, threats | `ads-and-tracking`, `ads-and-tracking-extended`, `ads-regional`, `mobile-ads`, `mobile-spyware`, `youtube-ads`, `smart-tv`, `game-consoles`, `windows-telemetry`, `security`, `phishing-and-scams`, `security-strict`, `crypto-mining`, `stalkerware` | Everyone; normal sites and apps keep working |
-| **Content filters**: unwanted content | `adult`, `safesearch-bypass`, `gambling`, `dating`, `live-streaming`, `chat-strangers`, `drugs`, `violence-hate`, `piracy`, `fake-news`, `cults`, `vpn-proxy-bypass` | Families, children's devices, workplaces |
+| **Content filters**: unwanted content | `adult`, `safesearch-bypass`, `gambling`, `dating`, `live-streaming`, `chat-strangers`, `drugs`, `violence-hate`, `piracy`, `fake-news`, `cults`, `vpn-proxy-bypass`, `dns-bypass` | Families, children's devices, workplaces |
 | **Service blockers**: switch whole services off | `social-media`, `messaging`, `youtube`, `video-streaming`, `gaming-platforms`, `online-games`, `ai-chatbots`, `cheating`, `shopping`, `file-sharing`, `crypto-trading`, `remote-control`, `url-shorteners` | Only where you want those services gone (e.g. bedtime, homework, a relative's PC) |
 
 **Which lists contain others** (measured on the current lists):
+- `starter` contains all of `ads-and-tracking`, plus HaGeZi's threat feeds and URLhaus from `security`.
+- `family` contains all of `starter`, `dating`, `drugs`, `violence-hate`, `chat-strangers` and `safesearch-bypass`, plus
+  compact adult and gambling lists.
 - `ads-and-tracking-extended` contains **all** of `ads-and-tracking` (guaranteed), and 94–98% of `mobile-ads`,
   `mobile-spyware`, `ads-regional`, `smart-tv` and `windows-telemetry`. With the extended list, those add little.
 - `smart-tv` contains all of `game-consoles`.
@@ -41,6 +45,9 @@ all of them would also block YouTube, WhatsApp, Netflix, shopping, Dropbox and m
 
 | List | Blocks | Leaves working / doesn't block |
 |---|---|---|
+| `starter` | Ads, trackers, malware, phishing, scams | Normal sites and apps |
+| `family` | Everything in `starter`, plus adult, gambling, dating, drugs, violence and stranger chat | Social media, YouTube, games, messaging |
+| `mini` | The most common ads, trackers, malware and scams | Less common ad and scam servers |
 | `ads-and-tracking` | Ad and tracking servers on websites and apps | The sites and apps themselves; Google's sponsored search links; [essential sites](troubleshooting.md#something-broke) |
 | `ads-and-tracking-extended` | Everything above, plus telemetry, pop-ups and push-notification spam | Same; may block some tracked email or shopping links (fix: [referral allowlist](troubleshooting.md#is-it-working)) |
 | `ads-regional` | Ad servers of non-English sites and apps | Non-English sites themselves (Baidu, Yandex, Naver, Trendyol, Shahid... stay reachable) |
@@ -61,6 +68,7 @@ all of them would also block YouTube, WhatsApp, Netflix, shopping, Dropbox and m
 | `live-streaming` | Bigo, Likee, MICO, Chamet and ~45 paid live/video-chat apps | YouTube, TikTok, Twitch (see `youtube`, `social-media`, `video-streaming`) |
 | `chat-strangers` | Omegle-style random chat sites | Normal messaging apps |
 | `vpn-proxy-bypass` | VPNs, web proxies, encrypted DNS used to get around blocking | Nothing exempt: may block a work VPN or iCloud Private Relay |
+| `dns-bypass` | Encrypted-DNS servers that browsers and apps use to skip your blocker | VPNs and web proxies (see `vpn-proxy-bypass`) |
 | `social-media` | Facebook, Instagram, TikTok, X, Snapchat, Reddit, Discord... | **WhatsApp** (see `messaging`) |
 | `messaging` | WhatsApp, Telegram, Discord, Signal, Viber, LINE, WeChat... (chats and calls) | Email, SMS and normal phone calls |
 | `youtube` | All of YouTube, YouTube Kids and embedded videos | Other video sites (see `video-streaming`) |

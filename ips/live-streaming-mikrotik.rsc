@@ -2,7 +2,8 @@
 # Description: All IP ranges announced by Bigo Technology's own network (AS10122: Bigo Live, HelloYo and other Bigo services). For router/firewall blocking, which also stops apps that bypass DNS.
 # Format: MikroTik RouterOS script (/import file-name=...)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Last modified: 2026-11-05 10:55 UTC
+# Version: 2026.12.16.0048
+# Last modified: 2026-12-16 00:48 UTC
 # Entries: 67
 # Source: prefixes announced by AS10122 (RIPEstat)
 /ip firewall address-list remove [find where list="live-streaming"]

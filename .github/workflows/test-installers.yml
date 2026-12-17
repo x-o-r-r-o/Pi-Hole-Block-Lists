@@ -44,6 +44,16 @@ jobs:
           diff "$T/hosts" "$T/orig"
           echo "test-file run OK"
 
+      - name: Beginner menu - pressing Enter installs the recommended list
+        run: |
+          set -e
+          for answer in '' 2; do
+            T="$(mktemp -d)"; printf '127.0.0.1 localhost\n' > "$T/hosts"
+            printf '%s\n' "$answer" | bash install/${{ matrix.script }} --hosts-file "$T/hosts"
+            cat "$T/block-lists.conf"
+            test "$(wc -l < "$T/hosts")" -gt 50000
+          done
+
       - name: Real install with daily update, lookup check, removal
         if: matrix.script != 'android.sh'
         run: |

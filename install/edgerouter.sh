@@ -3,7 +3,7 @@
 # device on your network, using the router's own DNS forwarder (dnsmasq). Run it on the router over SSH.
 #
 #   sudo bash edgerouter.sh                         pick lists from a menu
-#   sudo bash edgerouter.sh --lists ads-and-tracking,security
+#   sudo bash edgerouter.sh --lists starter
 #   sudo bash edgerouter.sh --update                re-download your lists (also runs daily by itself)
 #   sudo bash edgerouter.sh --remove                remove all blocking and the daily update
 #
@@ -15,7 +15,7 @@ REPO_RAW="${BLOCK_LISTS_REPO:-https://raw.githubusercontent.com/x-o-r-r-o/Pi-Hol
 DIR="/config/block-lists"
 SCRIPT_COPY="/config/scripts/block-lists.sh"
 TASK="block-lists"
-RECOMMENDED="ads-and-tracking,security"
+RECOMMENDED="mini"
 CFG="/opt/vyatta/sbin/vyatta-cfg-cmd-wrapper"
 
 LISTS="" MODE="install" YES=0 TESTING=0
@@ -104,23 +104,41 @@ if [ "$MODE" = update ]; then
   LISTS="$(sed -n 's/^LISTS=//p' "$CONF")"
 elif [ -z "$LISTS" ]; then
   echo
-  echo "Available lists (domains in brackets):"
-  i=0
-  while [ $i -lt ${#NAMES[@]} ]; do
-    printf "%3d) %s [%s] - %s\n" $((i + 1)) "${TITLES[$i]}" "${COUNTS[$i]}" "${NAMES[$i]}"
-    printf "      %s\n" "$(printf '%s' "${DESCS[$i]}" | cut -c1-110)"
-    i=$((i + 1))
+  echo "What do you want to block?"
+  echo "  1) Ads, trackers and dangerous sites: small and fast (recommended)"
+  echo "  2) The full-size version of 1: blocks more, uses more memory"
+  echo "  3) Number 2, plus adult, gambling, dating and other sites not for kids"
+  echo "  4) Let me pick from all the lists myself"
+  while :; do
+    printf "Type a number and press Enter (just Enter = 1): "; read -r choice
+    case "${choice:-1}" in
+      1) LISTS="mini"; break ;;
+      2) LISTS="starter"; break ;;
+      3) LISTS="family"; break ;;
+      4) break ;;
+      *) echo "Please type 1, 2, 3 or 4." ;;
+    esac
   done
-  echo
-  echo "Type the numbers of the lists you want, separated by spaces (e.g. 1 9 14),"
-  printf "or press Enter for the recommended set (Ads & Tracking + Security): "
-  read -r picks
-  if [ -z "$picks" ]; then LISTS="$RECOMMENDED"; else
-    for n in $(echo "$picks" | tr ',' ' '); do
-      case "$n" in ''|*[!0-9]*) echo "Ignoring '$n' (not a number)"; continue ;; esac
-      if [ "$n" -ge 1 ] && [ "$n" -le ${#NAMES[@]} ]; then LISTS="${LISTS:+$LISTS,}${NAMES[$((n - 1))]}"
-      else echo "Ignoring $n (no such list)"; fi
+  if [ -z "$LISTS" ]; then
+    echo
+    echo "Available lists (domains in brackets):"
+    i=0
+    while [ $i -lt ${#NAMES[@]} ]; do
+      printf "%3d) %s [%s] - %s\n" $((i + 1)) "${TITLES[$i]}" "${COUNTS[$i]}" "${NAMES[$i]}"
+      printf "      %s\n" "$(printf '%s' "${DESCS[$i]}" | cut -c1-110)"
+      i=$((i + 1))
     done
+    echo
+    echo "Type the numbers of the lists you want, separated by spaces (e.g. 1 9 14),"
+    printf "or press Enter for the recommended choice ($RECOMMENDED): "
+    read -r picks
+    if [ -z "$picks" ]; then LISTS="$RECOMMENDED"; else
+      for n in $(echo "$picks" | tr ',' ' '); do
+        case "$n" in ''|*[!0-9]*) echo "Ignoring '$n' (not a number)"; continue ;; esac
+        if [ "$n" -ge 1 ] && [ "$n" -le ${#NAMES[@]} ]; then LISTS="${LISTS:+$LISTS,}${NAMES[$((n - 1))]}"
+        else echo "Ignoring $n (no such list)"; fi
+      done
+    fi
   fi
 fi
 [ -n "$LISTS" ] || { echo "No lists selected." >&2; exit 1; }

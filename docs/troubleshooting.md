@@ -106,7 +106,8 @@ Restart the browser (it keeps its own cache), and check its secure-DNS setting (
 **How often do the lists update? Can I update them now?**
 This repository rebuilds them every day. AdGuard Home fetches updates daily (or **Filters → DNS blocklists → Check for
 updates**); Pi-hole weekly (or **Tools → Update Gravity**); the device scripts daily if you turned that on (or run them
-with `--update` / `-Update`). A list's *Last modified* date only changes when its contents change.
+with `--update` / `-Update`). A list's *Version* number and *Last modified* date (at the top of the file) only
+change when its contents change.
 
 **Is my browsing sent to anyone?**
 No. Your blocker or device only downloads the lists from GitHub; your DNS lookups stay on your own AdGuard Home, Pi-hole,

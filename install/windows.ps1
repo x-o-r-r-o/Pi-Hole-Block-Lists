@@ -3,7 +3,7 @@ Pi-Hole-Block-Lists for Windows: block the lists you choose on this PC, without 
 AdGuard Home, by adding them to the Windows hosts file.
 
   powershell -ExecutionPolicy Bypass -File windows.ps1              pick lists in a window
-  powershell -ExecutionPolicy Bypass -File windows.ps1 -Lists ads-and-tracking,security
+  powershell -ExecutionPolicy Bypass -File windows.ps1 -Lists mini
   powershell -ExecutionPolicy Bypass -File windows.ps1 -Update      re-download your lists
   powershell -ExecutionPolicy Bypass -File windows.ps1 -Remove      remove all blocking
   powershell -ExecutionPolicy Bypass -File windows.ps1 -AutoUpdate on|off
@@ -28,7 +28,7 @@ $ProgressPreference = "SilentlyContinue"
 $RepoRaw = if ($env:BLOCK_LISTS_REPO) { $env:BLOCK_LISTS_REPO } else { "https://raw.githubusercontent.com/x-o-r-r-o/Pi-Hole-Block-Lists/master" }
 $Begin = "# >>> Pi-Hole-Block-Lists >>>"
 $End = "# <<< Pi-Hole-Block-Lists <<<"
-$Recommended = "ads-and-tracking,security"
+$Recommended = "mini"  # the big lists are too slow in a Windows hosts file
 $WarnEntries = 150000  # very large hosts files make Windows' DNS Client slow
 $TaskName = "Pi-Hole-Block-Lists daily update"
 $InstallDir = Join-Path $env:ProgramData "block-lists"
@@ -122,6 +122,14 @@ try {
         # @() keeps this an array even when the file has one line (-match on a single string returns True/False).
         $Lists = (@(Get-Content $Conf) | Where-Object { $_ -match "^LISTS=" } | Select-Object -First 1) -replace "^LISTS=", ""
     } elseif (-not $Lists) {
+        Write-Host ""
+        Write-Host "What do you want to block?"
+        Write-Host "  1) Ads, trackers and dangerous sites (recommended)"
+        Write-Host "  2) Let me pick from all the lists myself"
+        do { $choice = (Read-Host "Type a number and press Enter (just Enter = 1)").Trim() } until ($choice -in "", "1", "2")
+        if ($choice -ne "2") { $Lists = $Recommended }
+    }
+    if (-not $Update -and -not $Lists) {
         $useGui = -not $NoGui -and -not $Yes -and (Get-Command Out-GridView -ErrorAction SilentlyContinue)
         if ($useGui) {
             Write-Host "Select one or more lists in the window (hold Ctrl to pick several), then click OK."
@@ -136,7 +144,7 @@ try {
                 $d = $c.description; if ($d.Length -gt 110) { $d = $d.Substring(0, 110) }
                 Write-Host "      $d"
             }
-            $picks = Read-Host "Type the numbers you want separated by spaces (e.g. 1 9 14), or press Enter for Ads & Tracking + Security"
+            $picks = Read-Host "Type the numbers you want separated by spaces (e.g. 1 9 14), or press Enter for the recommended choice ($Recommended)"
             if ([string]::IsNullOrWhiteSpace($picks)) { $Lists = $Recommended } else {
                 $sel = foreach ($p in ($picks -split "[ ,]+")) {
                     $n = 0
@@ -166,7 +174,7 @@ try {
     if ($good -contains "windows-telemetry") {
         Write-Host "Note: Microsoft Defender may report the hosts file as 'SettingsModifier:Win32/HostsFileHijack' because it blocks Microsoft telemetry. That is expected; choose 'Allow on device' if it does."
     }
-    if ($domains.Count -gt $WarnEntries -and -not $Update) {
+    if ($domains.Count -gt $WarnEntries -and -not $Update -and -not $Yes) {
         if (-not (Confirm-Choice "That's $($domains.Count) domains. Very large hosts files can make Windows slow to look up names. Continue?" $false)) { throw "Cancelled." }
     }
 

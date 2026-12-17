@@ -14,8 +14,12 @@ import concurrent.futures
 import datetime
 import ipaddress
 import json
+import os
 import re
 import sys
+import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -26,6 +30,10 @@ USER_AGENT = "Pi-Hole-Block-Lists-builder (+%s)" % REPO_URL
 # A list may shrink this much between builds before we refuse to overwrite it,
 # so a broken upstream can't silently empty a list people rely on.
 MAX_SHRINK = 0.5
+# When some (not all) of a list's sources fail, the list is still rebuilt from the others, as
+# long as it loses no more than this. One dead source must not freeze a whole list.
+MAX_SHRINK_PARTIAL = 0.1
+FETCH_TRIES = 3
 
 DOMAIN_RE = re.compile(r"^(?=.{1,253}$)(?!-)[a-z0-9_-]{1,63}(?:\.(?!-)[a-z0-9_-]{1,63})+$")
 IP_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
@@ -98,13 +106,58 @@ def parse(text):
     return blocked, exceptions
 
 
+def source_key(source):
+    """The key a source needs ("key_env" names the environment variable), or "" if it isn't set."""
+    return os.environ.get(source.get("key_env", ""), "").strip()
+
+
+def drop_sources_without_key(lists, sources):
+    """Leave out sources whose key isn't set, so the build also works without any keys."""
+    skipped = sorted(s for s, src in sources.items() if src.get("key_env") and not source_key(src))
+    for meta in lists.values():
+        meta["sources"] = [s for s in meta["sources"] if s not in skipped]
+    return skipped
+
+
+def error_text(error, source):
+    """An error message that never shows the source's key (build logs are public)."""
+    key, text = source_key(source), str(error)
+    for secret in {key, urllib.parse.quote(key, safe="")} - {""}:
+        text = text.replace(secret, "***")
+    return text
+
+
 def fetch(source):
     """Return a source's text: a repo file ("path") or a download ("url")."""
     if "path" in source:
         return (ROOT / source["path"]).read_text(encoding="utf-8")
-    req = urllib.request.Request(source["url"], headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    url = source["url"].replace("{key}", urllib.parse.quote(source_key(source), safe=""))
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    for attempt in range(1, FETCH_TRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except Exception as e:  # noqa: BLE001 - retry hiccups, but not "this is gone" answers
+            gone = isinstance(e, urllib.error.HTTPError) and e.code in (401, 403, 404, 410)
+            if gone or attempt == FETCH_TRIES:
+                raise
+            time.sleep(5 * attempt)
+
+
+def blocking_failures(source_ids, failed, sources):
+    """Failed sources that mean a list can't be rebuilt safely today.
+
+    Allowlist sources ("exceptions") prevent wrong blocks, and "tlds" sources aren't counted in the
+    list's size, so neither may go missing quietly. Nor may every source at once.
+    """
+    missing = [s for s in source_ids if s in failed]
+    if missing and len(missing) == len(source_ids):
+        return missing
+    return [s for s in missing if sources[s].get("exceptions") or sources[s].get("tlds")]
+
+
+def shrank_too_much(previous, count, partial):
+    return bool(previous) and count < previous * (1 - (MAX_SHRINK_PARTIAL if partial else MAX_SHRINK))
 
 
 def read_local(path):
@@ -130,12 +183,17 @@ def existing_count(path):
 
 
 def write_if_changed(path, content):
-    """Write unless only the "Last modified" header line would change."""
+    """Write unless only the "Version" and "Last modified" header lines would change."""
     def strip(text):
-        return [l for l in text.splitlines() if "Last modified:" not in l]
+        return [re.sub(r"^([#!] (?:Version|Last modified): ).*", r"\1", l) for l in text.splitlines()]
     if path.exists() and strip(path.read_text(encoding="utf-8")) == strip(content):
         return
     path.write_text(content, encoding="utf-8")
+
+
+def version(built):
+    """Version number from the build time: "2026-12-16 03:17 UTC" -> "2026.12.16.0317" (newer is always higher)."""
+    return re.sub(r"[-\s]", ".", built.replace(" UTC", "")).replace(":", "")
 
 
 def header(comment, meta, count, fmt):
@@ -144,6 +202,7 @@ def header(comment, meta, count, fmt):
         "Description: %s" % meta["description"],
         "Format: %s" % fmt,
         "Homepage: %s" % REPO_URL,
+        "Version: %s" % version(meta["built"]),
         "Last modified: %s" % meta["built"],
         "Entries: %d" % count,
         "",
@@ -341,7 +400,7 @@ def build_ip_lists(built):
         v6 = [str(n) for n in ipaddress.collapse_addresses(n for n in nets if n.version == 6)]
         head = lambda fmt, n: "".join("# %s\n" % l for l in [
             "Title: %s" % meta["title"], "Description: %s" % meta["description"], "Format: %s" % fmt,
-            "Homepage: %s" % REPO_URL, "Last modified: %s" % built, "Entries: %d" % n,
+            "Homepage: %s" % REPO_URL, "Version: %s" % version(built), "Last modified: %s" % built, "Entries: %d" % n,
             "Source: prefixes announced by AS%s (RIPEstat)" % ", AS".join(map(str, meta["asns"]))]) + "\n"
         write_if_changed(out, head("CIDR, IPv4 + IPv6 (router/firewall)", len(v4) + len(v6)) + "\n".join(v4 + v6) + "\n")
         write_if_changed(ROOT / "ips" / ("%s-ipv4.txt" % name), head("CIDR, IPv4 only", len(v4)) + "\n".join(v4) + "\n")
@@ -403,6 +462,10 @@ def main():
     if unknown:
         sys.exit("Unknown source ids in lists.json: %s" % ", ".join(unknown))
 
+    for sid in drop_sources_without_key(lists, sources):
+        print("  note %-27s left out: %s is not set" % (sid, sources[sid]["key_env"]))
+    needed = sorted({s for l in lists.values() for s in l["sources"]})
+
     results, failed = {}, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(fetch, sources[s]): s for s in needed}
@@ -437,17 +500,18 @@ def main():
                 print("  ok   %-28s %8d domains %s" % (sid, len(blocked) or len(exceptions),
                                                      "(%d TLDs)" % len(tlds) if tlds else ""))
             except Exception as e:  # noqa: BLE001 - report and keep going
-                failed[sid] = str(e)
-                print("  FAIL %-28s %s" % (sid, e))
+                failed[sid] = error_text(e, sources[sid])
+                print("  FAIL %-28s %s" % (sid, failed[sid]))
 
     problems = []
     for name, meta in lists.items():
         missing = [s for s in meta["sources"] if s in failed]
-        if missing:
+        if blocking_failures(meta["sources"], failed, sources):
             problems.append("%s: skipped, source(s) failed: %s" % (name, ", ".join(missing)))
             continue
+        working = [s for s in meta["sources"] if s not in failed]
         domains, tlds, list_allow, upstream_allow = set(), set(), set(), set()
-        for sid in meta["sources"]:
+        for sid in working:
             blocked, exceptions, src_tlds = results[sid]
             domains |= blocked - exceptions
             tlds |= src_tlds
@@ -467,11 +531,14 @@ def main():
 
         out = ROOT / ("%s.txt" % name)
         previous = existing_count(out)
-        if previous and len(domains) < previous * (1 - MAX_SHRINK):
-            problems.append("%s: skipped, shrank from %d to %d entries" % (name, previous, len(domains)))
+        if shrank_too_much(previous, len(domains), bool(missing)):
+            problems.append("%s: skipped, shrank from %d to %d entries%s" % (
+                name, previous, len(domains), ", source(s) failed: " + ", ".join(missing) if missing else ""))
             continue
+        if missing:
+            problems.append("%s: updated without failed source(s): %s" % (name, ", ".join(missing)))
 
-        meta = dict(meta, built=built, source_info=[sources[s] for s in meta["sources"]])
+        meta = dict(meta, built=built, source_info=[sources[s] for s in working])
         plain = sorted(domains)
         # Domains under a blocked TLD are already covered by its "||tld^" rule.
         wild = sorted(collapse({d for d in domains if d.rsplit(".", 1)[-1] not in tlds})) + \

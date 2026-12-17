@@ -3,7 +3,7 @@
 # or AdGuard Home, by adding them to the system hosts file (/etc/hosts).
 #
 #   sudo bash macos.sh                         pick lists from a menu
-#   sudo bash macos.sh --lists ads-and-tracking,security
+#   sudo bash macos.sh --lists starter
 #   sudo bash macos.sh --update                re-download the lists you picked last time
 #   sudo bash macos.sh --remove                remove all blocking and the daily update
 #   sudo bash macos.sh --auto-update on|off    turn the daily update on or off
@@ -18,7 +18,7 @@ INSTALL_DIR="/usr/local/share/block-lists"
 PLIST="/Library/LaunchDaemons/com.x-o-r-r-o.block-lists.plist"
 BEGIN="# >>> Pi-Hole-Block-Lists >>>"
 END="# <<< Pi-Hole-Block-Lists <<<"
-RECOMMENDED="ads-and-tracking,security"
+RECOMMENDED="starter"
 WARN_ENTRIES=1000000
 
 LISTS="" MODE="install" AUTO="" YES=0 TESTING=0
@@ -118,23 +118,41 @@ if [ "$MODE" = update ]; then
   LISTS="$(sed -n 's/^LISTS=//p' "$CONF")"
 elif [ -z "$LISTS" ]; then
   echo
-  echo "Available lists (domains in brackets):"
-  i=0
-  while [ $i -lt ${#NAMES[@]} ]; do
-    printf "%3d) %s [%s] - %s\n" $((i + 1)) "${TITLES[$i]}" "${COUNTS[$i]}" "${NAMES[$i]}"
-    printf "      %s\n" "$(printf '%s' "${DESCS[$i]}" | cut -c1-110)"
-    i=$((i + 1))
+  echo "What do you want to block?"
+  echo "  1) Ads, trackers and dangerous sites (recommended)"
+  echo "  2) The same, plus adult, gambling, dating and other sites not for kids"
+  echo "  3) A small version of 1, for an old or slow computer"
+  echo "  4) Let me pick from all the lists myself"
+  while :; do
+    printf "Type a number and press Enter (just Enter = 1): "; read -r choice
+    case "${choice:-1}" in
+      1) LISTS="starter"; break ;;
+      2) LISTS="family"; break ;;
+      3) LISTS="mini"; break ;;
+      4) break ;;
+      *) echo "Please type 1, 2, 3 or 4." ;;
+    esac
   done
-  echo
-  echo "Type the numbers of the lists you want, separated by spaces (e.g. 1 9 14),"
-  printf "or press Enter for the recommended set (Ads & Tracking + Security): "
-  read -r picks
-  if [ -z "$picks" ]; then LISTS="$RECOMMENDED"; else
-    for n in $(echo "$picks" | tr ',' ' '); do
-      case "$n" in ''|*[!0-9]*) echo "Ignoring '$n' (not a number)"; continue ;; esac
-      if [ "$n" -ge 1 ] && [ "$n" -le ${#NAMES[@]} ]; then LISTS="${LISTS:+$LISTS,}${NAMES[$((n - 1))]}"
-      else echo "Ignoring $n (no such list)"; fi
+  if [ -z "$LISTS" ]; then
+    echo
+    echo "Available lists (domains in brackets):"
+    i=0
+    while [ $i -lt ${#NAMES[@]} ]; do
+      printf "%3d) %s [%s] - %s\n" $((i + 1)) "${TITLES[$i]}" "${COUNTS[$i]}" "${NAMES[$i]}"
+      printf "      %s\n" "$(printf '%s' "${DESCS[$i]}" | cut -c1-110)"
+      i=$((i + 1))
     done
+    echo
+    echo "Type the numbers of the lists you want, separated by spaces (e.g. 1 9 14),"
+    printf "or press Enter for the recommended choice ($RECOMMENDED): "
+    read -r picks
+    if [ -z "$picks" ]; then LISTS="$RECOMMENDED"; else
+      for n in $(echo "$picks" | tr ',' ' '); do
+        case "$n" in ''|*[!0-9]*) echo "Ignoring '$n' (not a number)"; continue ;; esac
+        if [ "$n" -ge 1 ] && [ "$n" -le ${#NAMES[@]} ]; then LISTS="${LISTS:+$LISTS,}${NAMES[$((n - 1))]}"
+        else echo "Ignoring $n (no such list)"; fi
+      done
+    fi
   fi
 fi
 [ -n "$LISTS" ] || { echo "No lists selected." >&2; exit 1; }
@@ -151,7 +169,7 @@ sort -u "$TMP/domains" -o "$TMP/domains"
 TOTAL=$(wc -l < "$TMP/domains" | tr -d ' ')
 [ "$TOTAL" -gt 0 ] || { echo "The selected lists are empty; nothing changed." >&2; exit 1; }
 LISTS="$GOOD"
-if [ "$TOTAL" -gt "$WARN_ENTRIES" ] && [ "$MODE" != update ]; then
+if [ "$TOTAL" -gt "$WARN_ENTRIES" ] && [ "$MODE" != update ] && [ "$YES" = 0 ]; then
   ask "That's $TOTAL domains, which can slow down name lookups. Continue?" n || { echo "Cancelled."; exit 1; }
 fi
 
