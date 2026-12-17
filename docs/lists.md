@@ -91,7 +91,7 @@ all of them would also block YouTube, WhatsApp, Netflix, shopping, Dropbox and m
 
 Covers Bigo Live, Likee, MICO, SUGO, Poppo, Chamet and ~45 similar paid live-stream,
 video-chat and voice-party apps. App domains were researched from each app's Google Play listing, and their server names
-are re-discovered every week from public certificate logs ([`apps/live-streaming.json`](../apps/live-streaming.json)).
+are searched for about once a week in public certificate logs ([`apps/live-streaming.json`](../apps/live-streaming.json)).
 Some apps can also connect by IP address, which a DNS blocker can't see. For the strongest block:
 
 | Setup | Add these |
