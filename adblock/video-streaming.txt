@@ -3,9 +3,9 @@
 ! Description: Netflix, Disney+, Prime Video, Hulu, Max, Paramount+, Peacock, Shahid, OSN+, STARZPLAY, Viu, iQIYI, WeTV, Crunchyroll, Tubi, Pluto TV, JioHotstar, ZEE5, Sony LIV, Twitch, Kick, Apple TV+.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.16.0048
-! Last modified: 2026-12-16 00:48 UTC
-! Entries: 231
+! Version: 2026.12.18.1003
+! Last modified: 2026-12-18 10:03 UTC
+! Entries: 232
 !
 ! Built from these sources (see their licenses):
 !   - Video streaming servers (researched app domains + Certificate Transparency discovery): https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists/blob/master/apps/video-streaming.json
@@ -79,6 +79,7 @@
 ||discoveryplus.com^
 ||disney-plus.net^
 ||disneynow.com^
+||disneyplus.bn5x.net^
 ||disneyplus.com^
 ||dm-event.net^
 ||dmcdn.net^

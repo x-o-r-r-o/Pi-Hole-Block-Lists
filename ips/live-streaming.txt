@@ -2,9 +2,9 @@
 # Description: All IP ranges announced by Bigo Technology's own network (AS10122: Bigo Live, HelloYo and other Bigo services). For router/firewall blocking, which also stops apps that bypass DNS.
 # Format: CIDR, IPv4 + IPv6 (router/firewall)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 67
+# Version: 2026.12.18.1003
+# Last modified: 2026-12-18 10:03 UTC
+# Entries: 65
 # Source: prefixes announced by AS10122 (RIPEstat)
 
 45.124.252.0/24
@@ -24,6 +24,7 @@
 164.90.105.0/24
 164.90.106.0/23
 164.90.108.0/24
+164.90.111.0/24
 164.90.112.0/22
 164.90.116.0/23
 164.90.121.0/24
@@ -31,13 +32,11 @@
 164.90.125.0/24
 164.90.126.0/23
 169.136.66.0/24
+169.136.71.0/24
 169.136.73.0/24
 169.136.74.0/23
 169.136.76.0/22
-169.136.80.0/23
-169.136.82.0/24
-169.136.84.0/22
-169.136.88.0/21
+169.136.80.0/20
 169.136.96.0/21
 169.136.104.0/22
 169.136.108.0/24
@@ -63,8 +62,7 @@
 202.63.32.0/21
 202.63.41.0/24
 202.63.42.0/23
-202.63.44.0/23
-202.63.46.0/24
+202.63.44.0/22
 202.63.48.0/20
 202.168.96.0/23
 202.168.99.0/24

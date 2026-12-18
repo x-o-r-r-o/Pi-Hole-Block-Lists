@@ -2,9 +2,9 @@
 # Description: AI chatbots and writing tools (ChatGPT, Claude, Gemini, Copilot, DeepSeek, Character.AI...). Useful for schools and homework time.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 99
+# Version: 2026.12.18.1003
+# Last modified: 2026-12-18 10:03 UTC
+# Entries: 103
 #
 # Built from these sources (see their licenses):
 #   - Université Toulouse Capitole: AI tools: https://dsi.ut-capitole.fr/blacklists/
@@ -12,8 +12,11 @@
 
 0.0.0.0 ai-hay.vn
 0.0.0.0 ai.meta.com
+0.0.0.0 aistudio.google.com
 0.0.0.0 andisearch.com
 0.0.0.0 anthropic.com
+0.0.0.0 antigravity.google
+0.0.0.0 antigravity.google.com
 0.0.0.0 aoyo.ai
 0.0.0.0 app.holmesbot.com
 0.0.0.0 ayesoul.com
@@ -64,6 +67,7 @@
 0.0.0.0 lmarena.ai
 0.0.0.0 lumigo.ai
 0.0.0.0 lumo.proton.me
+0.0.0.0 m365copilotapp.svc.cloud.microsoft
 0.0.0.0 manus.im
 0.0.0.0 manuscdn.com
 0.0.0.0 meta.ai

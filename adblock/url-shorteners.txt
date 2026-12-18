@@ -3,8 +3,8 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.17.0944
-! Last modified: 2026-12-17 09:44 UTC
+! Version: 2026.12.18.1003
+! Last modified: 2026-12-18 10:03 UTC
 ! Entries: 9344
 !
 ! Built from these sources (see their licenses):
@@ -5114,6 +5114,7 @@
 ||nav.cx^
 ||naver.me^
 ||nawala.my^
+||nawalaku.com^
 ||nbanner.link^
 ||nbc4dc.com^
 ||nbcbay.com^
@@ -6406,7 +6407,6 @@
 ||sc.link^
 ||sc.mp^
 ||sc.org^
-||sc.ts460.com^
 ||sc1o.com^
 ||scalboostclub.com^
 ||scalelink.fr^

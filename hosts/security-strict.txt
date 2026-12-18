@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.17.0944
-# Last modified: 2026-12-17 09:44 UTC
-# Entries: 3371
+# Version: 2026.12.18.1003
+# Last modified: 2026-12-18 10:03 UTC
+# Entries: 3370
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -3320,7 +3320,6 @@
 0.0.0.0 ydns.eu
 0.0.0.0 ydns.io
 0.0.0.0 yellowflashvpn.com
-0.0.0.0 ygrrvlvvgf.top
 0.0.0.0 ygto.com
 0.0.0.0 yi.org
 0.0.0.0 yicp.fun
