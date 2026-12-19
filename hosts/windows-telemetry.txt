@@ -2,14 +2,13 @@
 # Description: Microsoft data collection from Windows and Office. Windows Update and Office keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 400
+# Version: 2026.12.19.0941
+# Last modified: 2026-12-19 09:41 UTC
+# Entries: 401
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Native Tracker: Windows/Office: https://github.com/hagezi/dns-blocklists
 
-0.0.0.0 75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 0.0.0.0 a-ring-fallback.msedge.net
 0.0.0.0 a-ring.msedge.net
 0.0.0.0 a4.bing.com
@@ -207,6 +206,7 @@
 0.0.0.0 ism-telemetry.trafficmanager.net
 0.0.0.0 js.cdn.applicationinsights.io
 0.0.0.0 js.monitor.azure.com
+0.0.0.0 js.monitor.azure.com.homeonair.net
 0.0.0.0 js0.cdn.applicationinsights.io
 0.0.0.0 js0.tst.applicationinsights.io
 0.0.0.0 js1.cdn.applicationinsights.io
@@ -227,10 +227,12 @@
 0.0.0.0 measure.microsoft.com
 0.0.0.0 measure.office.com
 0.0.0.0 measure.office.com.akamaized.net
+0.0.0.0 measure.office.com.homeonair.net
 0.0.0.0 measure.office.net
 0.0.0.0 measure.office.net.edgesuite.net
 0.0.0.0 measure.office.net.homeonair.net
 0.0.0.0 measure.office.net.intern.schreinereistumpf.de
+0.0.0.0 measure.office.net.wifi.microdoc.com
 0.0.0.0 metric.appex-rf.msn.com
 0.0.0.0 mobileads.msn.com
 0.0.0.0 mobileleads.msn.com
@@ -353,7 +355,6 @@
 0.0.0.0 statsfe2.ws.microsoft.com
 0.0.0.0 stjjp.msn.com
 0.0.0.0 swiftanalyticsprod.servicebus.windows.net
-0.0.0.0 t-ring-fallback-s2.msedge.net
 0.0.0.0 t-ring-fallback.msedge.net
 0.0.0.0 t-ring-fallbacks1.msedge.net
 0.0.0.0 t-ring-s2.msedge.net

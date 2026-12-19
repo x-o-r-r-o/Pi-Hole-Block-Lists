@@ -2,9 +2,9 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.17.0944
-# Last modified: 2026-12-17 09:44 UTC
-# Entries: 3367
+# Version: 2026.12.19.0941
+# Last modified: 2026-12-19 09:41 UTC
+# Entries: 3363
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -597,8 +597,6 @@
 0.0.0.0 b99.yahoo.co.jp
 0.0.0.0 banner.appsflyer.com
 0.0.0.0 batsavcdn.ksmobile.net
-0.0.0.0 bdapi-ads-in.heytapmobile.com
-0.0.0.0 bdapi-ads-sg.heytapmobile.com
 0.0.0.0 bds.snssdk.com
 0.0.0.0 bdtelemetry.amazon
 0.0.0.0 be.tv.global.mi.com
@@ -1349,6 +1347,7 @@
 0.0.0.0 hb-failover-stpceyl2ua-uw.a.run.app
 0.0.0.0 hb-mob2.optiword.com
 0.0.0.0 hd.xiaomi.com
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 heyue.xiaomi.com
 0.0.0.0 hg-br.ekatox.com
 0.0.0.0 hg-eu.ekatox.com
@@ -1407,7 +1406,6 @@
 0.0.0.0 iadmoo.apple.com
 0.0.0.0 iadsdk.apple.com
 0.0.0.0 iadsdk.apple.com.akadns.net
-0.0.0.0 iadsdk.apple.com.edgekey.net
 0.0.0.0 iadworkbench.apple.com
 0.0.0.0 iam-agof-app.irquest.com
 0.0.0.0 iapp-cp.nuggad.net
@@ -1606,11 +1604,9 @@
 0.0.0.0 live.direct.ly
 0.0.0.0 live.miphone.pandora.xiaomi.com
 0.0.0.0 live.ravelin.click
-0.0.0.0 lklfwu-inapps.appsflyersdk.com
 0.0.0.0 lng.xiaohongshu.com
 0.0.0.0 loadus.exelator.com
 0.0.0.0 localytics.com
-0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 location-i18n.tiktokv.com
 0.0.0.0 location-ie.tiktokv.eu
 0.0.0.0 location-sg.tiktokv.com

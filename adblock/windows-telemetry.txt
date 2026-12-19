@@ -3,14 +3,13 @@
 ! Description: Microsoft data collection from Windows and Office. Windows Update and Office keep working.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.16.0048
-! Last modified: 2026-12-16 00:48 UTC
-! Entries: 400
+! Version: 2026.12.19.0941
+! Last modified: 2026-12-19 09:41 UTC
+! Entries: 401
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Native Tracker: Windows/Office: https://github.com/hagezi/dns-blocklists
 
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
 ||a4.bing.com^
@@ -208,6 +207,7 @@
 ||ism-telemetry.trafficmanager.net^
 ||js.cdn.applicationinsights.io^
 ||js.monitor.azure.com^
+||js.monitor.azure.com.homeonair.net^
 ||js0.cdn.applicationinsights.io^
 ||js0.tst.applicationinsights.io^
 ||js1.cdn.applicationinsights.io^
@@ -228,10 +228,12 @@
 ||measure.microsoft.com^
 ||measure.office.com^
 ||measure.office.com.akamaized.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
 ||measure.office.net.intern.schreinereistumpf.de^
+||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
 ||mobileleads.msn.com^
@@ -354,7 +356,6 @@
 ||statsfe2.ws.microsoft.com^
 ||stjjp.msn.com^
 ||swiftanalyticsprod.servicebus.windows.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallback.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^

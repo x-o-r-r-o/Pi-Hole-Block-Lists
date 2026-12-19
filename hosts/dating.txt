@@ -2,9 +2,9 @@
 # Description: Dating sites and apps: Tinder, Bumble, Badoo, Hinge, OkCupid, Plenty of Fish, Match, Grindr, Tantan, happn, Hily, Boo, Taimi, Muzz, Coffee Meets Bagel and ~10,000 dating websites.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.17.1228
-# Last modified: 2026-12-17 12:28 UTC
-# Entries: 13471
+# Version: 2026.12.19.0941
+# Last modified: 2026-12-19 09:41 UTC
+# Entries: 13489
 #
 # Built from these sources (see their licenses):
 #   - Université Toulouse Capitole: dating: https://dsi.ut-capitole.fr/blacklists/
@@ -756,6 +756,7 @@
 0.0.0.0 adxpartner.com
 0.0.0.0 adyen-pn.pof.com
 0.0.0.0 adyen-pn.pof.pof.com
+0.0.0.0 adyen.callback.lovoo.com
 0.0.0.0 aegte-dates.com
 0.0.0.0 aeldredating.com
 0.0.0.0 af-sentai.com
@@ -1319,6 +1320,7 @@
 0.0.0.0 app.aisle.co
 0.0.0.0 app.boo.world
 0.0.0.0 app.hinge.co
+0.0.0.0 app.lovoo.com
 0.0.0.0 app.meetme.com
 0.0.0.0 app.pof.com
 0.0.0.0 app.scruff.com
@@ -1561,6 +1563,7 @@
 0.0.0.0 autodiscover.aisle.co
 0.0.0.0 autodiscover.immomo.com
 0.0.0.0 autodiscover.match.com
+0.0.0.0 autodiscover.tantan.com
 0.0.0.0 autumn-kiss.com
 0.0.0.0 av1.match.com
 0.0.0.0 avantidating.co.uk
@@ -2749,6 +2752,7 @@
 0.0.0.0 brand.feeld.co
 0.0.0.0 brand.hinge.co
 0.0.0.0 brand.tinder.com
+0.0.0.0 brands.lovoo.com
 0.0.0.0 brandsales.grindr.com
 0.0.0.0 bravodate.com
 0.0.0.0 braze-pn.pof.com
@@ -3388,6 +3392,8 @@
 0.0.0.0 cowboymate.com
 0.0.0.0 cp.match.com
 0.0.0.0 cpa.meetme.com
+0.0.0.0 cpcalendars.tantan.com
+0.0.0.0 cpcontacts.tantan.com
 0.0.0.0 cppm.gotinder.com
 0.0.0.0 cr.match.com
 0.0.0.0 craftofcharisma.com
@@ -4396,6 +4402,7 @@
 0.0.0.0 dev.elitesingles.com
 0.0.0.0 dev.hinge.co
 0.0.0.0 dev.jdate.com
+0.0.0.0 dev.lovoo.com
 0.0.0.0 dev.muzz.com
 0.0.0.0 dev.okcupid.com
 0.0.0.0 dev.studio.bumble.com
@@ -4604,6 +4611,8 @@
 0.0.0.0 dmz.k8s.prd.ue1.aws.okcupid.com
 0.0.0.0 dmz.k8s.shared-backend.dev.ue1.aws.okcupid.com
 0.0.0.0 dmz.k8s.stg.ue1.aws.okcupid.com
+0.0.0.0 dna.lovoo.com
+0.0.0.0 dnadev.lovoo.com
 0.0.0.0 dnafindvp.com
 0.0.0.0 dnaromance.com
 0.0.0.0 dns1.pof.com
@@ -4878,6 +4887,7 @@
 0.0.0.0 email.matchmaking.elitesingles.com
 0.0.0.0 email.matchmaking.jdate.com
 0.0.0.0 email.matchmaking.zoosk.com
+0.0.0.0 email.mg.lovoo.com
 0.0.0.0 email.weareher.com
 0.0.0.0 ematching.nl
 0.0.0.0 emberaidating.app
@@ -7828,6 +7838,7 @@
 0.0.0.0 mail.parship.com
 0.0.0.0 mail.tinder.com
 0.0.0.0 mail.zoosk.com
+0.0.0.0 mailer-test.lovoo.com
 0.0.0.0 mailer.callback.meetme.com
 0.0.0.0 mailer.meetme.com
 0.0.0.0 mailer.tagged.com
@@ -9887,6 +9898,7 @@
 0.0.0.0 premium-dates.app
 0.0.0.0 premium-dates.at
 0.0.0.0 premium-mariage-international.com
+0.0.0.0 premium.lovoo.com
 0.0.0.0 premiumcasualdating.at
 0.0.0.0 premiumdates.at
 0.0.0.0 premiumvideoupdating.be
@@ -11533,6 +11545,7 @@
 0.0.0.0 store.pof.com
 0.0.0.0 store.zoosk.com
 0.0.0.0 storefront.ad.badoo.com
+0.0.0.0 stories2.lovoo.com
 0.0.0.0 storybook.okcupid.com
 0.0.0.0 stpaulmatchmaker.com
 0.0.0.0 stpetersburgmatchmaker.com
@@ -11732,6 +11745,7 @@
 0.0.0.0 teamo.ru
 0.0.0.0 tech.coffeemeetsbagel.com
 0.0.0.0 tech.gotinder.com
+0.0.0.0 tech.lovoo.com
 0.0.0.0 tech.okcupid.com
 0.0.0.0 tech.tinder.com
 0.0.0.0 tecnopymes.cl
@@ -12606,6 +12620,7 @@
 0.0.0.0 video-api.gateway.pof.com
 0.0.0.0 video-live.gateway.pof.com
 0.0.0.0 video-manele.ro.tl
+0.0.0.0 video.lovoo.com
 0.0.0.0 video.pof.com
 0.0.0.0 video.tagged.com
 0.0.0.0 videopornostarsmaturedvd.sbn.bz
@@ -12800,6 +12815,7 @@
 0.0.0.0 whats-dates.app
 0.0.0.0 whats-dating.app
 0.0.0.0 whats-sexdates.app
+0.0.0.0 whatsapp.tantan.com
 0.0.0.0 whatsdates.app
 0.0.0.0 whatsyourprice.com
 0.0.0.0 wheelchairdating.com.au
@@ -12909,6 +12925,7 @@
 0.0.0.0 www.about.zoosk.com
 0.0.0.0 www.aisle.co
 0.0.0.0 www.api.gotinder.com
+0.0.0.0 www.app.lovoo.com
 0.0.0.0 www.appl-pn.pof.com
 0.0.0.0 www.ar.match.com
 0.0.0.0 www.at.match.com
@@ -13079,6 +13096,7 @@
 0.0.0.0 www.webdev.zoosk.com
 0.0.0.0 www.webprd.zoosk.com
 0.0.0.0 www.webstg.zoosk.com
+0.0.0.0 www.whatsapp.tantan.com
 0.0.0.0 www.www2.christianmingle.com
 0.0.0.0 www.zoosk.com
 0.0.0.0 www1.tubededentifrice.com

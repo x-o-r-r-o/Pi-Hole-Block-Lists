@@ -3,9 +3,9 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.18.1003
-! Last modified: 2026-12-18 10:03 UTC
-! Entries: 9344
+! Version: 2026.12.19.0941
+! Last modified: 2026-12-19 09:41 UTC
+! Entries: 9345
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -1039,6 +1039,7 @@
 ||biolink.cloud^
 ||biolink.com.do^
 ||biolink.domestic.com.tr^
+||biolink.page^
 ||biolink.palcurr.com^
 ||biolink.webtena.com^
 ||biolinkexp.com^
@@ -1626,7 +1627,6 @@
 ||cloudnary.net^
 ||cloudnery.net^
 ||cloudradar.net^
-||cloudshrinker.com^
 ||clourls.com^
 ||clpr.tn^
 ||clps.app^
@@ -2092,6 +2092,7 @@
 ||drag.li^
 ||dre.li^
 ||dreamshigh.life^
+||drect.net^
 ||drinks.me^
 ||dripurl.com^
 ||drnx.ir^
@@ -5240,6 +5241,7 @@
 ||nswroads.work^
 ||ntalij.com^
 ||ntap.com^
+||ntbk.io^
 ||ntbk.tr^
 ||ntbx.ir^
 ||ntck.co^
@@ -6807,7 +6809,6 @@
 ||shortslinks.site^
 ||shortstat.com^
 ||shortster.net^
-||shortsurl.site^
 ||shortswitch.com^
 ||shortthis.app^
 ||shortturl.co^
@@ -8125,7 +8126,6 @@
 ||unc.live^
 ||unclic.info^
 ||undrarmr.co^
-||unelma.io^
 ||unesa.me^
 ||unesa.xyz^
 ||uni.cf^
@@ -9164,6 +9164,7 @@
 ||yourls.newstargeted.com^
 ||yourls.org^
 ||yourls.ph-freiburg.de^
+||yourls.pro^
 ||yourls.website^
 ||yourwish.es^
 ||yous.ee^

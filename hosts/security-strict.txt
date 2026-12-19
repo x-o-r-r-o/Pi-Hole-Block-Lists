@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.18.1003
-# Last modified: 2026-12-18 10:03 UTC
-# Entries: 3370
+# Version: 2026.12.19.0941
+# Last modified: 2026-12-19 09:41 UTC
+# Entries: 3372
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -639,6 +639,7 @@
 0.0.0.0 cloud-ip.biz
 0.0.0.0 cloud-ip.cc
 0.0.0.0 cloudflare-ipfs.com
+0.0.0.0 cloudnaery.net
 0.0.0.0 cloudns.asia
 0.0.0.0 cloudns.be
 0.0.0.0 cloudns.cc
@@ -1676,6 +1677,7 @@
 0.0.0.0 int.ps
 0.0.0.0 internetsite.eu
 0.0.0.0 intoupload.net
+0.0.0.0 inube.com
 0.0.0.0 invitee.net
 0.0.0.0 invoicenotices.com
 0.0.0.0 inx.lv
@@ -2895,6 +2897,7 @@
 0.0.0.0 sux.ms
 0.0.0.0 sv.gp
 0.0.0.0 sviluppo.host
+0.0.0.0 sweb.cz
 0.0.0.0 swoop2.me
 0.0.0.0 swtest.ru
 0.0.0.0 sxx.in
@@ -2949,7 +2952,6 @@
 0.0.0.0 thd.cc
 0.0.0.0 thddns.net
 0.0.0.0 the-button.com
-0.0.0.0 the-finance-world.com
 0.0.0.0 thehomeserver.net
 0.0.0.0 thenest.org
 0.0.0.0 thenme.net

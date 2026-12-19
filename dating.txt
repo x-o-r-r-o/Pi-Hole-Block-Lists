@@ -2,9 +2,9 @@
 # Description: Dating sites and apps: Tinder, Bumble, Badoo, Hinge, OkCupid, Plenty of Fish, Match, Grindr, Tantan, happn, Hily, Boo, Taimi, Muzz, Coffee Meets Bagel and ~10,000 dating websites.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.17.1228
-# Last modified: 2026-12-17 12:28 UTC
-# Entries: 13471
+# Version: 2026.12.19.0941
+# Last modified: 2026-12-19 09:41 UTC
+# Entries: 13489
 #
 # Built from these sources (see their licenses):
 #   - Université Toulouse Capitole: dating: https://dsi.ut-capitole.fr/blacklists/
@@ -756,6 +756,7 @@ advocatehub.com
 adxpartner.com
 adyen-pn.pof.com
 adyen-pn.pof.pof.com
+adyen.callback.lovoo.com
 aegte-dates.com
 aeldredating.com
 af-sentai.com
@@ -1319,6 +1320,7 @@ app.40s.co.za
 app.aisle.co
 app.boo.world
 app.hinge.co
+app.lovoo.com
 app.meetme.com
 app.pof.com
 app.scruff.com
@@ -1561,6 +1563,7 @@ autoconfig.shop.bumble.com
 autodiscover.aisle.co
 autodiscover.immomo.com
 autodiscover.match.com
+autodiscover.tantan.com
 autumn-kiss.com
 av1.match.com
 avantidating.co.uk
@@ -2749,6 +2752,7 @@ brand.bumble.com
 brand.feeld.co
 brand.hinge.co
 brand.tinder.com
+brands.lovoo.com
 brandsales.grindr.com
 bravodate.com
 braze-pn.pof.com
@@ -3388,6 +3392,8 @@ cowboydate.com
 cowboymate.com
 cp.match.com
 cpa.meetme.com
+cpcalendars.tantan.com
+cpcontacts.tantan.com
 cppm.gotinder.com
 cr.match.com
 craftofcharisma.com
@@ -4396,6 +4402,7 @@ dev.cloud.bumble.com
 dev.elitesingles.com
 dev.hinge.co
 dev.jdate.com
+dev.lovoo.com
 dev.muzz.com
 dev.okcupid.com
 dev.studio.bumble.com
@@ -4604,6 +4611,8 @@ dmz.eks.shared-backend.dev.ue1.aws.okcupid.com
 dmz.k8s.prd.ue1.aws.okcupid.com
 dmz.k8s.shared-backend.dev.ue1.aws.okcupid.com
 dmz.k8s.stg.ue1.aws.okcupid.com
+dna.lovoo.com
+dnadev.lovoo.com
 dnafindvp.com
 dnaromance.com
 dns1.pof.com
@@ -4878,6 +4887,7 @@ email.matchmaking.christianmingle.com
 email.matchmaking.elitesingles.com
 email.matchmaking.jdate.com
 email.matchmaking.zoosk.com
+email.mg.lovoo.com
 email.weareher.com
 ematching.nl
 emberaidating.app
@@ -7828,6 +7838,7 @@ mail.mamba.ru
 mail.parship.com
 mail.tinder.com
 mail.zoosk.com
+mailer-test.lovoo.com
 mailer.callback.meetme.com
 mailer.meetme.com
 mailer.tagged.com
@@ -9887,6 +9898,7 @@ premierzamours.com
 premium-dates.app
 premium-dates.at
 premium-mariage-international.com
+premium.lovoo.com
 premiumcasualdating.at
 premiumdates.at
 premiumvideoupdating.be
@@ -11533,6 +11545,7 @@ stocktonmatchmaker.com
 store.pof.com
 store.zoosk.com
 storefront.ad.badoo.com
+stories2.lovoo.com
 storybook.okcupid.com
 stpaulmatchmaker.com
 stpetersburgmatchmaker.com
@@ -11732,6 +11745,7 @@ teamo.com
 teamo.ru
 tech.coffeemeetsbagel.com
 tech.gotinder.com
+tech.lovoo.com
 tech.okcupid.com
 tech.tinder.com
 tecnopymes.cl
@@ -12606,6 +12620,7 @@ vidaselect.com
 video-api.gateway.pof.com
 video-live.gateway.pof.com
 video-manele.ro.tl
+video.lovoo.com
 video.pof.com
 video.tagged.com
 videopornostarsmaturedvd.sbn.bz
@@ -12800,6 +12815,7 @@ whatdates.app
 whats-dates.app
 whats-dating.app
 whats-sexdates.app
+whatsapp.tantan.com
 whatsdates.app
 whatsyourprice.com
 wheelchairdating.com.au
@@ -12909,6 +12925,7 @@ www-tmp.grindr.com
 www.about.zoosk.com
 www.aisle.co
 www.api.gotinder.com
+www.app.lovoo.com
 www.appl-pn.pof.com
 www.ar.match.com
 www.at.match.com
@@ -13079,6 +13096,7 @@ www.webaccess.eharmony.com
 www.webdev.zoosk.com
 www.webprd.zoosk.com
 www.webstg.zoosk.com
+www.whatsapp.tantan.com
 www.www2.christianmingle.com
 www.zoosk.com
 www1.tubededentifrice.com

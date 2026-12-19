@@ -2,9 +2,9 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.18.1003
-# Last modified: 2026-12-18 10:03 UTC
-# Entries: 9344
+# Version: 2026.12.19.0941
+# Last modified: 2026-12-19 09:41 UTC
+# Entries: 9345
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -1038,6 +1038,7 @@
 0.0.0.0 biolink.cloud
 0.0.0.0 biolink.com.do
 0.0.0.0 biolink.domestic.com.tr
+0.0.0.0 biolink.page
 0.0.0.0 biolink.palcurr.com
 0.0.0.0 biolink.webtena.com
 0.0.0.0 biolinkexp.com
@@ -1625,7 +1626,6 @@
 0.0.0.0 cloudnary.net
 0.0.0.0 cloudnery.net
 0.0.0.0 cloudradar.net
-0.0.0.0 cloudshrinker.com
 0.0.0.0 clourls.com
 0.0.0.0 clpr.tn
 0.0.0.0 clps.app
@@ -2091,6 +2091,7 @@
 0.0.0.0 drag.li
 0.0.0.0 dre.li
 0.0.0.0 dreamshigh.life
+0.0.0.0 drect.net
 0.0.0.0 drinks.me
 0.0.0.0 dripurl.com
 0.0.0.0 drnx.ir
@@ -5239,6 +5240,7 @@
 0.0.0.0 nswroads.work
 0.0.0.0 ntalij.com
 0.0.0.0 ntap.com
+0.0.0.0 ntbk.io
 0.0.0.0 ntbk.tr
 0.0.0.0 ntbx.ir
 0.0.0.0 ntck.co
@@ -6806,7 +6808,6 @@
 0.0.0.0 shortslinks.site
 0.0.0.0 shortstat.com
 0.0.0.0 shortster.net
-0.0.0.0 shortsurl.site
 0.0.0.0 shortswitch.com
 0.0.0.0 shortthis.app
 0.0.0.0 shortturl.co
@@ -8124,7 +8125,6 @@
 0.0.0.0 unc.live
 0.0.0.0 unclic.info
 0.0.0.0 undrarmr.co
-0.0.0.0 unelma.io
 0.0.0.0 unesa.me
 0.0.0.0 unesa.xyz
 0.0.0.0 uni.cf
@@ -9163,6 +9163,7 @@
 0.0.0.0 yourls.newstargeted.com
 0.0.0.0 yourls.org
 0.0.0.0 yourls.ph-freiburg.de
+0.0.0.0 yourls.pro
 0.0.0.0 yourls.website
 0.0.0.0 yourwish.es
 0.0.0.0 yous.ee
