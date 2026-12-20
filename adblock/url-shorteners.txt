@@ -3,9 +3,9 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.19.0941
-! Last modified: 2026-12-19 09:41 UTC
-! Entries: 9345
+! Version: 2026.12.20.0925
+! Last modified: 2026-12-20 09:25 UTC
+! Entries: 9348
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -320,6 +320,7 @@
 ||711.is^
 ||71a.xyz^
 ||73.nu^
+||733s.com^
 ||74i.de^
 ||777online.life^
 ||77url.com^
@@ -1119,7 +1120,6 @@
 ||bittylink.com^
 ||bittyurl.co^
 ||bittyvi.com^
-||biturl.app^
 ||biturl.in^
 ||biturl.site^
 ||biturl.top^
@@ -1319,6 +1319,7 @@
 ||bung.ie^
 ||buoydeparturediscontent.com^
 ||burl.me^
+||buu.lat^
 ||buufjf.com^
 ||buy.interagio.com^
 ||buybitcoinsworldwide.com^
@@ -1617,7 +1618,6 @@
 ||cllab.co^
 ||clmp.me^
 ||clotplaynews.live^
-||cloudfare.icu^
 ||cloudfronte.net^
 ||cloudinaryy.net^
 ||cloudinery.net^
@@ -2291,6 +2291,7 @@
 ||enter.bestbody.com.au^
 ||enter.id.vn^
 ||entm.ag^
+||envs.sh^
 ||eohelp.link^
 ||epicureanrecipevault.one^
 ||epmlnk.io^
@@ -8029,7 +8030,6 @@
 ||txeduofficial.com^
 ||txpl.us^
 ||txtpass.com^
-||txtr.cc^
 ||txul.cn^
 ||ty.gy^
 ||tyasd.com^
@@ -8210,6 +8210,7 @@
 ||url-shortener-two-ashen.vercel.app^
 ||url-shortener.freebusinessapps.net^
 ||url-shortener.in^
+||url-shortener.info^
 ||url-shortener.me^
 ||url-shortening-api-challenge-intermediate.vercel.app^
 ||url-shortening.com^
@@ -8357,6 +8358,7 @@
 ||urlifypoint.com^
 ||urlifys.com^
 ||urlin.bio^
+||urlin.it^
 ||urlink-short.vercel.app^
 ||urlintel.com^
 ||urlio.co^
@@ -8902,6 +8904,7 @@
 ||work.ink^
 ||worldpay.live^
 ||worrysolve.com^
+||wounofoarausooy.net^
 ||wow.doctor^
 ||wow.link^
 ||wowly.co.in^

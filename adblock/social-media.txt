@@ -3,9 +3,9 @@
 ! Description: Social networks: Facebook, Instagram, TikTok, X/Twitter, Snapchat, Reddit, LinkedIn, Pinterest, Tumblr, Threads, Bluesky, Discord and more. WhatsApp is not blocked.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.19.0941
-! Last modified: 2026-12-19 09:41 UTC
-! Entries: 8690
+! Version: 2026.12.20.0925
+! Last modified: 2026-12-20 09:25 UTC
+! Entries: 8834
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Social Networks (WhatsApp kept working): https://github.com/hagezi/dns-blocklists
@@ -2527,6 +2527,7 @@
 ||hyperreal.tube^
 ||hyves.nl^
 ||i-nonaka.net^
+||i.opnxng.com^
 ||i.org^
 ||i.qwp.moe^
 ||i.reddituploads.com^
@@ -3330,6 +3331,28 @@
 ||libranigans.com^
 ||library.love^
 ||librarysocialism.social^
+||libreddit.bus-hit.me^
+||libreddit.cachyos.org^
+||libreddit.diffraction.dev^
+||libreddit.domain.glass^
+||libreddit.eu.org^
+||libreddit.freedit.eu^
+||libreddit.hu^
+||libreddit.kavin.rocks^
+||libreddit.kutay.dev^
+||libreddit.kylrth.com^
+||libreddit.lunar.icu^
+||libreddit.mha.fi^
+||libreddit.northboot.xyz^
+||libreddit.oxymagnesium.com^
+||libreddit.privacy.com.de^
+||libreddit.privacydev.net^
+||libreddit.projectsegfau.lt^
+||libreddit.pussthecat.org^
+||libreddit.spike.codes^
+||libreddit.strongthany.cc^
+||libreddit.tiekoetter.com^
+||libreddit.tux.pizza^
 ||librepoop.de^
 ||librepunk.club^
 ||libretic.fr^
@@ -3345,6 +3368,7 @@
 ||lifergeek.social^
 ||light-novels-fr.com^
 ||light.contact^
+||lightbrd.com^
 ||lightcrystal.fedicity.net^
 ||lighthouse.co.im^
 ||lightparty.me^
@@ -3457,6 +3481,15 @@
 ||loutre.info^
 ||loveinfocus.photos^
 ||lowtech.li^
+||lr.4201337.xyz^
+||lr.aeong.one^
+||lr.artemislena.eu^
+||lr.ggtyler.dev^
+||lr.n8pjl.ca^
+||lr.ptr.moe^
+||lr.quitaxd.online^
+||lr.slipfox.xyz^
+||lr.vern.cc^
 ||ls-freunde.d-empires.de^
 ||lsbt.me^
 ||lsngl.us^
@@ -5096,6 +5129,7 @@
 ||nitter.iysbdt.xyz^
 ||nitter.jaydenha.uk^
 ||nitter.jinvic.top^
+||nitter.kareem.one^
 ||nitter.klinger.codes^
 ||nitter.kovalev.works^
 ||nitter.kro.kr^
@@ -5104,6 +5138,7 @@
 ||nitter.meowing.monster^
 ||nitter.mie.foundation^
 ||nitter.miningtcup.me^
+||nitter.net^
 ||nitter.netbub.com^
 ||nitter.nohost.network^
 ||nitter.noodlemaps.net^
@@ -6130,8 +6165,15 @@
 ||quora.com^
 ||qwice.com^
 ||qwwwq.cat^
+||r.darklab.sh^
+||r.darrennathanael.com^
+||r.genit.al^
+||r.ggtyler.dev^
+||r.iii.st^
+||r.naa.gg^
 ||r.nf^
 ||r.town^
+||r.walkx.fyi^
 ||r1b.it^
 ||r3dnvmbr.xyz^
 ||racoon.social^
@@ -6162,6 +6204,7 @@
 ||rcj1.mstdon.app^
 ||rda.komintern.work^
 ||rdrama.co^
+||rdt.trom.tf^
 ||reachtheworldonfacebook.com^
 ||react.com^
 ||reactjs.com^
@@ -6181,15 +6224,32 @@
 ||recordon.mamemo.online^
 ||recsys.social^
 ||rect.al^
+||red.arancia.click^
+||red.artemislena.eu^
+||red.ngn.tf^
+||red.randindustries.tech^
 ||redd.it^
 ||reddit-image.s3.amazonaws.com^
 ||reddit-stream.com^
 ||reddit-uploaded-media.s3-accelerate.amazonaws.com^
 ||reddit-uploaded-video.s3-accelerate.amazonaws.com^
+||reddit.adminforge.de^
+||reddit.baby^
 ||reddit.com^
 ||reddit.com.cdn.cloudflare.net^
+||reddit.idevicehacked.com^
+||reddit.invak.id^
+||reddit.jeremyh.xyz^
 ||reddit.kokomo.cloud^
+||reddit.leptons.xyz^
+||reddit.lol^
 ||reddit.map.fastly.net^
+||reddit.nerdvpn.de^
+||reddit.owo.si^
+||reddit.rtrace.io^
+||reddit.simo.sh^
+||reddit.smnz.de^
+||reddit.utsav2.dev^
 ||redditblog.com^
 ||redditgifts.com^
 ||redditgifts.s3.amazonaws.com^
@@ -6198,6 +6258,58 @@
 ||redditstatic.com^
 ||reddthat.com^
 ||redkix.com^
+||redlib.4o1x5.dev^
+||redlib.baczek.me^
+||redlib.bdamokos.org^
+||redlib.blueberry.reallyaweso.me^
+||redlib.bunk.lol^
+||redlib.cakez.net^
+||redlib.catsarch.com^
+||redlib.com^
+||redlib.cow.rip^
+||redlib.discard.no^
+||redlib.dnfetheus.xyz^
+||redlib.ducks.party^
+||redlib.einfachzocken.eu^
+||redlib.freedit.eu^
+||redlib.frontendfriendly.xyz^
+||redlib.hbubli.cc^
+||redlib.incogniweb.net^
+||redlib.jaydenha.uk^
+||redlib.kareem.one^
+||redlib.kittywi.re^
+||redlib.kuuro.net^
+||redlib.libregalaxy.org^
+||redlib.linuxenby.is^
+||redlib.mask.sh^
+||redlib.matthew.science^
+||redlib.mie.foundation^
+||redlib.minihoot.site^
+||redlib.miningtcup.me^
+||redlib.mint.lgbt^
+||redlib.nadeko.net^
+||redlib.nezumi.party^
+||redlib.nirn.quest^
+||redlib.nohost.network^
+||redlib.nornic.de^
+||redlib.orangenet.cc^
+||redlib.perennialte.ch^
+||redlib.privacy.com.de^
+||redlib.privacy.deals^
+||redlib.privacyredirect.com^
+||redlib.privadency.com^
+||redlib.private.coffee^
+||redlib.r4fo.com^
+||redlib.reallyaweso.me^
+||redlib.scanash.xyz^
+||redlib.seasi.dev^
+||redlib.thebunny.zone^
+||redlib.tiekoetter.com^
+||redlib.tux.pizza^
+||redlib.utilibre.org^
+||redlib.vimmer.dev^
+||redlib.xn--hackerhhle-kcb.org^
+||redlib.zanity.net^
 ||redpanda.pics^
 ||redrosewriter.com^
 ||redsnake.io^
@@ -6253,6 +6365,11 @@
 ||rivals.space^
 ||riverwood.town^
 ||rknyman.net^
+||rl.blitzw.in^
+||rl.bloat.cat^
+||rl.citw.lgbt^
+||rl.rootdo.com^
+||rl.zorby.top^
 ||rls.social^
 ||ro-mastodon.puyo.jp^
 ||roanoke.social^
@@ -6316,6 +6433,7 @@
 ||sacred.harpy.faith^
 ||sad.earth^
 ||safejust.space^
+||safereddit.com^
 ||saint-paul.us^
 ||sajin.life^
 ||sakurajima.moe^
@@ -6573,6 +6691,8 @@
 ||sniffies.com^
 ||snipe.pics^
 ||snipesearch.video^
+||snoo.habedieeh.re^
+||snoo.ioens.is^
 ||snooker.uk.to^
 ||snowdon.jp^
 ||snowfan.it^
@@ -7375,6 +7495,7 @@
 ||t.co^
 ||t.dlyang.me^
 ||t.gfscs.com^
+||t.sneed.network^
 ||t3n.social^
 ||tablegame.mstdn.cloud^
 ||tabletop.social^
@@ -7421,6 +7542,7 @@
 ||tchafia.be^
 ||tchi.app^
 ||tcp.fm^
+||td.vern.cc^
 ||tea.codes^
 ||teal.social^
 ||team.matechan.com^
@@ -7440,6 +7562,28 @@
 ||techopolis.social^
 ||techpolicy.social^
 ||techtoots.com^
+||teddit.adminforge.de^
+||teddit.bus-hit.me^
+||teddit.domain.glass^
+||teddit.garudalinux.org^
+||teddit.ggc-project.de^
+||teddit.hostux.net^
+||teddit.httpjames.space^
+||teddit.kavin.rocks^
+||teddit.laserdisc.tokyo^
+||teddit.namazso.eu^
+||teddit.nautolan.racing^
+||teddit.net^
+||teddit.no-logs.com^
+||teddit.privacytools.io^
+||teddit.projectsegfau.lt^
+||teddit.pussthecat.org^
+||teddit.rawbit.ninja^
+||teddit.sethforprivacy.com^
+||teddit.tinfoil-hat.net^
+||teddit.tokhmi.xyz^
+||teddit.xbdm.fun^
+||teddit.zaggy.nl^
 ||teh.entar.net^
 ||tekkadon.manimani.cc^
 ||televisie.planb.coop^

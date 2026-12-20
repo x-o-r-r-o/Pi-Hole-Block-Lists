@@ -2,14 +2,15 @@
 # Description: Telegram, Discord, WhatsApp, Messenger, Signal, Viber, LINE, Kik, imo, WeChat, Threema, Botim. Blocks calls and chats in these apps.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.19.0941
-# Last modified: 2026-12-19 09:41 UTC
-# Entries: 12215
+# Version: 2026.12.20.0925
+# Last modified: 2026-12-20 09:25 UTC
+# Entries: 12288
 #
 # Built from these sources (see their licenses):
 #   - Messaging app servers (researched app domains + Certificate Transparency discovery): https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists/blob/master/apps/messaging.json
 #   - AdGuard Home Blocked Services: whatsapp, telegram, discord, signal, viber, line, wechat, kik, kakaotalk, qq, olvid: https://github.com/AdguardTeam/HostlistsRegistry
 
+0npr3m-h4x0r.threema.ch
 5thanniversary.game.line.me
 a.line.me
 access-auto.line.me
@@ -45,8 +46,10 @@ alpha.messenger.com
 altman-test.aws.development.viber.com
 androiddiag.discord.com
 api-pay.line.me
+api-staging.backup.signal.org
 api.aws.integration.viber.com
 api.aws.viber.com
+api.backup.signal.org
 api.bm-connect.viber.com
 api.development.viber.com
 api.integration.viber.com
@@ -487,6 +490,8 @@ atlanta9934.discord.gg
 atlanta9934.discord.media
 atlanta9961.discord.gg
 atlanta9961.discord.media
+audit.kt.signal.org
+audit.kt.staging.signal.org
 auth.app.wechat.com
 autodiscover.messenger.com
 autodiscover.whatsapp.com
@@ -495,6 +500,12 @@ aws.development.viber.com
 aws.integration.viber.com
 aws.viber.com
 b2b.viber.com
+backend1.svr3.reflector.signal.org
+backend1.svr3.staging.reflector.signal.org
+backend2.svr3.reflector.signal.org
+backend2.svr3.staging.reflector.signal.org
+backend3.svr3.reflector.signal.org
+backend3.svr3.staging.reflector.signal.org
 baito-mag-ja.line.me
 beta.messenger.com
 bigbeans.solutions
@@ -504,6 +515,7 @@ biz-help.line.me
 biz.line-research.line.me
 biz.research.line.me
 blablablabla.development.test.viber.com
+blob-wp.threema.ch
 blockchain.line.me
 blog-at.line.me
 blog.clova.line.me
@@ -515,6 +527,8 @@ botim.me
 bots.kik.com
 botsupport.kik.com
 botuserprofile.api.datateam.kik.com
+braintree.api.signal.org
+braintree.api.staging.signal.org
 brazil10000.discord.gg
 brazil10000.discord.media
 brazil10001.discord.gg
@@ -1337,6 +1351,8 @@ buenos-aires9254.discord.gg
 buenos-aires9254.discord.media
 buenos-aires9317.discord.gg
 buenos-aires9317.discord.media
+build-artifacts.signal.org
+burning-turn.test.threema.ch
 buy.line.me
 c.whatsapp.net
 c2c.cdn.wechat.com
@@ -1350,6 +1366,7 @@ cash.kik.com
 cc.line.me
 cdn-azfd-glb-uat.botim.me
 cdn-azfd-glb.botim.me
+cdn-ca.signal.org
 cdn-web-glb.botim.me
 cdn-web-sg.botim.me
 cdn.development.viber.com
@@ -1358,7 +1375,15 @@ cdn.viber.com
 cdn.wechat.com
 cdn.whatsapp.net
 cdn2-media.discordapp.net
+cdn2-staging.signal.org
+cdn2.signal.org
+cdn3-staging.signal.org
+cdn3.signal.org
+cdsi.reflector.signal.org
+cdsi.staging.reflector.signal.org
 cf.kik.com
+chat.reflector.signal.org
+chat.staging.reflector.signal.org
 chats.viber.com
 cinyour.messenger.com
 cinyourrc.messenger.com
@@ -1408,6 +1433,7 @@ ddt.viber.com
 de-nvapis.line.me
 deals.line.me
 design.line.me
+desktop.build.internal.signal.org
 dev.blockchain.line.me
 dev.kik.com
 dev.messenger.com
@@ -1447,6 +1473,8 @@ docs.blockchain.line.me
 docs.bm-connect.viber.com
 docs.botim.me
 docs.discordapp.com
+donations.api.signal.org
+donations.api.staging.signal.org
 download.cdn.integration.viber.com
 download.cdn.viber.com
 download.integration.viber.com
@@ -1479,6 +1507,8 @@ dubai9485.discord.gg
 dubai9485.discord.media
 dyn.web.whatsapp.com
 ecbiz-blog.line.me
+ech-chat.signal.org
+ech-chat.staging.signal.org
 eclive-blog.line.me
 edit.whatsapp.net
 elk.kik.com
@@ -1487,6 +1517,8 @@ email.recruiting.discord.com
 enam-rtc-sfu-finder.discord.com
 engine.kik.com
 entameoa-manual.line.me
+eu-1.sfu.threema.ch
+eu-2.sfu.threema.ch
 event-web.line.me
 events.discord.com
 faae1-1.fna.whatsapp.net
@@ -3175,6 +3207,7 @@ gamedevs.discordapp.com
 gameportal.line.me
 gbot.integrations.telegram.org
 gcld-line.com
+gcp.sfu.dev.voip.signal.org
 gift-blog-ja.line.me
 gift-shop-web.line.me
 giftcards.redeem.kik.com
@@ -3685,6 +3718,7 @@ im3.viber.com
 image-search.kik.com
 imgcache.wechat.com
 imo.im
+in.sight.threema.ch
 india10000.discord.gg
 india10000.discord.media
 india1069.discord.gg
@@ -3731,9 +3765,11 @@ info.feedback.line.me
 info.line-research.line.me
 info.research.line.me
 info.viber.com
+int.threema.ch
 int.viber.com
 integration.viber.com
 intern.messenger.com
+internal.signal.org
 internal.staging.kik.com
 interop.viber.com
 intranet.kik.com
@@ -4326,6 +4362,9 @@ kikteam.kik.com
 kinpreview.kik.com
 knowledge-base.forbusiness.viber.com
 kr-nvapis.line.me
+kt-onprem.threema.ch
+kt.signal.org
+kt.staging.signal.org
 lan.line.me
 lan3rd.line.me
 landpress.line.me
@@ -4430,6 +4469,7 @@ madrid9691.discord.media
 mail.discord.media
 mail.tdesktop.com
 mail.telegram.org
+mail.threema.ch
 man-admin.line.me
 manga-blog-ja.line.me
 manga-channel.line.me
@@ -4558,6 +4598,8 @@ montreal10009.discord.gg
 montreal10009.discord.media
 mpns.whatsapp.net
 mpunpkg.botim.me
+msgapi.threema.ch
+mta-sts.signal.org
 mta-sts.whispersystems.org
 music-mag-ja.line.me
 music.kik.com
@@ -5515,6 +5557,7 @@ res.music.wechat.com
 res.pay.wechat.com
 res.wechat.com
 research-platform.line.me
+review.threema.ch
 riddle.kik.com
 rmp.integration.viber.com
 rmp.viber.com
@@ -8355,6 +8398,7 @@ santiago976.discord.gg
 santiago976.discord.media
 scancode.kik.com
 scdn.line.me
+science.signal.org
 search.line.me
 seattle1061.discord.gg
 seattle1061.discord.media
@@ -8539,6 +8583,7 @@ secure.viber.com
 security.wechat.com
 services.botim.me
 setting.imo.im
+sfu.threema.ch
 sg-nvapis.line.me
 sgilinklong.wechat.com
 sgilinkshort.pay.wechat.com
@@ -8555,6 +8600,8 @@ share.cdn.integration.viber.com
 share.cdn.viber.com
 share.viber.com
 shop.kik.com
+shop.signal.org
+shop.threema.ch
 shopping.line.me
 sibunatra.aws.viber.com
 sign.game.line.me
@@ -10198,7 +10245,11 @@ static.integration.viber.com
 static.viber.com
 staticphotos.cdn.integration.viber.com
 staticphotos.cdn.viber.com
+status-staging.signal.org
+status-test.signal.org
 status.discord.media
+status.signal.org
+status.threema.ch
 sticker-contest.line.me
 stickers.integration.viber.com
 stickers.kik.com
@@ -10304,6 +10355,8 @@ stockholm9727.discord.gg
 stockholm9727.discord.media
 stockholm9938.discord.gg
 stockholm9938.discord.media
+storage-manager-staging.signal.org
+storage-manager.signal.org
 stream-akamai.imo.im
 stream.stackpath.imo.im
 stream.yandex.imo.im
@@ -10311,16 +10364,23 @@ streamtest-akamai.imo.im
 streamtest.stackpath.imo.im
 streamtest.yandex.imo.im
 streamtestakamai.imo.im
+stripe.api.signal.org
+stripe.api.staging.signal.org
 support-ads.discord.com
 support-apps.discord.com
 support-dev.discord.com
 support-dev.discordapp.com
 support.discord.com
 support.discordapp.com
+support.signal.org
 support.viber.com
 support.wechat.com
 support.whispersystems.org
 supportcontents.line.me
+svr2.reflector.signal.org
+svr2.staging.reflector.signal.org
+svrb.reflector.signal.org
+svrb.staging.reflector.signal.org
 sydney10000.discord.gg
 sydney10000.discord.media
 sydney10001.discord.gg
@@ -10458,6 +10518,8 @@ terms.line.me
 terms2.line.me
 test.out.wechat.com
 test.stackpath.imo.im
+test.threema.ch
+test.translate.threema.ch
 test.viber.com
 test3.music.wechat.com
 testakamai.imo.im
@@ -10478,6 +10540,7 @@ top.kik.com
 tr.line.me
 transfer.kik.com
 turn1.whispersystems.org
+turn3.signal.org
 tx.me
 uid2-operator-int.viber.com
 uid2-operator-prod.viber.com
@@ -10488,7 +10551,12 @@ unv.integration.viber.com
 unv.viber.com
 up.web.whatsapp.com
 update.viber.com
+updates.signal.org
 updates.tdesktop.com
+updates2.signal.org
+uploaderdemo.signal.org
+uploaderdemo2.signal.org
+uptime.threema.ch
 url.cn
 url3028.email.viber.com
 us-central10.discord.gg
@@ -12108,6 +12176,7 @@ usercontent.dev
 usw-nvapis.line.me
 vbd.cdn.viber.com
 vbd.viber.com
+verification.mail.signal.org
 viber-sso.viber.com
 viber.com
 viberout-calls.staging.viber.com
@@ -12120,6 +12189,7 @@ viles.viber.com
 voovimagecache.app.wechat.com
 voovinterface.app.wechat.com
 voovlive.app.wechat.com
+vs11.threema.ch
 vx.viber.com
 w.line.me
 w1.web-t.whatsapp.com
@@ -12141,6 +12211,7 @@ wallet-api.staging.viber.com
 wallet-cdn.staging.viber.com
 wallet.staging.viber.com
 watchanimeattheoffice.com
+watchdog.threema.ch
 web-t.whatsapp.com
 web.telegram.org
 web.wechat.com
@@ -12200,11 +12271,13 @@ www.register.api.viber.com
 www.s.whatsapp.net
 www.services.botim.me
 www.share.viber.com
+www.signal.org
 www.status.discord.media
 www.sticker-contest.line.me
 www.support.discordapp.com
 www.tdesktop.com
 www.textsecure-service-ca.whispersystems.org
+www.threema.ch
 www.tonbridge.telegram.org
 www.turn1.whispersystems.org
 www.update.viber.com
