@@ -2,9 +2,9 @@
 # Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.20.0925
-# Last modified: 2026-12-20 09:25 UTC
-# Entries: 5463
+# Version: 2026.12.21.1029
+# Last modified: 2026-12-21 10:29 UTC
+# Entries: 5476
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -167,6 +167,7 @@
 0.0.0.0 adblock.junacell.my.id
 0.0.0.0 adblock.krctech.dev
 0.0.0.0 adblock.leenit.kr
+0.0.0.0 adblock.mask.ad
 0.0.0.0 adblock.mydns.network
 0.0.0.0 adblock.opendoh.com
 0.0.0.0 adblock.renedis.nl
@@ -194,6 +195,7 @@
 0.0.0.0 adfreemb.duckdns.org
 0.0.0.0 adg-home.duckdns.org
 0.0.0.0 adg-nl.h4nt3r.com
+0.0.0.0 adg-s1.delton.site
 0.0.0.0 adg-s2.delton.site
 0.0.0.0 adg-s3.delton.site
 0.0.0.0 adg.041312.xyz
@@ -227,6 +229,7 @@
 0.0.0.0 adg.twilightparadox.com
 0.0.0.0 adg.yuzi.one
 0.0.0.0 adg.yybyy.wiki
+0.0.0.0 adg1.minhtuan.name.vn
 0.0.0.0 adg2.felhocskek.hu
 0.0.0.0 adg2.spacework.com.mx
 0.0.0.0 adg5yvi.ngatngay.net
@@ -264,6 +267,7 @@
 0.0.0.0 adguard-us1.cloudmini.net
 0.0.0.0 adguard-us2.cloudmini.net
 0.0.0.0 adguard-vn2.cloudmini.net
+0.0.0.0 adguard.0325.ru
 0.0.0.0 adguard.134514.xyz
 0.0.0.0 adguard.19151120.xyz
 0.0.0.0 adguard.aa4.co.uk
@@ -348,6 +352,7 @@
 0.0.0.0 adguard.fam-rodenburg.nl
 0.0.0.0 adguard.firestrike-services.de
 0.0.0.0 adguard.forst.one
+0.0.0.0 adguard.fraiss-kollmanitsch.at
 0.0.0.0 adguard.frece.de
 0.0.0.0 adguard.fresh-waffles.online
 0.0.0.0 adguard.gambini.org
@@ -406,6 +411,7 @@
 0.0.0.0 adguard.llf520.dpdns.org
 0.0.0.0 adguard.londonwebnerd.cloud
 0.0.0.0 adguard.lspcr.space
+0.0.0.0 adguard.lubchenkoys.ru
 0.0.0.0 adguard.lucarius.nl
 0.0.0.0 adguard.maison.gifino.fr
 0.0.0.0 adguard.manmademagic.com
@@ -1113,6 +1119,7 @@
 0.0.0.0 connect.edmoon.co.uk
 0.0.0.0 connect.moonficonnect.com
 0.0.0.0 connectdns.hardon.cc
+0.0.0.0 contact.40spb.uk
 0.0.0.0 controld.com
 0.0.0.0 corancy.ddnsfree.com
 0.0.0.0 cossxiu.ga
@@ -1305,6 +1312,8 @@
 0.0.0.0 dns-family.adguard.com
 0.0.0.0 dns-family.duckdns.org
 0.0.0.0 dns-family.esegece.com
+0.0.0.0 dns-filter.fmt-2.serverforge.org
+0.0.0.0 dns-filter.serverforge.org
 0.0.0.0 dns-free.link
 0.0.0.0 dns-gcp.aaflalo.me
 0.0.0.0 dns-google.st.net-perform.com
@@ -1406,7 +1415,6 @@
 0.0.0.0 dns.adguard.beltoev.ru
 0.0.0.0 dns.adguard.com
 0.0.0.0 dns.adguard.kozich.net
-0.0.0.0 dns.adguarddns.com
 0.0.0.0 dns.adnull.com
 0.0.0.0 dns.adrianlam.com
 0.0.0.0 dns.adriason.co.uk
@@ -1431,6 +1439,7 @@
 0.0.0.0 dns.albony.xyz
 0.0.0.0 dns.alekberg.net
 0.0.0.0 dns.aliyun.com
+0.0.0.0 dns.alkhateb.de
 0.0.0.0 dns.alloxr.info
 0.0.0.0 dns.almir1904.eu
 0.0.0.0 dns.alpo.me
@@ -1647,6 +1656,7 @@
 0.0.0.0 dns.deltain.ru
 0.0.0.0 dns.deluxerpanda.se
 0.0.0.0 dns.demon-inc.tw
+0.0.0.0 dns.deuzenne.net
 0.0.0.0 dns.dev-umbrellagov.com
 0.0.0.0 dns.developer.li
 0.0.0.0 dns.dewei.dev
@@ -2353,6 +2363,7 @@
 0.0.0.0 dns.reytech.web.id
 0.0.0.0 dns.rgnv.dev
 0.0.0.0 dns.rhscz.eu
+0.0.0.0 dns.rhz.bid
 0.0.0.0 dns.rin.sh
 0.0.0.0 dns.rinux.win
 0.0.0.0 dns.rjls.me
@@ -4202,6 +4213,7 @@
 0.0.0.0 naujas123.duckdns.org
 0.0.0.0 nayemador.com
 0.0.0.0 ncl01.dnscry.pt
+0.0.0.0 nd.knnomsk.ru
 0.0.0.0 nd.lgprk.com
 0.0.0.0 nd.nimbahanet.xyz
 0.0.0.0 neatdns.ustclug.org
@@ -4788,6 +4800,7 @@
 0.0.0.0 seanyan.ddns.net
 0.0.0.0 seaofbits.com
 0.0.0.0 sec.iamninja.ru
+0.0.0.0 secdnsencr.duckdns.org
 0.0.0.0 secforads3.ch
 0.0.0.0 secondary-dns.victorhachard.fr
 0.0.0.0 secure-4ud.de
@@ -5137,7 +5150,6 @@
 0.0.0.0 unasw.eu
 0.0.0.0 uncensored-dot.dnswarden.com
 0.0.0.0 uncensoreddns.org
-0.0.0.0 unfiltered.adguarddns.com
 0.0.0.0 unfiltered.joindns4.eu
 0.0.0.0 unicast.censurfridns.dk
 0.0.0.0 unicast.censurfridns.nu
@@ -5233,6 +5245,7 @@
 0.0.0.0 vanced.ddns.net
 0.0.0.0 varganet.org
 0.0.0.0 vasiliysoldatkin.ru
+0.0.0.0 vasya-dns.duckdns.org
 0.0.0.0 vasya-sad.px.i81.ru
 0.0.0.0 vasya.vpn.i81.ru
 0.0.0.0 vcdriy.top

@@ -3,9 +3,9 @@
 ! Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.20.0925
-! Last modified: 2026-12-20 09:25 UTC
-! Entries: 5382
+! Version: 2026.12.21.1029
+! Last modified: 2026-12-21 10:29 UTC
+! Entries: 5395
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -161,6 +161,7 @@
 ||adblock.junacell.my.id^
 ||adblock.krctech.dev^
 ||adblock.leenit.kr^
+||adblock.mask.ad^
 ||adblock.mydns.network^
 ||adblock.opendoh.com^
 ||adblock.renedis.nl^
@@ -188,6 +189,7 @@
 ||adfreemb.duckdns.org^
 ||adg-home.duckdns.org^
 ||adg-nl.h4nt3r.com^
+||adg-s1.delton.site^
 ||adg-s2.delton.site^
 ||adg-s3.delton.site^
 ||adg.041312.xyz^
@@ -221,6 +223,7 @@
 ||adg.twilightparadox.com^
 ||adg.yuzi.one^
 ||adg.yybyy.wiki^
+||adg1.minhtuan.name.vn^
 ||adg2.felhocskek.hu^
 ||adg2.spacework.com.mx^
 ||adg5yvi.ngatngay.net^
@@ -258,6 +261,7 @@
 ||adguard-us1.cloudmini.net^
 ||adguard-us2.cloudmini.net^
 ||adguard-vn2.cloudmini.net^
+||adguard.0325.ru^
 ||adguard.134514.xyz^
 ||adguard.19151120.xyz^
 ||adguard.aa4.co.uk^
@@ -341,6 +345,7 @@
 ||adguard.fam-rodenburg.nl^
 ||adguard.firestrike-services.de^
 ||adguard.forst.one^
+||adguard.fraiss-kollmanitsch.at^
 ||adguard.frece.de^
 ||adguard.fresh-waffles.online^
 ||adguard.gambini.org^
@@ -399,6 +404,7 @@
 ||adguard.llf520.dpdns.org^
 ||adguard.londonwebnerd.cloud^
 ||adguard.lspcr.space^
+||adguard.lubchenkoys.ru^
 ||adguard.lucarius.nl^
 ||adguard.maison.gifino.fr^
 ||adguard.manmademagic.com^
@@ -1100,6 +1106,7 @@
 ||connect.edmoon.co.uk^
 ||connect.moonficonnect.com^
 ||connectdns.hardon.cc^
+||contact.40spb.uk^
 ||controld.com^
 ||corancy.ddnsfree.com^
 ||cossxiu.ga^
@@ -1292,6 +1299,8 @@
 ||dns-family.adguard.com^
 ||dns-family.duckdns.org^
 ||dns-family.esegece.com^
+||dns-filter.fmt-2.serverforge.org^
+||dns-filter.serverforge.org^
 ||dns-free.link^
 ||dns-gcp.aaflalo.me^
 ||dns-google.st.net-perform.com^
@@ -1390,7 +1399,6 @@
 ||dns.adguard.beltoev.ru^
 ||dns.adguard.com^
 ||dns.adguard.kozich.net^
-||dns.adguarddns.com^
 ||dns.adnull.com^
 ||dns.adrianlam.com^
 ||dns.adriason.co.uk^
@@ -1415,6 +1423,7 @@
 ||dns.albony.xyz^
 ||dns.alekberg.net^
 ||dns.aliyun.com^
+||dns.alkhateb.de^
 ||dns.alloxr.info^
 ||dns.almir1904.eu^
 ||dns.alpo.me^
@@ -1630,6 +1639,7 @@
 ||dns.deltain.ru^
 ||dns.deluxerpanda.se^
 ||dns.demon-inc.tw^
+||dns.deuzenne.net^
 ||dns.dev-umbrellagov.com^
 ||dns.developer.li^
 ||dns.dewei.dev^
@@ -2325,6 +2335,7 @@
 ||dns.reytech.web.id^
 ||dns.rgnv.dev^
 ||dns.rhscz.eu^
+||dns.rhz.bid^
 ||dns.rinux.win^
 ||dns.rjls.me^
 ||dns.rjoc.me^
@@ -4138,6 +4149,7 @@
 ||naujas123.duckdns.org^
 ||nayemador.com^
 ||ncl01.dnscry.pt^
+||nd.knnomsk.ru^
 ||nd.lgprk.com^
 ||nd.nimbahanet.xyz^
 ||neatdns.ustclug.org^
@@ -4721,6 +4733,7 @@
 ||seanyan.ddns.net^
 ||seaofbits.com^
 ||sec.iamninja.ru^
+||secdnsencr.duckdns.org^
 ||secforads3.ch^
 ||secondary-dns.victorhachard.fr^
 ||secure-4ud.de^
@@ -5059,7 +5072,6 @@
 ||uk.teradns.org^
 ||unasw.eu^
 ||uncensoreddns.org^
-||unfiltered.adguarddns.com^
 ||unfiltered.joindns4.eu^
 ||unicast.censurfridns.nu^
 ||unicast.uncensoreddns.dk^
@@ -5153,6 +5165,7 @@
 ||vanced.ddns.net^
 ||varganet.org^
 ||vasiliysoldatkin.ru^
+||vasya-dns.duckdns.org^
 ||vasya-sad.px.i81.ru^
 ||vasya.vpn.i81.ru^
 ||vcdriy.top^
