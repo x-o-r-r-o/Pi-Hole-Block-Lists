@@ -2,9 +2,9 @@
 # Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.21.1029
-# Last modified: 2026-12-21 10:29 UTC
-# Entries: 5476
+# Version: 2026.12.22.1008
+# Last modified: 2026-12-22 10:08 UTC
+# Entries: 5492
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -531,6 +531,7 @@
 0.0.0.0 adguard.wallura.eu
 0.0.0.0 adguard.where.tf
 0.0.0.0 adguard.wifri.space
+0.0.0.0 adguard.wildvideozoo.com
 0.0.0.0 adguard.willhotard.com
 0.0.0.0 adguard.wirimij.nl
 0.0.0.0 adguard.workx.dev
@@ -608,6 +609,7 @@
 0.0.0.0 adguardhome.kirmanak.gq
 0.0.0.0 adguardhome.lucignano.cloudns.cl
 0.0.0.0 adguardhome.lukemulvaney.com
+0.0.0.0 adguardhome.mangowreath.fun
 0.0.0.0 adguardhome.nguyenhoadev.ml
 0.0.0.0 adguardhome.ponetwork.duckdns.org
 0.0.0.0 adguardhome.softcloud.pe
@@ -974,6 +976,7 @@
 0.0.0.0 br.servers.legat.ml
 0.0.0.0 br2.lezainski.com
 0.0.0.0 bravedns.com
+0.0.0.0 brazil.one-telecom.ru
 0.0.0.0 brb.pp.ua
 0.0.0.0 bre01.dnscry.pt
 0.0.0.0 bropines.online
@@ -1679,6 +1682,7 @@
 0.0.0.0 dns.dns-vanhuynh.click
 0.0.0.0 dns.dns.asovarenko.ru
 0.0.0.0 dns.dns.tbnk.ca
+0.0.0.0 dns.dns214412.com
 0.0.0.0 dns.dnshome.de
 0.0.0.0 dns.dnswarden.com
 0.0.0.0 dns.dobre.pt
@@ -2289,6 +2293,7 @@
 0.0.0.0 dns.pietjacobs.be
 0.0.0.0 dns.pine-home.de
 0.0.0.0 dns.pizzari.me
+0.0.0.0 dns.plasx.win
 0.0.0.0 dns.pldweb.net
 0.0.0.0 dns.pleymor.com
 0.0.0.0 dns.ploshadi.ru
@@ -2346,6 +2351,7 @@
 0.0.0.0 dns.rbn.gr
 0.0.0.0 dns.reckoningslug.name
 0.0.0.0 dns.redhosting.com.ar
+0.0.0.0 dns.redlinelabs.io
 0.0.0.0 dns.redroot.cc
 0.0.0.0 dns.redroot.me
 0.0.0.0 dns.redvau.lt
@@ -2792,6 +2798,7 @@
 0.0.0.0 dns2.nordvpn.com
 0.0.0.0 dns2.nubecita.biz
 0.0.0.0 dns2.patrickbianchi.com
+0.0.0.0 dns2.pc-assist.ru
 0.0.0.0 dns2.porteii.com
 0.0.0.0 dns2.prima-solusindo.com
 0.0.0.0 dns2.qpt.one
@@ -2812,6 +2819,7 @@
 0.0.0.0 dns2.vinc.me
 0.0.0.0 dns2.workx.dev
 0.0.0.0 dns2.ytpom.ru
+0.0.0.0 dns2.zmobiletech.com
 0.0.0.0 dns2vps.porteii.com
 0.0.0.0 dns3.afastserver.com
 0.0.0.0 dns3.h0schi.cloud
@@ -3338,6 +3346,7 @@
 0.0.0.0 fee4alpha.win
 0.0.0.0 feellike.mooo.com
 0.0.0.0 feelnosorry.com
+0.0.0.0 fei.youtop.top
 0.0.0.0 feifei200x12.cf
 0.0.0.0 felipefalcao.me
 0.0.0.0 felipefalcao.ninja
@@ -3736,6 +3745,7 @@
 0.0.0.0 imdxl.ru
 0.0.0.0 imdxl.ruimdxl.ru
 0.0.0.0 immich.rokian.net
+0.0.0.0 imperio.top
 0.0.0.0 in-dns.sanselva.xyz
 0.0.0.0 in02.localnet.dev
 0.0.0.0 inadsware.ddns.net
@@ -3834,6 +3844,7 @@
 0.0.0.0 jp.tiar.app
 0.0.0.0 jp.tiarap.org
 0.0.0.0 jp01.just-a-web.com
+0.0.0.0 jp1.dns.biuwk.com
 0.0.0.0 jp1.f7b6h9.tk
 0.0.0.0 jp193.flyzhouyc.win
 0.0.0.0 jp2.101818.xyz
@@ -4366,6 +4377,7 @@
 0.0.0.0 nwps.duckdns.org
 0.0.0.0 nwps.fi
 0.0.0.0 nxa.21.ax
+0.0.0.0 nxs.likeoo.xyz
 0.0.0.0 ny.pramanik.com
 0.0.0.0 ny.teradns.org
 0.0.0.0 ny1.nixnet.xyz
@@ -4776,6 +4788,7 @@
 0.0.0.0 salvadoserver.duckdns.org
 0.0.0.0 sams.adg.siudzinski.net
 0.0.0.0 sandbox.opendns.com
+0.0.0.0 sanopen.duckdns.org
 0.0.0.0 sao01.dnscry.pt
 0.0.0.0 sarawut.ddns.net
 0.0.0.0 saruman.freeddns.org
@@ -5111,6 +5124,7 @@
 0.0.0.0 trovs.ru
 0.0.0.0 truta.org
 0.0.0.0 trytackle.ddns.net
+0.0.0.0 ts-dns.homeip.net
 0.0.0.0 tsm01.dnscry.pt
 0.0.0.0 tsr01.dnscry.pt
 0.0.0.0 ttag.dns.nomu.pw
@@ -5259,6 +5273,7 @@
 0.0.0.0 vernikpro.ru
 0.0.0.0 victormdns.ddns.net
 0.0.0.0 vie01.dnscry.pt
+0.0.0.0 vihoma.name
 0.0.0.0 vik.ro
 0.0.0.0 vikose.com.vn
 0.0.0.0 villalazza.stream
@@ -5284,6 +5299,7 @@
 0.0.0.0 vova.vpn.i81.ru
 0.0.0.0 vovale.px.i81.ru
 0.0.0.0 vovale.vpn.i81.ru
+0.0.0.0 voxda-dns2.duckdns.org
 0.0.0.0 voyage-s01.cloudku.technology
 0.0.0.0 voyage-s02.cloudku.technology
 0.0.0.0 voyagerz.hopto.org

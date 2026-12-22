@@ -3,9 +3,9 @@
 ! Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.21.1029
-! Last modified: 2026-12-21 10:29 UTC
-! Entries: 5395
+! Version: 2026.12.22.1008
+! Last modified: 2026-12-22 10:08 UTC
+! Entries: 5411
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -522,6 +522,7 @@
 ||adguard.wallura.eu^
 ||adguard.where.tf^
 ||adguard.wifri.space^
+||adguard.wildvideozoo.com^
 ||adguard.willhotard.com^
 ||adguard.wirimij.nl^
 ||adguard.workx.dev^
@@ -599,6 +600,7 @@
 ||adguardhome.kirmanak.gq^
 ||adguardhome.lucignano.cloudns.cl^
 ||adguardhome.lukemulvaney.com^
+||adguardhome.mangowreath.fun^
 ||adguardhome.nguyenhoadev.ml^
 ||adguardhome.ponetwork.duckdns.org^
 ||adguardhome.softcloud.pe^
@@ -961,6 +963,7 @@
 ||br.servers.legat.ml^
 ||br2.lezainski.com^
 ||bravedns.com^
+||brazil.one-telecom.ru^
 ||brb.pp.ua^
 ||bre01.dnscry.pt^
 ||bropines.online^
@@ -1661,6 +1664,7 @@
 ||dns.dns-vanhuynh.click^
 ||dns.dns.asovarenko.ru^
 ||dns.dns.tbnk.ca^
+||dns.dns214412.com^
 ||dns.dnshome.de^
 ||dns.dobre.pt^
 ||dns.domsku.com^
@@ -2263,6 +2267,7 @@
 ||dns.pietjacobs.be^
 ||dns.pine-home.de^
 ||dns.pizzari.me^
+||dns.plasx.win^
 ||dns.pldweb.net^
 ||dns.pleymor.com^
 ||dns.ploshadi.ru^
@@ -2318,6 +2323,7 @@
 ||dns.rbn.gr^
 ||dns.reckoningslug.name^
 ||dns.redhosting.com.ar^
+||dns.redlinelabs.io^
 ||dns.redroot.cc^
 ||dns.redroot.me^
 ||dns.redvau.lt^
@@ -2755,6 +2761,7 @@
 ||dns2.nordvpn.com^
 ||dns2.nubecita.biz^
 ||dns2.patrickbianchi.com^
+||dns2.pc-assist.ru^
 ||dns2.porteii.com^
 ||dns2.prima-solusindo.com^
 ||dns2.qpt.one^
@@ -2775,6 +2782,7 @@
 ||dns2.vinc.me^
 ||dns2.workx.dev^
 ||dns2.ytpom.ru^
+||dns2.zmobiletech.com^
 ||dns2vps.porteii.com^
 ||dns3.afastserver.com^
 ||dns3.h0schi.cloud^
@@ -3284,6 +3292,7 @@
 ||fee4alpha.win^
 ||feellike.mooo.com^
 ||feelnosorry.com^
+||fei.youtop.top^
 ||feifei200x12.cf^
 ||felipefalcao.me^
 ||felipefalcao.ninja^
@@ -3674,6 +3683,7 @@
 ||imdxl.ru^
 ||imdxl.ruimdxl.ru^
 ||immich.rokian.net^
+||imperio.top^
 ||in-dns.sanselva.xyz^
 ||in02.localnet.dev^
 ||inadsware.ddns.net^
@@ -3771,6 +3781,7 @@
 ||jp.tiar.app^
 ||jp.tiarap.org^
 ||jp01.just-a-web.com^
+||jp1.dns.biuwk.com^
 ||jp1.f7b6h9.tk^
 ||jp193.flyzhouyc.win^
 ||jp2.101818.xyz^
@@ -4302,6 +4313,7 @@
 ||nwps.duckdns.org^
 ||nwps.fi^
 ||nxa.21.ax^
+||nxs.likeoo.xyz^
 ||ny.pramanik.com^
 ||ny.teradns.org^
 ||ny1.nixnet.xyz^
@@ -4709,6 +4721,7 @@
 ||sakuraknight2023.top^
 ||salvadoserver.duckdns.org^
 ||sandbox.opendns.com^
+||sanopen.duckdns.org^
 ||sao01.dnscry.pt^
 ||sarawut.ddns.net^
 ||saruman.freeddns.org^
@@ -5034,6 +5047,7 @@
 ||trovs.ru^
 ||truta.org^
 ||trytackle.ddns.net^
+||ts-dns.homeip.net^
 ||tsm01.dnscry.pt^
 ||tsr01.dnscry.pt^
 ||ttag.dns.nomu.pw^
@@ -5179,6 +5193,7 @@
 ||vernikpro.ru^
 ||victormdns.ddns.net^
 ||vie01.dnscry.pt^
+||vihoma.name^
 ||vik.ro^
 ||vikose.com.vn^
 ||villalazza.stream^
@@ -5204,6 +5219,7 @@
 ||vova.vpn.i81.ru^
 ||vovale.px.i81.ru^
 ||vovale.vpn.i81.ru^
+||voxda-dns2.duckdns.org^
 ||voyage-s01.cloudku.technology^
 ||voyage-s02.cloudku.technology^
 ||voyagerz.hopto.org^
