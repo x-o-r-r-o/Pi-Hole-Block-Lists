@@ -3,9 +3,9 @@
 ! Description: Ad networks used inside Android and iOS apps.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.19.0941
-! Last modified: 2026-12-19 09:41 UTC
-! Entries: 5442
+! Version: 2026.12.23.0955
+! Last modified: 2026-12-23 09:55 UTC
+! Entries: 5443
 !
 ! Built from these sources (see their licenses):
 !   - AdAway Default: https://adaway.org
@@ -398,6 +398,7 @@
 ||ads-resources-legacy.waze.com^
 ||ads-resources.waze.com^
 ||ads-router-noneu.truecaller.com^
+||ads-sams.roocdn.com^
 ||ads-sdk-api.ranfenghd.com^
 ||ads-sdk.mattel163.com^
 ||ads-sdk.nianticlabs.com^

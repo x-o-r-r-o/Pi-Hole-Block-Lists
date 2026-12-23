@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.22.1008
-# Last modified: 2026-12-22 10:08 UTC
-# Entries: 3372
+# Version: 2026.12.23.0955
+# Last modified: 2026-12-23 09:55 UTC
+# Entries: 3367
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -417,7 +417,6 @@
 0.0.0.0 blinklab.com
 0.0.0.0 blinkweb.com
 0.0.0.0 blizzie.net
-0.0.0.0 blltly.com
 0.0.0.0 blog-online.eu
 0.0.0.0 blog.lc
 0.0.0.0 blogcheese.com
@@ -900,7 +899,6 @@
 0.0.0.0 dontexist.com
 0.0.0.0 dontexist.net
 0.0.0.0 dontexist.org
-0.0.0.0 doodlekit.com
 0.0.0.0 doomdns.com
 0.0.0.0 doomdns.org
 0.0.0.0 doorvpn.com
@@ -1394,7 +1392,6 @@
 0.0.0.0 geobattery.com
 0.0.0.0 gerastar.ru
 0.0.0.0 getenjoyment.net
-0.0.0.0 getfile.biz
 0.0.0.0 getgrass.io
 0.0.0.0 getgrid.ai
 0.0.0.0 getmyip.com
@@ -2329,7 +2326,6 @@
 0.0.0.0 nowddns.com
 0.0.0.0 npx.de
 0.0.0.0 ns.hn
-0.0.0.0 ns01.biz
 0.0.0.0 ns01.info
 0.0.0.0 ns01.us
 0.0.0.0 ns02.biz
@@ -3349,7 +3345,6 @@
 0.0.0.0 yuichi.shop
 0.0.0.0 z.gp
 0.0.0.0 z0d.eu
-0.0.0.0 z86.ru
 0.0.0.0 za.com
 0.0.0.0 za.gp
 0.0.0.0 zabc.net
