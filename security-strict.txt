@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.23.0955
-# Last modified: 2026-12-23 09:55 UTC
-# Entries: 3367
+# Version: 2026.12.24.1048
+# Last modified: 2026-12-24 10:48 UTC
+# Entries: 3366
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -186,7 +186,6 @@
 7.je
 766.at
 7766.org
-77uam.com
 7dns.org
 7m.pl
 8.je
@@ -884,7 +883,6 @@ dnsomatic.com
 dnsoray.cn
 dnsoray.com
 dnsoray.net
-dnspod.cn
 dnsrd.com
 dnsup.net
 dnsupdate.info
@@ -1656,6 +1654,7 @@ inflict.us
 info-com.de
 info-home.de
 info.cm
+info.gf
 info.nu
 info.tm
 info24h.de
@@ -1669,6 +1668,7 @@ inkcat.net
 inmotionhosting.com
 innograph.com
 inovasi.co.id
+insidedns.com
 instantfreesite.com
 instanthq.com
 int.ps
@@ -2013,7 +2013,6 @@ luminati.io
 luminatinet.com
 lunaproxy.com
 lundellnet.com
-luzzati.com
 lyli.fi
 m-pages.com
 m.vu
@@ -2330,6 +2329,7 @@ ns01.info
 ns01.us
 ns02.biz
 ns02.info
+ns02.us
 ns1.name
 ns2.name
 ns3.name
@@ -2608,7 +2608,6 @@ reason.org.nz
 rebatesrule.net
 reco.ws
 recruitment7.com
-recyclesolutionsllc.com
 redirectme.net
 redirme.com
 redundantdns.com

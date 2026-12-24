@@ -2,9 +2,9 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.23.0955
-# Last modified: 2026-12-23 09:55 UTC
-# Entries: 9351
+# Version: 2026.12.24.1048
+# Last modified: 2026-12-24 10:48 UTC
+# Entries: 9346
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -1202,6 +1202,7 @@
 0.0.0.0 boldphoto.link
 0.0.0.0 bolstr.online
 0.0.0.0 boltsly.com
+0.0.0.0 bom.so
 0.0.0.0 bom.to
 0.0.0.0 bom88.store
 0.0.0.0 bonai.re
@@ -2548,7 +2549,6 @@
 0.0.0.0 fpis.live
 0.0.0.0 fpr.li
 0.0.0.0 fpt.one
-0.0.0.0 fptlink.com
 0.0.0.0 frama.link
 0.0.0.0 francosolerio.com
 0.0.0.0 frdm.mobi
@@ -2927,7 +2927,6 @@
 0.0.0.0 goodpics.net
 0.0.0.0 goodwinlink.com
 0.0.0.0 google-url.com
-0.0.0.0 googleidmaps.live
 0.0.0.0 goolink.cc
 0.0.0.0 goolnk.com
 0.0.0.0 gooo.to
@@ -3077,6 +3076,7 @@
 0.0.0.0 hereoo.com
 0.0.0.0 heres.link
 0.0.0.0 herff.ly
+0.0.0.0 herramientas.marketingcubano.com
 0.0.0.0 heybit.link
 0.0.0.0 heylink.me
 0.0.0.0 heylinks.de
@@ -4094,7 +4094,6 @@
 0.0.0.0 link2.pt
 0.0.0.0 link24.in
 0.0.0.0 link24.kr
-0.0.0.0 link2link.link
 0.0.0.0 link4.net
 0.0.0.0 link4earn.com
 0.0.0.0 link4u.uk
@@ -4970,7 +4969,6 @@
 0.0.0.0 muangay.info
 0.0.0.0 mub.me
 0.0.0.0 mucho.li
-0.0.0.0 muj.me
 0.0.0.0 mullin.ax
 0.0.0.0 mulltee.com
 0.0.0.0 multi.tips
@@ -5134,7 +5132,6 @@
 0.0.0.0 nearurl.com
 0.0.0.0 nectarios.info
 0.0.0.0 nefix.de
-0.0.0.0 neflixenomovies.com
 0.0.0.0 nej.md
 0.0.0.0 neo.am
 0.0.0.0 neonslug.com
@@ -5289,7 +5286,6 @@
 0.0.0.0 obank.tw
 0.0.0.0 obblink.com
 0.0.0.0 obdr.it
-0.0.0.0 obio.link
 0.0.0.0 oblino.com
 0.0.0.0 occ.li
 0.0.0.0 ock.cn
@@ -5535,6 +5531,7 @@
 0.0.0.0 payspot.pro
 0.0.0.0 pbcjtq.com
 0.0.0.0 pbs.ink
+0.0.0.0 pc-helper.xyz
 0.0.0.0 pc24.app
 0.0.0.0 pca.so
 0.0.0.0 pchome.link
@@ -5578,6 +5575,7 @@
 0.0.0.0 petir.io
 0.0.0.0 petir.vip
 0.0.0.0 petmkv.com
+0.0.0.0 petrobr.as
 0.0.0.0 petrovay.com
 0.0.0.0 pew.org
 0.0.0.0 pewrsr.ch
@@ -6354,7 +6352,6 @@
 0.0.0.0 saf.li
 0.0.0.0 safe.mn
 0.0.0.0 safeelink.com
-0.0.0.0 safelink.pengembangsebelah.com
 0.0.0.0 safelinkearn.com
 0.0.0.0 safelinking.net
 0.0.0.0 safelinku.com
@@ -6486,7 +6483,6 @@
 0.0.0.0 selfurl.xyz
 0.0.0.0 selnd.com
 0.0.0.0 semua2ada.com
-0.0.0.0 senc.in
 0.0.0.0 sendgrid.net
 0.0.0.0 sendme.help
 0.0.0.0 sendurl.me
@@ -6560,6 +6556,7 @@
 0.0.0.0 shlink.in
 0.0.0.0 shlink.io
 0.0.0.0 shlinks.site
+0.0.0.0 shln.io
 0.0.0.0 shln.me
 0.0.0.0 shlom.in
 0.0.0.0 shme.io
@@ -6868,7 +6865,6 @@
 0.0.0.0 shr.li
 0.0.0.0 shre.ink
 0.0.0.0 shrink-your-link.org
-0.0.0.0 shrink.gg
 0.0.0.0 shrink.id
 0.0.0.0 shrink.pe
 0.0.0.0 shrink2earn.net.cutestat.com
@@ -6916,7 +6912,6 @@
 0.0.0.0 shrter.de
 0.0.0.0 shrtfly.com
 0.0.0.0 shrtlink.ai
-0.0.0.0 shrtlist.com
 0.0.0.0 shrtlk.click
 0.0.0.0 shrtlnk.com
 0.0.0.0 shrtlr-two.vercel.app
@@ -7552,7 +7547,6 @@
 0.0.0.0 terakki.link
 0.0.0.0 terashort.com
 0.0.0.0 teratai888.ink
-0.0.0.0 terbar.ink
 0.0.0.0 terbukti.info
 0.0.0.0 terijoss.com
 0.0.0.0 tetherlink.us
@@ -7666,6 +7660,7 @@
 0.0.0.0 tinlyy.nl
 0.0.0.0 tinu.be
 0.0.0.0 tinurl.pro
+0.0.0.0 tiny-l.com
 0.0.0.0 tiny-link.co
 0.0.0.0 tiny-link.org
 0.0.0.0 tiny-links.com

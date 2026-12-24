@@ -3,9 +3,9 @@
 ! Description: All IP ranges announced by Bigo Technology's own network (AS10122: Bigo Live, HelloYo and other Bigo services). For router/firewall blocking, which also stops apps that bypass DNS.
 ! Format: AdGuard Home rules: block DNS answers pointing into these IP ranges
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.18.1003
-! Last modified: 2026-12-18 10:03 UTC
-! Entries: 234
+! Version: 2026.12.24.1048
+! Last modified: 2026-12-24 10:48 UTC
+! Entries: 237
 ! Source: prefixes announced by AS10122 (RIPEstat)
 
 |103.139.72.
@@ -19,6 +19,7 @@
 |164.90.106.
 |164.90.107.
 |164.90.108.
+|164.90.109.
 |164.90.111.
 |164.90.112.
 |164.90.113.
@@ -28,6 +29,7 @@
 |164.90.117.
 |164.90.121.
 |164.90.122.
+|164.90.124.
 |164.90.125.
 |164.90.126.
 |164.90.127.
@@ -73,6 +75,7 @@
 |169.136.106.
 |169.136.107.
 |169.136.108.
+|169.136.110.
 |169.136.111.
 |169.136.112.
 |169.136.113.

@@ -3,9 +3,9 @@
 ! Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.23.0955
-! Last modified: 2026-12-23 09:55 UTC
-! Entries: 5410
+! Version: 2026.12.24.1048
+! Last modified: 2026-12-24 10:48 UTC
+! Entries: 5408
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -907,7 +907,6 @@
 ||beautifullife.eu.org^
 ||beautifulthings.eu.org^
 ||bebracraft.ru^
-||bei01.dnscry.pt^
 ||belfort.fltn.us^
 ||bella.981377612.xyz^
 ||berd.moe^
@@ -1402,6 +1401,7 @@
 ||dns.adguard.beltoev.ru^
 ||dns.adguard.com^
 ||dns.adguard.kozich.net^
+||dns.adguarddns.com^
 ||dns.adnull.com^
 ||dns.adrianlam.com^
 ||dns.adriason.co.uk^
@@ -3100,7 +3100,6 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
-||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -3754,7 +3753,6 @@
 ||jjm.asia^
 ||jkdns.me^
 ||jkdsm.com^
-||jkt01.dnscry.pt^
 ||jnb01.dnscry.pt^
 ||jnb02.dnscry.pt^
 ||jnprd.com^

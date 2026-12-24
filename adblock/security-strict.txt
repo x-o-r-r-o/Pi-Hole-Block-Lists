@@ -3,9 +3,9 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.23.0955
-! Last modified: 2026-12-23 09:55 UTC
-! Entries: 3612
+! Version: 2026.12.24.1048
+! Last modified: 2026-12-24 10:48 UTC
+! Entries: 3611
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -82,6 +82,7 @@
 @@||bahn.guru^
 @@||bakugan.wiki^
 @@||bandainamcoent.asia^
+@@||base.shop^
 @@||base64.guru^
 @@||battlefield.agency^
 @@||bebraver.online^
@@ -535,6 +536,7 @@
 @@||library.lol^
 @@||libre.computer^
 @@||libreelec.wiki^
+@@||libreops.cc^
 @@||libstc.cc^
 @@||life.church^
 @@||lifetime.life^
@@ -1099,6 +1101,7 @@
 @@||yts.monster^
 @@||yume.wiki^
 @@||yz168.cc^
+@@||zagreb.lol^
 @@||zander.online^
 @@||zcyph.cc^
 @@||ze.delivery^
@@ -1279,7 +1282,6 @@
 ||7.je^
 ||766.at^
 ||7766.org^
-||77uam.com^
 ||7dns.org^
 ||7m.pl^
 ||8.je^
@@ -1940,7 +1942,6 @@
 ||dnsoray.cn^
 ||dnsoray.com^
 ||dnsoray.net^
-||dnspod.cn^
 ||dnsrd.com^
 ||dnsup.net^
 ||dnsupdate.info^
@@ -2673,6 +2674,7 @@
 ||inflict.us^
 ||info-com.de^
 ||info-home.de^
+||info.gf^
 ||info.nu^
 ||info.tm^
 ||info24h.de^
@@ -2686,6 +2688,7 @@
 ||inmotionhosting.com^
 ||innograph.com^
 ||inovasi.co.id^
+||insidedns.com^
 ||instantfreesite.com^
 ||instanthq.com^
 ||int.ps^
@@ -3014,7 +3017,6 @@
 ||luminatinet.com^
 ||lunaproxy.com^
 ||lundellnet.com^
-||luzzati.com^
 ||lyli.fi^
 ||m-pages.com^
 ||m.vu^
@@ -3309,6 +3311,7 @@
 ||ns01.info^
 ||ns01.us^
 ||ns02.info^
+||ns02.us^
 ||ns360.info^
 ||nsfera.pl^
 ||nsignal.net^
@@ -3572,7 +3575,6 @@
 ||rebatesrule.net^
 ||reco.ws^
 ||recruitment7.com^
-||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redirme.com^
 ||redundantdns.com^
