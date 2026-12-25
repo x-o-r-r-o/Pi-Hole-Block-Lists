@@ -2,9 +2,9 @@
 # Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.24.1048
-# Last modified: 2026-12-24 10:48 UTC
-# Entries: 5489
+# Version: 2026.12.25.1057
+# Last modified: 2026-12-25 10:57 UTC
+# Entries: 5484
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -110,7 +110,6 @@
 0.0.0.0 abe01.dnscry.pt
 0.0.0.0 abel.waringer-atg.de
 0.0.0.0 ablock.fuckit.ovh
-0.0.0.0 abluehope.com
 0.0.0.0 abn01.dnscry.pt
 0.0.0.0 abovetheclouds.fun
 0.0.0.0 abpvn.org
@@ -409,7 +408,6 @@
 0.0.0.0 adguard.lege.despagne.net
 0.0.0.0 adguard.lilis.xin
 0.0.0.0 adguard.llf520.dpdns.org
-0.0.0.0 adguard.londonwebnerd.cloud
 0.0.0.0 adguard.lspcr.space
 0.0.0.0 adguard.lubchenkoys.ru
 0.0.0.0 adguard.lucarius.nl
@@ -632,7 +630,6 @@
 0.0.0.0 adhome.maige.fun
 0.0.0.0 adk.qcloud.work
 0.0.0.0 adl.adfilter.net
-0.0.0.0 adl01.dnscry.pt
 0.0.0.0 admin-dns.unpak.ac.id
 0.0.0.0 admin.dotls.org
 0.0.0.0 admir21.ru
@@ -859,7 +856,6 @@
 0.0.0.0 atl01.dnscry.pt
 0.0.0.0 atlantic.dyn1.de
 0.0.0.0 atomicvps.xyz
-0.0.0.0 atris.cyou
 0.0.0.0 atsilva.link
 0.0.0.0 au-syd-w-2.nashkan.net
 0.0.0.0 au-syd-w-3.nashkan.net
@@ -1159,7 +1155,6 @@
 0.0.0.0 d.dh.ci
 0.0.0.0 d.gametechnet.com
 0.0.0.0 d.hansj.cc
-0.0.0.0 d.hxhd.cc
 0.0.0.0 d.kekew.info
 0.0.0.0 d.kekew.racing
 0.0.0.0 d.kisnet.id
@@ -1838,7 +1833,6 @@
 0.0.0.0 dns.gsmseti.net
 0.0.0.0 dns.gtnk.my.id
 0.0.0.0 dns.guard.io
-0.0.0.0 dns.guardmydns.com
 0.0.0.0 dns.guoxueziyuan.com
 0.0.0.0 dns.gupthabrothers.in
 0.0.0.0 dns.gussguss.ovh
@@ -3087,6 +3081,7 @@
 0.0.0.0 doh.one23.one
 0.0.0.0 doh.onedns.net
 0.0.0.0 doh.opendns.com
+0.0.0.0 doh.opzmdns.pp.ua
 0.0.0.0 doh.palapa.net.id
 0.0.0.0 doh.phdns1.lonet.org
 0.0.0.0 doh.phdns2.lonet.org
@@ -3148,6 +3143,7 @@
 0.0.0.0 doh.xfinity.com
 0.0.0.0 doh.xorlet.ru
 0.0.0.0 doh.xyz
+0.0.0.0 doh.yspv.ru
 0.0.0.0 doh.ywhost.com
 0.0.0.0 doh.zhongbr.uk
 0.0.0.0 doh.zknt.org
@@ -3442,7 +3438,6 @@
 0.0.0.0 gclouddns.com
 0.0.0.0 gcpddns.duckdns.org
 0.0.0.0 gcplog.seggs.cn
-0.0.0.0 gdn01.dnscry.pt
 0.0.0.0 gdns.end.pub
 0.0.0.0 ge.libaced.one
 0.0.0.0 geg01.dnscry.pt
@@ -4005,6 +4000,7 @@
 0.0.0.0 llk01.dnscry.pt
 0.0.0.0 lmkatest.ru
 0.0.0.0 loadlow.me
+0.0.0.0 local.sufly.top
 0.0.0.0 locaweb.moleniuk.com
 0.0.0.0 logs.danamas.net
 0.0.0.0 loli.sektehalodavid.click
@@ -4724,7 +4720,6 @@
 0.0.0.0 rin.sh
 0.0.0.0 rini.id.vn
 0.0.0.0 riverboat6228.ddns.net
-0.0.0.0 rix01.dnscry.pt
 0.0.0.0 rjaldorau.com
 0.0.0.0 rjmva.com
 0.0.0.0 rlobato.duckdns.org
@@ -4919,7 +4914,6 @@
 0.0.0.0 sjc01.dnscry.pt
 0.0.0.0 sjc02.dnscry.pt
 0.0.0.0 sk-bra-w-1.nashkan.net
-0.0.0.0 skg01.dnscry.pt
 0.0.0.0 skillzdns.ru
 0.0.0.0 skioso.top
 0.0.0.0 skww726.cf
@@ -5161,6 +5155,7 @@
 0.0.0.0 unasw.eu
 0.0.0.0 uncensored-dot.dnswarden.com
 0.0.0.0 uncensoreddns.org
+0.0.0.0 unfiltered.adguarddns.com
 0.0.0.0 unfiltered.joindns4.eu
 0.0.0.0 unicast.censurfridns.dk
 0.0.0.0 unicast.censurfridns.nu

@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.24.1048
-# Last modified: 2026-12-24 10:48 UTC
-# Entries: 3366
+# Version: 2026.12.25.1057
+# Last modified: 2026-12-25 10:57 UTC
+# Entries: 3369
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -596,6 +596,7 @@
 0.0.0.0 changeip.co
 0.0.0.0 changeip.co.uk
 0.0.0.0 changeip.com
+0.0.0.0 changeip.me
 0.0.0.0 changeip.name
 0.0.0.0 changeip.net
 0.0.0.0 changeip.org
@@ -1179,6 +1180,7 @@
 0.0.0.0 faststream.link
 0.0.0.0 fat-fly.com
 0.0.0.0 fatdiary.org
+0.0.0.0 fb-business.com
 0.0.0.0 fcpages.com
 0.0.0.0 fdns.uk
 0.0.0.0 fearpenguins.com
@@ -2104,6 +2106,7 @@
 0.0.0.0 mobile.web.tr
 0.0.0.0 mobinteg.com
 0.0.0.0 moneyhome.biz
+0.0.0.0 monitorip.com
 0.0.0.0 monopolepower.com
 0.0.0.0 moonangel.com
 0.0.0.0 mooo.com
