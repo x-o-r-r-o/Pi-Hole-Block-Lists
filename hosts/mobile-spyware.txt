@@ -2,9 +2,9 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.20.0925
-# Last modified: 2026-12-20 09:25 UTC
-# Entries: 3364
+# Version: 2026.12.26.1024
+# Last modified: 2026-12-26 10:24 UTC
+# Entries: 3363
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -1889,6 +1889,7 @@
 0.0.0.0 lw-c-log.lastwarapp.com
 0.0.0.0 lw-c-log.lastwarapp.net
 0.0.0.0 lxcdn.dl.files.xiaomi.net
+0.0.0.0 m-tag.tver.jp
 0.0.0.0 m.beehive.in.intl.miui.com
 0.0.0.0 m.quantcount.com
 0.0.0.0 m.vpadn.com
@@ -2346,7 +2347,6 @@
 0.0.0.0 oversea-nebula-in.heytapmobi.com
 0.0.0.0 oversea-nebula-sg.heytapmobi.com
 0.0.0.0 overseauspider.yuanshen.com
-0.0.0.0 p.sec.miui.com
 0.0.0.0 p.statp.com
 0.0.0.0 p.www.xiaomi.com
 0.0.0.0 p16-ad.byteoversea.com
@@ -2559,7 +2559,6 @@
 0.0.0.0 rtlog16-normal-useast8.tiktokv.us
 0.0.0.0 rtlog16-normal-useast8.us.tiktokv.com
 0.0.0.0 rtlog16-normal-useastred.tiktokv.eu
-0.0.0.0 rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 0.0.0.0 rtlog16-normal-zr-alisg.tiktokv.com
 0.0.0.0 rtlog16-normal-zr-useast1a.tiktokv.com
 0.0.0.0 rtlog16-normal-zr.tiktokv.com

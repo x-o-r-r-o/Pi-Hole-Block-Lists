@@ -3,9 +3,9 @@
 ! Description: Ad networks used inside Android and iOS apps.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.23.0955
-! Last modified: 2026-12-23 09:55 UTC
-! Entries: 5443
+! Version: 2026.12.26.1024
+! Last modified: 2026-12-26 10:24 UTC
+! Entries: 5470
 !
 ! Built from these sources (see their licenses):
 !   - AdAway Default: https://adaway.org
@@ -97,6 +97,7 @@
 ||acjs.aliyun.com^
 ||aclickoooo.host^
 ||acme.tango.me^
+||acobt.tech^
 ||activemetering.com^
 ||activity.browser.intl.miui.com^
 ||ad-api.4pyun.com^
@@ -115,6 +116,9 @@
 ||ad-exchange.toast.com^
 ||ad-files.4pyun.com^
 ||ad-files.classting.com^
+||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
+||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
+||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^
 ||ad-im-cmg.streamguys1.com^
 ||ad-maven.com^
 ||ad-mediation.tuanguwen.com^
@@ -174,6 +178,7 @@
 ||ad.monetate.net^
 ||ad.mrtnsvr.com^
 ||ad.myinstashot.com^
+||ad.nbxskeji.com^
 ||ad.nvdvr.cn^
 ||ad.ohmyad.co^
 ||ad.org.vn^
@@ -1589,6 +1594,7 @@
 ||c.etoolads.cn^
 ||c.fqtag.com^
 ||c.ftstats.com^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.go-mpulse.net^
 ||c.isdspeed.qq.com^
@@ -1609,6 +1615,7 @@
 ||c2.taboola.com^
 ||c2i.startappnetwork.com^
 ||c2s.startappnetwork.com^
+||c3.gdt.qq.com^
 ||c3.myapkcdn.in^
 ||c3.taboola.com^
 ||c8.net.ua^
@@ -1854,6 +1861,7 @@
 ||choices.truste.com^
 ||ci.iasds01.com^
 ||ciq.dmpxs.com^
+||cizaa.tech^
 ||cj.mplxtms.com^
 ||ck.connatix.com^
 ||cks.connatix.com^
@@ -1959,6 +1967,7 @@
 ||commercial.shouji.360.cn^
 ||communicate.gimbal.com^
 ||community.service.signalr.net^
+||companinons.site^
 ||company-target.com^
 ||compass-allbids.deliverimp.com^
 ||compass-errors.deliverimp.com^
@@ -2026,6 +2035,7 @@
 ||cp.pushwoosh.com^
 ||cpactions.com^
 ||cpc-service-square.aiclk.com^
+||cpmmax.site^
 ||cpmrocket.com^
 ||cpmstar.com^
 ||cpro.baidustatic.com^
@@ -2088,6 +2098,7 @@
 ||d.la1-c2-iad.salesforceliveagent.com^
 ||d.mob.com^
 ||d.monetate.net^
+||d10sbd116h2zht.cloudfront.net^
 ||d19xf4taj229i8.cloudfront.net^
 ||d1tru86qrby720.cloudfront.net^
 ||d1zkodo2u3p4pe.cloudfront.net^
@@ -2155,6 +2166,7 @@
 ||debojuagug1sf.cloudfront.net^
 ||decide.mixpanel.com^
 ||decision.taplytics.com^
+||deepads.ru^
 ||deeplink.mobileapptracking.com^
 ||delivery-cdn-cf.adswizz.com^
 ||delivery.advanseads.com^
@@ -2641,6 +2653,7 @@
 ||hearst.gscontxt.net^
 ||heatmobi.offerstrack.net^
 ||hellay.net^
+||hely.tech^
 ||hexagon-analytics.com^
 ||heyzap.com^
 ||hghit.com^
@@ -3337,6 +3350,7 @@
 ||min.admicro.vn^
 ||mini-prog-drm.vodplayvideo.net^
 ||mintegral.com^
+||miskyc.tech^
 ||mission-pub.smart-tv.cn^
 ||miui-fxcse.avlyun.com^
 ||mixadvert.com^
@@ -3606,12 +3620,14 @@
 ||offerwall-adnative.com^
 ||offerwall.yandex.net^
 ||ogads-pa.clients6.google.com^
+||okvmm.tech^
 ||olc.yodo1api.com^
 ||omgmta.play.aiseet.atianqi.com^
 ||omgmta.qq.com^
 ||omtrdc.net^
 ||onclickads.net^
 ||onedrive.su^
+||onegg.site^
 ||oneid.mmstat.com^
 ||onepush.query.yahoo.com^
 ||onetag-geo.s-onetag.com^
@@ -3730,6 +3746,7 @@
 ||pca.admarketplace.net^
 ||pcdn.xmcdn.com^
 ||pcdn.yximgs.com^
+||pckqac.tech^
 ||pclick.yahoo.com^
 ||pcm-img.zhls.qq.com^
 ||pd.sharethis.com^
@@ -4027,6 +4044,7 @@
 ||reporo.net^
 ||report.appmetrica.yandex.net^
 ||report.dxunion.cn^
+||report.shunchangzhixing.com^
 ||report.tencentmusic.com^
 ||report.tv.kohesport.qq.com^
 ||reporting.tapstream.com^
@@ -4227,6 +4245,7 @@
 ||sd.sharethis.com^
 ||sdk-02.moengage.com^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-api.kidoz.net^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk-cdn.optimove.net^
@@ -4350,6 +4369,7 @@
 ||serverside4285.tagcommander.com^
 ||service-ad-image-ga.prd.pluto.tv^
 ||service-ad-impression-proxy.clusters.pluto.tv^
+||service-ads-api.tver.jp^
 ||service.changhong.upgrade2.huan.tv^
 ||service.maxymiser.net^
 ||service.vmos.cn^
@@ -4470,7 +4490,6 @@
 ||snrtp-cdn.marketo.com^
 ||snrtp1.marketo.com^
 ||snssdk1233.onelink.me^
-||sober.hely.tech^
 ||socdm.com^
 ||socialcanvas-cdn.kargo.com^
 ||sociaplus.com^
@@ -4534,6 +4553,7 @@
 ||st.dynamicyield.com^
 ||staging-notify.sec.miui.com^
 ||staging-tlx.3lift.com^
+||stamye.tech^
 ||startappexchange.com^
 ||startappservice.com^
 ||startup-mobile.ap.yandex-net.ru^
@@ -4650,6 +4670,7 @@
 ||su.addthis.com^
 ||sube.puwangkj.com^
 ||success.ctobsnssdk.com^
+||successwe.site^
 ||sulake.pushwoosh.com^
 ||sumatoad.com^
 ||sumome.com^
@@ -4863,6 +4884,7 @@
 ||tkportal.aotter.net^
 ||tls.dxsvr.com^
 ||tlx.3lift.com^
+||tm.sigmob.cn^
 ||tm1.hoiplay.com^
 ||tmead.y.qq.com^
 ||tmeadcomm.y.qq.com^
@@ -4894,6 +4916,7 @@
 ||tools.3g.qq.com^
 ||top-fwz1.mail.ru^
 ||topapps-func.pinsightmedia.com^
+||topnotchs.tech^
 ||toponadss.com^
 ||toyota.vo.llnwd.net^
 ||tp-emea.exactag.com^
@@ -4904,7 +4927,6 @@
 ||tr-romsp-unifyconfig.vivoglobal.com^
 ||tr-st-sl.vivoglobal.com^
 ||tr-vcode-od.vivoglobal.com^
-||tr.acobt.tech^
 ||tr.blismedia.com^
 ||tr.snapchat.com^
 ||tr2.smarterhq.io^
@@ -5020,6 +5042,7 @@
 ||trinitymirror.grapeshot.co.uk^
 ||trk-int.addealsnetwork.com^
 ||trk.apperol.com^
+||trk.appleads.ru^
 ||trk.atomex.net^
 ||trk.clinch.co^
 ||trk.games-to-run123.com^
@@ -5034,6 +5057,7 @@
 ||truex.com^
 ||truoptik.com^
 ||ts166.net^
+||tstatic.66mobi.com^
 ||ttplugins.ttpsdk.info^
 ||tubemogul.com^
 ||tuiguang.meitu.com^
@@ -5079,6 +5103,7 @@
 ||ujm.hansel.io^
 ||uk-script.dotmetrics.net^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulogjs.gifshow.com^
 ||ulogs.umeng.com^
 ||ultraadserver.com^
@@ -5099,6 +5124,7 @@
 ||unimhk.com^
 ||union-mlog.bigda.com^
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
+||union.eff.qq.com^
 ||unity-imp.aarki.net^
 ||unityads.unity3d.com^
 ||unityads.unity3d.com.edgekey.net^
@@ -5173,6 +5199,7 @@
 ||v2mi.gdt.qq.com^
 ||v3-ad.video.yximgs.com^
 ||v3.gdt.qq.com^
+||v3mi.gdt.qq.com^
 ||v6analytics.htmedia.in.edgekey.net^
 ||v8.analytics.pinsightmedia.com^
 ||vads.net.vn^

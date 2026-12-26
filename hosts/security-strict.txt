@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.25.1057
-# Last modified: 2026-12-25 10:57 UTC
+# Version: 2026.12.26.1024
+# Last modified: 2026-12-26 10:24 UTC
 # Entries: 3369
 #
 # Built from these sources (see their licenses):
@@ -195,7 +195,6 @@
 0.0.0.0 85d.de
 0.0.0.0 8800.org
 0.0.0.0 8866.org
-0.0.0.0 88zkt.com
 0.0.0.0 89q.sk
 0.0.0.0 8c8.de
 0.0.0.0 9.je
@@ -293,6 +292,7 @@
 0.0.0.0 anondns.net
 0.0.0.0 anschauen.in
 0.0.0.0 anschiessen.de
+0.0.0.0 antongorbunov.com
 0.0.0.0 any64.de
 0.0.0.0 anyhub.net
 0.0.0.0 anyitsolution.com

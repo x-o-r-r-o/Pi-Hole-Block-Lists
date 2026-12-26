@@ -2,9 +2,9 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.25.1057
-# Last modified: 2026-12-25 10:57 UTC
-# Entries: 9339
+# Version: 2026.12.26.1024
+# Last modified: 2026-12-26 10:24 UTC
+# Entries: 9338
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -60,6 +60,7 @@
 0.0.0.0 13k.nz
 0.0.0.0 15.tn
 0.0.0.0 166.lv
+0.0.0.0 1699.one
 0.0.0.0 173ch1.org
 0.0.0.0 17mimei.club
 0.0.0.0 19081.com
@@ -891,7 +892,6 @@
 0.0.0.0 b1url.com
 0.0.0.0 b23.ru
 0.0.0.0 b23.tv
-0.0.0.0 b2g.tech
 0.0.0.0 b2n.ir
 0.0.0.0 b2s.io
 0.0.0.0 b2u.io
@@ -1651,6 +1651,7 @@
 0.0.0.0 cnn.it
 0.0.0.0 cnnmon.ie
 0.0.0.0 cnvrge.co
+0.0.0.0 cnz.ir
 0.0.0.0 coachingtree.com
 0.0.0.0 coba.la
 0.0.0.0 cockroa.ch
@@ -1685,6 +1686,7 @@
 0.0.0.0 convertcase.org
 0.0.0.0 converterpanda.com
 0.0.0.0 convertloom.com
+0.0.0.0 conviva.live
 0.0.0.0 cookcenter.info
 0.0.0.0 coop.uk
 0.0.0.0 coopurl.com
@@ -4466,7 +4468,6 @@
 0.0.0.0 lnk.tu-bs.de
 0.0.0.0 lnk.ua
 0.0.0.0 lnk.vn
-0.0.0.0 lnk2.im
 0.0.0.0 lnk2.ro
 0.0.0.0 lnkd.in
 0.0.0.0 lnkdin.link
@@ -5799,6 +5800,7 @@
 0.0.0.0 puri.na
 0.0.0.0 purl.redcross.ca
 0.0.0.0 purls.eu
+0.0.0.0 pushlimit.org
 0.0.0.0 putar.link
 0.0.0.0 putar.win
 0.0.0.0 puugs.com
@@ -5969,6 +5971,7 @@
 0.0.0.0 quiturl.com
 0.0.0.0 quiturl.net
 0.0.0.0 qulixe.com
+0.0.0.0 qurrl.ink
 0.0.0.0 qut.to
 0.0.0.0 qutt.me
 0.0.0.0 qutt.us
@@ -6549,7 +6552,6 @@
 0.0.0.0 shlink-app.ifo.am
 0.0.0.0 shlink.in
 0.0.0.0 shlink.io
-0.0.0.0 shlinks.site
 0.0.0.0 shln.io
 0.0.0.0 shln.me
 0.0.0.0 shlom.in
@@ -6797,7 +6799,6 @@
 0.0.0.0 shorts.codes
 0.0.0.0 shortshare.app
 0.0.0.0 shortslinks.com
-0.0.0.0 shortslinks.site
 0.0.0.0 shortstat.com
 0.0.0.0 shortster.net
 0.0.0.0 shortswitch.com
@@ -8054,6 +8055,7 @@
 0.0.0.0 u4r.net
 0.0.0.0 u4y.ch
 0.0.0.0 u6e.de
+0.0.0.0 u99.pro
 0.0.0.0 u9x.wtf
 0.0.0.0 uabio.me
 0.0.0.0 uafly.co
@@ -8130,7 +8132,6 @@
 0.0.0.0 unlockflowurls.com
 0.0.0.0 unnajd.com
 0.0.0.0 unp.my.id
-0.0.0.0 unpixly.com
 0.0.0.0 unsololink.com
 0.0.0.0 unsp1ash.net
 0.0.0.0 unspalsh.net
@@ -8152,7 +8153,6 @@
 0.0.0.0 upld.in
 0.0.0.0 uplifter.ai
 0.0.0.0 upmchp.us
-0.0.0.0 upriserz.link
 0.0.0.0 upstriderlinks.com
 0.0.0.0 upt.sh
 0.0.0.0 uptolink1.com
@@ -9024,7 +9024,6 @@
 0.0.0.0 xoxourl.com
 0.0.0.0 xozap.com
 0.0.0.0 xplinks.com
-0.0.0.0 xpol.com.tr
 0.0.0.0 xpr.li
 0.0.0.0 xprt.re
 0.0.0.0 xqr.ai

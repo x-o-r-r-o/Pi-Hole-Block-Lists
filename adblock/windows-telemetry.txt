@@ -3,9 +3,9 @@
 ! Description: Microsoft data collection from Windows and Office. Windows Update and Office keep working.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.19.0941
-! Last modified: 2026-12-19 09:41 UTC
-! Entries: 401
+! Version: 2026.12.26.1024
+! Last modified: 2026-12-26 10:24 UTC
+! Entries: 399
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Native Tracker: Windows/Office: https://github.com/hagezi/dns-blocklists
@@ -232,7 +232,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
@@ -246,7 +245,6 @@
 ||nexxtv-events.servicebus.windows.net^
 ||noc-visio-telemetry.officeapps.live.com^
 ||o.xbox.com^
-||o365diagtelemetry.trafficmanager.net^
 ||oca.microsoft.com^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^

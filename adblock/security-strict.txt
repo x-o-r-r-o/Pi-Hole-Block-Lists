@@ -3,8 +3,8 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.25.1057
-! Last modified: 2026-12-25 10:57 UTC
+! Version: 2026.12.26.1024
+! Last modified: 2026-12-26 10:24 UTC
 ! Entries: 3614
 !
 ! Built from these sources (see their licenses):
@@ -232,6 +232,7 @@
 @@||debloat.win^
 @@||deco.site^
 @@||deltarune.wiki^
+@@||deportelibres.shop^
 @@||der-marmeladenladen.shop^
 @@||derweinladen.shop^
 @@||dhilosnetworks.cc^
@@ -904,6 +905,7 @@
 @@||spaceforce.ink^
 @@||spankbang.party^
 @@||sparepartservice.shop^
+@@||speedwaymanager.online^
 @@||spiegel.work^
 @@||spook.boo^
 @@||spotim.market^
@@ -1292,7 +1294,6 @@
 ||85d.de^
 ||8800.org^
 ||8866.org^
-||88zkt.com^
 ||89q.sk^
 ||8c8.de^
 ||9.je^
@@ -1390,6 +1391,7 @@
 ||anondns.net^
 ||anschauen.in^
 ||anschiessen.de^
+||antongorbunov.com^
 ||any64.de^
 ||anyhub.net^
 ||anyitsolution.com^
