@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.27.1044
-# Last modified: 2026-12-27 10:44 UTC
-# Entries: 3368
+# Version: 2026.12.28.1156
+# Last modified: 2026-12-28 11:56 UTC
+# Entries: 3370
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -2525,6 +2525,7 @@ portal.lc
 portchecktool.com
 portfwd.com
 portmap.host
+portrelay.com
 pory.app
 possessed.us
 pp.ua
@@ -3235,6 +3236,7 @@ whyboner.com
 whyi.org
 wicp.net
 wicp.vip
+wificam.org
 wifizone.org
 wikaba.com
 wiki.gd

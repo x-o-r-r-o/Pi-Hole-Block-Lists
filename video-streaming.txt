@@ -2,9 +2,9 @@
 # Description: Netflix, Disney+, Prime Video, Hulu, Max, Paramount+, Peacock, Shahid, OSN+, STARZPLAY, Viu, iQIYI, WeTV, Crunchyroll, Tubi, Pluto TV, JioHotstar, ZEE5, Sony LIV, Twitch, Kick, Apple TV+.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.20.0925
-# Last modified: 2026-12-20 09:25 UTC
-# Entries: 12715
+# Version: 2026.12.28.1156
+# Last modified: 2026-12-28 11:56 UTC
+# Entries: 12737
 #
 # Built from these sources (see their licenses):
 #   - Video streaming servers (researched app domains + Certificate Transparency discovery): https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists/blob/master/apps/video-streaming.json
@@ -2804,6 +2804,7 @@ atve.tv.apple.com
 audience-pccw.viu.com
 audience-staging.sonyliv.com
 audience.sonyliv.com
+audit-service-cdn.cms-stag.sonyliv.com
 audit-service-internal.cms-dev.sonyliv.com
 audit-service.cms-dev.sonyliv.com
 aug07-2023-1.ias.wetv.vip
@@ -5581,12 +5582,24 @@ dash.qapro42.lv3.cdn.hbomax.com
 data-api-dsc.dev.et.crunchyroll.com
 data-api-dsc.et.crunchyroll.com
 data-api.dev.et.crunchyroll.com
+data-store-1-b2b-cdn.cms-stag.sonyliv.com
+data-store-1-b2b-internal-cdn.cms-dev.sonyliv.com
+data-store-1-b2b-internal-cdn.cms-stag.sonyliv.com
+data-store-1-b2b-internal.cms-stag.sonyliv.com
+data-store-1-b2b.cms-stag.sonyliv.com
+data-store-1-b2c-cdn.cms-stag.sonyliv.com
+data-store-1-b2c-internal-cdn.cms-dev.sonyliv.com
+data-store-1-b2c-internal-cdn.cms-stag.sonyliv.com
+data-store-1-b2c-internal.cms-stag.sonyliv.com
+data-store-1-b2c.cms-stag.sonyliv.com
 data-store-1-cdn.cms-dev.sonyliv.com
 data-store-1-internal-cdn.cms-dev.sonyliv.com
 data-store-1-internal.cms-dev.sonyliv.com
 data-store-1-internal.cms-stag.sonyliv.com
 data-store-1.cms-dev.sonyliv.com
 data-store-4-internal-cdn.cms-dev.sonyliv.com
+data-store-4-internal.cms-dev.sonyliv.com
+data-store-4-internal.cms-stag.sonyliv.com
 data-store-4.cms-dev.sonyliv.com
 data-store-cdn.cms-dev.sonyliv.com
 data-store-internal-cdn.cms-dev.sonyliv.com
@@ -6063,6 +6076,7 @@ drm.video.iqiyi.com
 drml-video.iq.com
 drona.zee5.com
 drstone.crunchyroll.com
+ds-b2c.cms-stag.sonyliv.com
 ds.amazonvideo.com
 ds.api.amazonvideo.com
 dse.netflix.com
@@ -7233,6 +7247,7 @@ image-metadata-cloud-cdn.cms-dev.sonyliv.com
 image-metadata-cloud.cms-dev.sonyliv.com
 image-resizer-cloud-cdn.cms-dev.sonyliv.com
 image-resizer-cloud-internal-cdn.cms-dev.sonyliv.com
+image-resizer-cloud-sprite.cms-stag.sonyliv.com
 image-resizer-cloud.cms-dev.sonyliv.com
 image-upload-cloud-cdn.cms-dev.sonyliv.com
 image-upload-cloud.cms-dev.sonyliv.com
@@ -9082,6 +9097,9 @@ paramountplus.com
 partner-api.ds.hbo.com
 partner-catalog-cdn.cms-dev.sonyliv.com
 partner-catalog.cms-dev.sonyliv.com
+partner-cdf-cdn.cms-stag.sonyliv.com
+partner-cdf-internal.cms-stag.sonyliv.com
+partner-cdf.cms-stag.sonyliv.com
 partner-config-cdn.cms-dev.sonyliv.com
 partner-config.cms-dev.sonyliv.com
 partner-contentutility.sonyliv.com
@@ -10616,6 +10634,10 @@ sony-web-ui.uat.edge-dev.sonyliv.com
 sony-xbox-ui-cdn.edge-dev.sonyliv.com
 sony-xbox-ui.edge-dev.sonyliv.com
 sony-xbox-ui.edge-stag.sonyliv.com
+sonyliv-intent-engine-internal.cms-dev.sonyliv.com
+sonyliv-reco-data-internal.cms-stag.sonyliv.com
+sonyliv-reco-engine-internal.cms-dev.sonyliv.com
+sonyliv-reco-engine-internal.cms-stag.sonyliv.com
 sonyliv.com
 sonylivmx.sonyliv.com
 sonylivmxdrm.sonyliv.com

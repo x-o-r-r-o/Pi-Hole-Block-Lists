@@ -3,9 +3,9 @@
 ! Description: VPNs, web proxies and encrypted-DNS services that people use to get around blocking. Use with the other lists to stop bypassing (may block a work VPN).
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.27.1044
-! Last modified: 2026-12-27 10:44 UTC
-! Entries: 18676
+! Version: 2026.12.28.1156
+! Last modified: 2026-12-28 11:56 UTC
+! Entries: 18663
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi DoH/VPN/Proxy Bypass: https://github.com/hagezi/dns-blocklists
@@ -870,7 +870,6 @@
 ||80.theartieschaffer.com^
 ||800vpns.com^
 ||81.brudnowski.eu^
-||815moniquelane.cfd^
 ||81i5s2ct.com^
 ||81xyz.brudnowski.eu^
 ||820vpn.tk^
@@ -3931,6 +3930,7 @@
 ||cosmo.info.north-kazakhstan.su.cdn.cloudflare.net^
 ||cosmohacker.space^
 ||cossxiu.ga^
+||counttimes.online^
 ||couplesow.com^
 ||coverproxy.com^
 ||covertproxy.com^
@@ -6159,7 +6159,6 @@
 ||dns.usualposts.xyz^
 ||dns.vaguthu.mv^
 ||dns.vaioswolke.xyz^
-||dns.valbatos.pro.vn^
 ||dns.valconnect.ru^
 ||dns.vancrafter.click^
 ||dns.vault-101.net^
@@ -6718,6 +6717,7 @@
 ||doh.nic.lv^
 ||doh.niyaru.xyz^
 ||doh.niyawe.de^
+||doh.nudns.com^
 ||doh.oco-lae.my.id^
 ||doh.one23.one^
 ||doh.opzmdns.pp.ua^
@@ -6774,7 +6774,6 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
-||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -7121,7 +7120,6 @@
 ||e.cpfrx.info^
 ||e0f.cx^
 ||e105l6mnx3.execute-api.eu-west-3.amazonaws.com^
-||e23a.mooo.com^
 ||e3ac1a31c1e0af5dfb466a96185dcb6857ae9751.com^
 ||e5e8c12377d6919126cc1ba7be0c410e.top^
 ||e5v4.duckdns.org^
@@ -7455,7 +7453,6 @@
 ||endis.niggersbigballs.xyz^
 ||endis.org^
 ||endis.org.cdn.cloudflare.net^
-||endis.rest^
 ||endis.ydns.eu^
 ||endiscracker.loseyourip.com^
 ||energent.ai^
@@ -8600,10 +8597,7 @@
 ||genmirror.com^
 ||genscorp.es^
 ||geo.keepsolidcdn.com^
-||geo.metryislife.bostoncareercounselor.com^
 ||geoguessr.lol^
-||geom.etryislife.bostoncareercounselor.com^
-||geometry.islife.bostoncareercounselor.com^
 ||geometrycalculatorhelprvhs.college^
 ||geometryislife.bostoncareercounselor.com^
 ||geonix.com^
@@ -9723,6 +9717,7 @@
 ||hshh.org^
 ||hsselite.com^
 ||hsu.plus^
+||hsy.t767.cn^
 ||hsyun.cloud^
 ||hsyun.io^
 ||ht-123.xyz^
@@ -9764,6 +9759,7 @@
 ||httpdns.platform.dbankcloud.com^
 ||httpdns.pro^
 ||httpdns.push.oppomobile.com^
+||httpdns.seabank.co.id^
 ||httpdns.volcengineapi.com^
 ||httpdns.yunxindns.com^
 ||httpdns.zhihu.com^
@@ -11130,7 +11126,6 @@
 ||ledns.eu^
 ||leecurrylawfirm.com^
 ||leekemx.com^
-||leevpn.help^
 ||leeway.uz^
 ||lefkologicvpn.com^
 ||lefly.cloud^
@@ -11565,7 +11560,6 @@
 ||mathhomeworkplus.chickenkiller.com^
 ||mathisawesome.lol^
 ||mathisl.ife.bostoncareercounselor.com^
-||mathisli.fe.bostoncareercounselor.com^
 ||mathislif.e.bostoncareercounselor.com^
 ||mathislife.bostoncareercounselor.com^
 ||mathisveryfun.theworkpc.com^
@@ -11777,6 +11771,7 @@
 ||mockblock.com^
 ||moct.cloud^
 ||modern-vpn.info^
+||moderninspo.icu^
 ||modernvpn.info^
 ||modvix.org^
 ||moeu01.com^
@@ -12316,6 +12311,7 @@
 ||next.miao.ninja^
 ||nextcloud.d-alahmad.de^
 ||nextdns.io^
+||nextlink.shop^
 ||nexus-is.onthewifi.com^
 ||nexusproxy.h4ck.me^
 ||nexusproxy.shop^
@@ -13255,8 +13251,6 @@
 ||planetfree-vpn.com^
 ||planetvpn-cdn.xyz^
 ||planetvpn-free.net^
-||planetvpn-rus.com^
-||planetvpn-rus.net^
 ||planetvpn.app^
 ||planetvpn.cloud^
 ||planetvpn.club^
@@ -13799,7 +13793,6 @@
 ||prysiazhniuk.pp.ua^
 ||ps-tel-w-2.nashkan.net^
 ||ps1.modr.club^
-||psecurly-by-void.bostoncareercounselor.com^
 ||psifa.com^
 ||psiphon.ca^
 ||psiphon3.com^
@@ -13820,6 +13813,7 @@
 ||public-dns.yusaku.uk^
 ||public-is-wonderful.publicvm.com^
 ||public-rdns.com^
+||public.deepdns.net^
 ||publicdnsserver.com^
 ||publique.gouasmi.site^
 ||pubproxy.com^
@@ -13975,7 +13969,6 @@
 ||quentaviro.xyz^
 ||query.hdns.io^
 ||query.mobyds.com^
-||quesosrammerhaha.l5.ca^
 ||quic.lol^
 ||quick-vpn.info^
 ||quickbypass.com^
@@ -14094,6 +14087,7 @@
 ||rateavon.je^
 ||ratecuts.us^
 ||rauladguard.online^
+||ravoapp.com^
 ||ray1.wewa.work^
 ||ray3.wewa.work^
 ||rayneau.fr^
@@ -14552,7 +14546,6 @@
 ||schoolwork.broomleigh.org^
 ||schooxy.com^
 ||schulhelfer-mathe-deutsch.de^
-||scien.ceislife.bostoncareercounselor.com^
 ||scienc.eislife.bostoncareercounselor.com^
 ||science.islife.bostoncareercounselor.com^
 ||science.mathforkids.buzz.cdn.cloudflare.net^
@@ -15304,6 +15297,7 @@
 ||studioexpresstt.com^
 ||study.englishpapers.online^
 ||study.wiki-edu.xyz.cdn.cloudflare.net^
+||studystuff.bostoncareercounselor.com^
 ||studysurf.com^
 ||stufy.englishpapers.online^
 ||stun.su^
@@ -15639,7 +15633,6 @@
 ||thanostheoldgrapeguy.lbry.ru^
 ||thatkill-usvpns.tk^
 ||thatkillusvpns.tk^
-||thatswhattheywantyoutothink.bostoncareercounselor.com^
 ||the-cloak.com^
 ||the-social-proxy.com^
 ||the.simplecharity.com^
@@ -15838,7 +15831,6 @@
 ||tomasvpn.pro^
 ||tommattinglyda.site^
 ||tonvpn.com^
-||toocoolforschool.donhoo.com^
 ||toolara.net^
 ||toolcio.com^
 ||tools.development.sanluix.org^
@@ -15983,6 +15975,7 @@
 ||truffled.aukak.workers.dev^
 ||truffled.lol^
 ||truffled.lol.cdn.cloudflare.net^
+||truffled.lualol.com^
 ||truffled.pages.dev^
 ||trumpvpn.online^
 ||trunklease.com^
@@ -16755,6 +16748,7 @@
 ||viuapi.com^
 ||vivaspeer.org^
 ||vivid-bison.com^
+||vividbloomco.com^
 ||vkrysk.space^
 ||vlad1.cryptoguard.su^
 ||vladpro.ru^
@@ -17396,10 +17390,8 @@
 ||vpnroutiney.tk^
 ||vpnroutineys.tk^
 ||vpnroutineyusa.tk^
-||vpnru.help^
 ||vpnruler.info^
 ||vpnruler.tk^
-||vpnrussia.help^
 ||vpnrussia.ru^
 ||vpns.best^
 ||vpns.help^
@@ -17547,7 +17539,6 @@
 ||vps-1a.rokian.net^
 ||vps-1b.rokian.net^
 ||vps-1f675aa1.vps.ovh.us^
-||vps-3183c6bd.vps.ovh.ca^
 ||vps-33e5a7f3.vps.ovh.us^
 ||vps-d38e82a1.vps.ovh.us^
 ||vps-ovh.pb2004.pl^
@@ -17683,7 +17674,6 @@
 ||wearproxy.com^
 ||weather-doc.com^
 ||weathercloudapp.com^
-||web-letsvpn.org^
 ||web-proxy.site^
 ||web-rated.ie^
 ||web.artweb.website.cdn.cloudflare.net^
@@ -17828,7 +17818,6 @@
 ||wikipeter.me^
 ||wikivpn.org^
 ||wiksa.com^
-||wildcard.thetravelingtourguide.com^
 ||wildfirethreatusvpn.tk^
 ||wildfirethreatusvpns.tk^
 ||wildfirethreatusvpns7.tk^
@@ -17974,7 +17963,6 @@
 ||wwwportal.app.dontdrinkthekoolaid.duckdns.org^
 ||wwwportal.dontdrinkthekoolaid.duckdns.org^
 ||wwww-mmmm-1424.easterndns.com^
-||wwww.o.bostoncareercounselor.com^
 ||wxxs290.com^
 ||wycloudjs.com^
 ||wyrhub.xyz^
@@ -18563,7 +18551,6 @@
 ||zenithgravity.com^
 ||zenkk0cd.info^
 ||zenmate.com^
-||zenmatevpn.help^
 ||zenovus.space^
 ||zenrows.com^
 ||zenshield.com^
