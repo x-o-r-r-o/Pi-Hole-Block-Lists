@@ -2,9 +2,9 @@
 # Description: Ad networks used inside Android and iOS apps.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.26.1024
-# Last modified: 2026-12-26 10:24 UTC
-# Entries: 8382
+# Version: 2026.12.29.1112
+# Last modified: 2026-12-29 11:12 UTC
+# Entries: 8398
 #
 # Built from these sources (see their licenses):
 #   - AdAway Default: https://adaway.org
@@ -790,7 +790,6 @@
 0.0.0.0 ads.flurry.com
 0.0.0.0 ads.fotoable.com
 0.0.0.0 ads.glispa.com
-0.0.0.0 ads.google.cn
 0.0.0.0 ads.google.com
 0.0.0.0 ads.heytapmobi.com
 0.0.0.0 ads.heyzap.com
@@ -930,7 +929,6 @@
 0.0.0.0 adse.ximalaya.com
 0.0.0.0 adsebs.ximalaya.com
 0.0.0.0 adsee.jp
-0.0.0.0 adsense.google.cn
 0.0.0.0 adserve.work
 0.0.0.0 adserver-1277986481.ap-northeast-1.elb.amazonaws.com
 0.0.0.0 adserver-2084671375.us-east-1.elb.amazonaws.com
@@ -1339,6 +1337,7 @@
 0.0.0.0 analytics.tout.com
 0.0.0.0 analytics.tresensa.com
 0.0.0.0 analytics.twitter.com
+0.0.0.0 analytics.us.tiktok.com
 0.0.0.0 analytics.vendemore.com
 0.0.0.0 analytics.webads.eu
 0.0.0.0 analytics.wildtangent.com
@@ -2114,6 +2113,7 @@
 0.0.0.0 bdapi-in-ads.realmemobile.com
 0.0.0.0 bdapi.ads.oppomobile.com
 0.0.0.0 bdcdncnc.inter.71edge.com
+0.0.0.0 bdlog.tanx.com
 0.0.0.0 be-gmtdmp.mookie1.com
 0.0.0.0 be-ms.teads.tv
 0.0.0.0 be.durationmedia.net
@@ -2208,7 +2208,6 @@
 0.0.0.0 bis.vidazoo.com
 0.0.0.0 bisdr.vidazoo.com
 0.0.0.0 bitmedianetwork.com
-0.0.0.0 biz.weibo.com
 0.0.0.0 bizographics.com
 0.0.0.0 bj-td-menta-01-callback.advlion.com
 0.0.0.0 bj.ad.track.66mobi.com
@@ -2247,6 +2246,7 @@
 0.0.0.0 boost.mobileposse.com
 0.0.0.0 boostads.net
 0.0.0.0 bootpreload.uve.weibo.com
+0.0.0.0 bootrealtime.uve.weibo.com
 0.0.0.0 bootstrap.upsight-api.com
 0.0.0.0 boxoffice.urbanairship.com
 0.0.0.0 bp.adkmob.com
@@ -2257,6 +2257,7 @@
 0.0.0.0 brand-sdk.kmsmep.com
 0.0.0.0 brandadsstatic.vivo.com.cn
 0.0.0.0 brands.kmsmep.com
+0.0.0.0 brandvideo.biz.weibo.com
 0.0.0.0 braze.com
 0.0.0.0 brealtime.com
 0.0.0.0 bridge.beteen.tech
@@ -2722,6 +2723,7 @@
 0.0.0.0 chat1.jd.com
 0.0.0.0 chavoads.com
 0.0.0.0 check.rayjump.com
+0.0.0.0 cheka.biz.weibo.com
 0.0.0.0 chi.outbrain.com
 0.0.0.0 chidc2.outbrain.org
 0.0.0.0 chiq-cloud.com
@@ -3610,6 +3612,7 @@
 0.0.0.0 evt.undertone.com
 0.0.0.0 evtvpaid.bfmio.com
 0.0.0.0 ewr-rtb1.rfihub.com
+0.0.0.0 ex.m.jd.com
 0.0.0.0 exacttargetapis.com
 0.0.0.0 exapi-eu.rubiconproject.com
 0.0.0.0 exapi-us-west.rubiconproject.com
@@ -4235,6 +4238,7 @@
 0.0.0.0 ilb.pns.kt.com
 0.0.0.0 ilyf4amifh.com
 0.0.0.0 ilyonanalytics.herokuapp.com
+0.0.0.0 im-x.jd.com
 0.0.0.0 im.jiguang.cn
 0.0.0.0 im.ov.yahoo.co.jp
 0.0.0.0 im64.jpush.cn
@@ -4534,6 +4538,7 @@
 0.0.0.0 jzwjq.ads.tremorhub.com
 0.0.0.0 k.streamrail.com
 0.0.0.0 k.tcp.push.mob.com
+0.0.0.0 kadmimage.biz.weibo.com
 0.0.0.0 kaffnet.com
 0.0.0.0 kake.images.worldnow.com
 0.0.0.0 kampyle.com
@@ -5862,6 +5867,8 @@
 0.0.0.0 prebid.technoratimedia.com
 0.0.0.0 preferences.truste.com
 0.0.0.0 preitem.wshareit.com
+0.0.0.0 preload-click.uve.weibo.com
+0.0.0.0 preload-impression.uve.weibo.com
 0.0.0.0 premiumsrv.aniview.com
 0.0.0.0 presage.io
 0.0.0.0 presentation-ams1.turn.com
@@ -6517,6 +6524,7 @@
 0.0.0.0 sdk.zapr.in
 0.0.0.0 sdk6.ibm.xtify.com
 0.0.0.0 sdk8.ibm.xtify.com
+0.0.0.0 sdkaction.biz.weibo.com
 0.0.0.0 sdkapi.kookong.com
 0.0.0.0 sdkapi.netmera.com
 0.0.0.0 sdkapicdn.applanga.com
@@ -6524,6 +6532,8 @@
 0.0.0.0 sdkapp.uve.weibo.com
 0.0.0.0 sdkauth.hpplay.cn
 0.0.0.0 sdkc.vervegroupinc.net
+0.0.0.0 sdkclick.biz.weibo.com
+0.0.0.0 sdkclick.uve.weibo.com
 0.0.0.0 sdkconf.avlyun.com
 0.0.0.0 sdkconf.msstatic.com
 0.0.0.0 sdkconfig.ad.india.xiaomi.com
@@ -6536,6 +6546,7 @@
 0.0.0.0 sdklogs.avocarrot.com
 0.0.0.0 sdkm.w.inmobi.cn
 0.0.0.0 sdkm.w.inmobi.com
+0.0.0.0 sdkmonitor.biz.weibo.com
 0.0.0.0 sdkoptedge.chinanetcenter.com
 0.0.0.0 sdkreport.e.qq.com
 0.0.0.0 sdktm.w.inmobi.com
@@ -6692,6 +6703,7 @@
 0.0.0.0 sgpixel.adsafeprotected.com
 0.0.0.0 sgsnssdk.com.edgekey.net
 0.0.0.0 sh.adingo.jp
+0.0.0.0 sh.jd.com
 0.0.0.0 shalltry.com
 0.0.0.0 share.mob.com
 0.0.0.0 shareasale.com
@@ -7125,6 +7137,7 @@
 0.0.0.0 subway2016.tt.omtrdc.net
 0.0.0.0 success.ctobsnssdk.com
 0.0.0.0 successwe.site
+0.0.0.0 sugar.zhihu.com
 0.0.0.0 sulake.pushwoosh.com
 0.0.0.0 sumatoad.com
 0.0.0.0 sumome.com
@@ -7480,6 +7493,7 @@
 0.0.0.0 tnkfactory.com
 0.0.0.0 tobapplog.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com
+0.0.0.0 toblog.volceapplog.com
 0.0.0.0 togothermany.com
 0.0.0.0 token.api.kochava.com
 0.0.0.0 token.rubiconproject.com
@@ -8072,6 +8086,7 @@
 0.0.0.0 vpaid.doubleverify.com
 0.0.0.0 vpaid.springserve.com
 0.0.0.0 vrt.outbrain.com
+0.0.0.0 vs.biz.weibo.com
 0.0.0.0 vserv.mobi
 0.0.0.0 vst.c.appier.net
 0.0.0.0 vt.adition.com
@@ -8112,6 +8127,7 @@
 0.0.0.0 waust.at
 0.0.0.0 waves.retentionscience.com
 0.0.0.0 wbapp.mobile.sina.cn
+0.0.0.0 wbapp.uve.weibo.com
 0.0.0.0 wbn.su
 0.0.0.0 wcp.taobao.com
 0.0.0.0 wd-edge.sharethis.com

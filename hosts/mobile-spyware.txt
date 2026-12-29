@@ -2,9 +2,9 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.26.1024
-# Last modified: 2026-12-26 10:24 UTC
-# Entries: 3363
+# Version: 2026.12.29.1112
+# Last modified: 2026-12-29 11:12 UTC
+# Entries: 3372
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -256,6 +256,7 @@
 0.0.0.0 amplitude.life360.com
 0.0.0.0 amplitude.thepure.app
 0.0.0.0 amptrack-dailymail-co-uk.cdn.ampproject.org
+0.0.0.0 ams-howl.api.intl.miui.com
 0.0.0.0 an.batmobi.net
 0.0.0.0 analy.qq.com
 0.0.0.0 analysis.polarisoffice.com
@@ -402,6 +403,7 @@
 0.0.0.0 api-id.theme.heytapmobi.com
 0.0.0.0 api-id.theme.heytapmobile.com
 0.0.0.0 api-log-upload.wenext.technology
+0.0.0.0 api-partners.kindred.co
 0.0.0.0 api-rec.stellar.intl.miui.com
 0.0.0.0 api-sdk-tracking.beaconbank.jp
 0.0.0.0 api-sdk.beaconbank.jp
@@ -450,6 +452,7 @@
 0.0.0.0 api.mixpanel.com
 0.0.0.0 api.monedata.io
 0.0.0.0 api.muc.intl.miui.com
+0.0.0.0 api.newsfeed.intl.miui.com
 0.0.0.0 api.oneaudience.com
 0.0.0.0 api.reproio.com
 0.0.0.0 api.runestone.samsung.com
@@ -1179,6 +1182,7 @@
 0.0.0.0 events.swishapps.ai
 0.0.0.0 events.textme-app.com
 0.0.0.0 events.tvtime.com
+0.0.0.0 events.viuing.io
 0.0.0.0 events.watchtower.imdbtv.amazon.dev
 0.0.0.0 events3.adcolony.com
 0.0.0.0 events3alt.adcolony.com
@@ -1513,6 +1517,7 @@
 0.0.0.0 in.tv.global.mi.com
 0.0.0.0 inapps.appsflyer.com
 0.0.0.0 inapps.appsflyersdk.com
+0.0.0.0 ind-howl.api.intl.miui.com
 0.0.0.0 india.miui.com
 0.0.0.0 inf.miui.com
 0.0.0.0 infinario.com
@@ -1564,6 +1569,8 @@
 0.0.0.0 jupiter.rus.sys.miui.com
 0.0.0.0 jupiter.sys.miui.com
 0.0.0.0 kaffnet.com
+0.0.0.0 kaikai-now.eu.cosmose.co
+0.0.0.0 kaikai-now.sg.cosmose.co
 0.0.0.0 kpu.samsungelectronics.com
 0.0.0.0 krxd.net
 0.0.0.0 kuyun.com
@@ -1713,6 +1720,7 @@
 0.0.0.0 log.isnssdk.com
 0.0.0.0 log.jackpotmasterslots.com
 0.0.0.0 log.lnk.events
+0.0.0.0 log.lscreenc.com
 0.0.0.0 log.m.sm.cn
 0.0.0.0 log.make50.com
 0.0.0.0 log.mgtv.com
@@ -2087,8 +2095,6 @@
 0.0.0.0 mistat.xiaomi.com
 0.0.0.0 mistat.xiaomi.com.download.ks-cdn.com
 0.0.0.0 mistat.xiaomi.com.mgslb.com
-0.0.0.0 miui-l7-data-other-c3.pt.miui.com
-0.0.0.0 miui-l7-data-other.pt.miui.com
 0.0.0.0 miui.net
 0.0.0.0 mixpanel-proxy-ivbdkvonca-uc.a.run.app
 0.0.0.0 mkt.supercell.com
@@ -2164,6 +2170,7 @@
 0.0.0.0 monitor.pt.ai.xiaomi.com
 0.0.0.0 monitoring-sdk.experimentation.intuit.com
 0.0.0.0 monsetting.toutiao.com
+0.0.0.0 mos-howl.api.intl.miui.com
 0.0.0.0 mosspf.net
 0.0.0.0 mossturbo.com
 0.0.0.0 mp-gb-sdklog.kurogames.net
@@ -2843,6 +2850,7 @@
 0.0.0.0 sgee-log.byteoversea.com
 0.0.0.0 sgee-mcs.byteoversea.com
 0.0.0.0 sgp-api.xmpush.global.xiaomi.com
+0.0.0.0 sgp-howl.api.intl.miui.com
 0.0.0.0 shealth-analytics-api.samsunghealth.com
 0.0.0.0 shealth-analytics-stg-api.samsunghealth.com
 0.0.0.0 shenghuo.xiaomi.com
@@ -2944,6 +2952,7 @@
 0.0.0.0 storedl4f.nearme.com.cn
 0.0.0.0 storedl5f.nearme.com.cn
 0.0.0.0 stream-log.profilepassport.jp
+0.0.0.0 stream.feedcoopapi.com
 0.0.0.0 stream.snssdk.com
 0.0.0.0 sts.batmobi.net
 0.0.0.0 stsdk.vivoglobal.com

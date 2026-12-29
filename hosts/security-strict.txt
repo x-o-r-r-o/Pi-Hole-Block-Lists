@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.28.1156
-# Last modified: 2026-12-28 11:56 UTC
+# Version: 2026.12.29.1112
+# Last modified: 2026-12-29 11:12 UTC
 # Entries: 3370
 #
 # Built from these sources (see their licenses):
@@ -1355,7 +1355,6 @@
 0.0.0.0 from-wi.com
 0.0.0.0 from-wv.com
 0.0.0.0 from-wy.com
-0.0.0.0 ftp.sh
 0.0.0.0 ftp1.biz
 0.0.0.0 ftpaccess.cc
 0.0.0.0 ftpserver.biz
@@ -2345,6 +2344,7 @@
 0.0.0.0 o-r.kr
 0.0.0.0 o.gp
 0.0.0.0 ocry.com
+0.0.0.0 ods.org
 0.0.0.0 oemdns.com
 0.0.0.0 of-love.de
 0.0.0.0 office-on-the.net

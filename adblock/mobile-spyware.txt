@@ -3,9 +3,9 @@
 ! Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.26.1024
-! Last modified: 2026-12-26 10:24 UTC
-! Entries: 3281
+! Version: 2026.12.29.1112
+! Last modified: 2026-12-29 11:12 UTC
+! Entries: 3290
 !
 ! Built from these sources (see their licenses):
 !   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -253,6 +253,7 @@
 ||amplitude.life360.com^
 ||amplitude.thepure.app^
 ||amptrack-dailymail-co-uk.cdn.ampproject.org^
+||ams-howl.api.intl.miui.com^
 ||an.batmobi.net^
 ||analy.qq.com^
 ||analysis.polarisoffice.com^
@@ -399,6 +400,7 @@
 ||api-id.theme.heytapmobi.com^
 ||api-id.theme.heytapmobile.com^
 ||api-log-upload.wenext.technology^
+||api-partners.kindred.co^
 ||api-rec.stellar.intl.miui.com^
 ||api-sdk-tracking.beaconbank.jp^
 ||api-sdk.beaconbank.jp^
@@ -444,6 +446,7 @@
 ||api.mixpanel.com^
 ||api.monedata.io^
 ||api.muc.intl.miui.com^
+||api.newsfeed.intl.miui.com^
 ||api.oneaudience.com^
 ||api.reproio.com^
 ||api.runestone.samsung.com^
@@ -1157,6 +1160,7 @@
 ||events.swishapps.ai^
 ||events.textme-app.com^
 ||events.tvtime.com^
+||events.viuing.io^
 ||events.watchtower.imdbtv.amazon.dev^
 ||events3.adcolony.com^
 ||events3alt.adcolony.com^
@@ -1486,6 +1490,7 @@
 ||in.tv.global.mi.com^
 ||inapps.appsflyer.com^
 ||inapps.appsflyersdk.com^
+||ind-howl.api.intl.miui.com^
 ||india.miui.com^
 ||inf.miui.com^
 ||infinario.com^
@@ -1537,6 +1542,8 @@
 ||jupiter.rus.sys.miui.com^
 ||jupiter.sys.miui.com^
 ||kaffnet.com^
+||kaikai-now.eu.cosmose.co^
+||kaikai-now.sg.cosmose.co^
 ||kpu.samsungelectronics.com^
 ||krxd.net^
 ||kuyun.com^
@@ -1686,6 +1693,7 @@
 ||log.isnssdk.com^
 ||log.jackpotmasterslots.com^
 ||log.lnk.events^
+||log.lscreenc.com^
 ||log.m.sm.cn^
 ||log.make50.com^
 ||log.mgtv.com^
@@ -2057,8 +2065,6 @@
 ||mistat.xiaomi.com^
 ||mistat.xiaomi.com.download.ks-cdn.com^
 ||mistat.xiaomi.com.mgslb.com^
-||miui-l7-data-other-c3.pt.miui.com^
-||miui-l7-data-other.pt.miui.com^
 ||miui.net^
 ||mixpanel-proxy-ivbdkvonca-uc.a.run.app^
 ||mkt.supercell.com^
@@ -2134,6 +2140,7 @@
 ||monitor.pt.ai.xiaomi.com^
 ||monitoring-sdk.experimentation.intuit.com^
 ||monsetting.toutiao.com^
+||mos-howl.api.intl.miui.com^
 ||mosspf.net^
 ||mossturbo.com^
 ||mp-gb-sdklog.kurogames.net^
@@ -2771,6 +2778,7 @@
 ||sgee-log.byteoversea.com^
 ||sgee-mcs.byteoversea.com^
 ||sgp-api.xmpush.global.xiaomi.com^
+||sgp-howl.api.intl.miui.com^
 ||shealth-analytics-api.samsunghealth.com^
 ||shealth-analytics-stg-api.samsunghealth.com^
 ||shenghuo.xiaomi.com^
@@ -2869,6 +2877,7 @@
 ||storedl4f.nearme.com.cn^
 ||storedl5f.nearme.com.cn^
 ||stream-log.profilepassport.jp^
+||stream.feedcoopapi.com^
 ||stream.snssdk.com^
 ||sts.batmobi.net^
 ||stsdk.vivoglobal.com^
