@@ -2,9 +2,9 @@
 # Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.29.1112
-# Last modified: 2026-12-29 11:12 UTC
-# Entries: 5469
+# Version: 2026.12.30.1041
+# Last modified: 2026-12-30 10:41 UTC
+# Entries: 5466
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -63,6 +63,7 @@
 0.0.0.0 317252.xyz
 0.0.0.0 360dns.pub
 0.0.0.0 388024.vm.spacecore.network
+0.0.0.0 3dcosas.xyz
 0.0.0.0 3dns.eu
 0.0.0.0 3jjxxl.tech
 0.0.0.0 3krkr.tonedtanya.com
@@ -2686,6 +2687,7 @@
 0.0.0.0 dns1-secure.wifire.it
 0.0.0.0 dns1.13evl.com
 0.0.0.0 dns1.a-desg.cc
+0.0.0.0 dns1.adblox.net
 0.0.0.0 dns1.adrianion.eu
 0.0.0.0 dns1.afastserver.com
 0.0.0.0 dns1.api110.com
@@ -3140,7 +3142,6 @@
 0.0.0.0 doh.xfinity.com
 0.0.0.0 doh.xorlet.ru
 0.0.0.0 doh.xyz
-0.0.0.0 doh.yspv.ru
 0.0.0.0 doh.ywhost.com
 0.0.0.0 doh.zhongbr.uk
 0.0.0.0 doh.zknt.org
@@ -3720,7 +3721,6 @@
 0.0.0.0 id.local.v.ua
 0.0.0.0 id.terra.my.id
 0.0.0.0 ie-dub-w-1.nashkan.net
-0.0.0.0 iev01.dnscry.pt
 0.0.0.0 iev02.dnscry.pt
 0.0.0.0 igor.vpn.i81.ru
 0.0.0.0 ihctw.synology.me
@@ -3968,7 +3968,6 @@
 0.0.0.0 lemonpiesite.duckdns.org
 0.0.0.0 lena.vpn.i81.ru
 0.0.0.0 leochen-dns.ddns.net
-0.0.0.0 lesuo.top
 0.0.0.0 levislondon-proxy.nerdpol.ovh
 0.0.0.0 lewsha.lol
 0.0.0.0 lf-ns-001.my.to
@@ -4154,7 +4153,6 @@
 0.0.0.0 myadguardhome.com
 0.0.0.0 myadguardhome.me
 0.0.0.0 myagh.claptrap.me
-0.0.0.0 myatris.sbs
 0.0.0.0 mycactus.duckdns.org
 0.0.0.0 mycloud-dns.duckdns.org
 0.0.0.0 mydevpn.eu
@@ -4478,7 +4476,6 @@
 0.0.0.0 pds.cfornas.casa
 0.0.0.0 pdx01.dnscry.pt
 0.0.0.0 pebdbvi58gbc.absq.ch
-0.0.0.0 ped01.dnscry.pt
 0.0.0.0 pedo.sektehalodavid.click
 0.0.0.0 penetrator.shurakenas.ru
 0.0.0.0 pepetio.xyz

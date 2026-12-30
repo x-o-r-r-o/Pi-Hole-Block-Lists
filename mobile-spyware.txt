@@ -2,9 +2,9 @@
 # Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.29.1112
-# Last modified: 2026-12-29 11:12 UTC
-# Entries: 3372
+# Version: 2026.12.30.1041
+# Last modified: 2026-12-30 10:41 UTC
+# Entries: 3373
 #
 # Built from these sources (see their licenses):
 #   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -1130,6 +1130,7 @@ event.flareflow.tv
 event.karrotmarket.com
 event.meloshort.com
 event.mwm-bs.com
+event.ssp.taxssp.com
 event.togothermany.com
 eventcollectorv2-1131000179.us-east-1.elb.amazonaws.com
 eventgw.twilio.com

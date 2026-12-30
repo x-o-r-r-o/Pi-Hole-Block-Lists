@@ -2,9 +2,9 @@
 # Description: VPNs, web proxies and encrypted-DNS services that people use to get around blocking. Use with the other lists to stop bypassing (may block a work VPN).
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.29.1112
-# Last modified: 2026-12-29 11:12 UTC
-# Entries: 22805
+# Version: 2026.12.30.1041
+# Last modified: 2026-12-30 10:41 UTC
+# Entries: 22801
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH/VPN/Proxy Bypass: https://github.com/hagezi/dns-blocklists
@@ -51,7 +51,6 @@
 0.0.0.0 1.baumgardner.us
 0.0.0.0 1.dns.noridev.moe
 0.0.0.0 1.hotelne.com
-0.0.0.0 1.petros-m.ir
 0.0.0.0 1.rdnls.ru
 0.0.0.0 1.rock-review.ru
 0.0.0.0 1.thetravelingtourguide.com
@@ -646,6 +645,7 @@
 0.0.0.0 3aa22b13965a8588910d26b8f12d6cf1dc10f0c3.com
 0.0.0.0 3b5216f351080d69e9421f5b80e2260294e2f87f.com
 0.0.0.0 3d7a187615fbbf3385d3a18a71d2bcc1.top
+0.0.0.0 3dcosas.xyz
 0.0.0.0 3dns.eu
 0.0.0.0 3dphototwitch.com
 0.0.0.0 3e3c.org
@@ -7325,7 +7325,6 @@
 0.0.0.0 bxvpn5.top
 0.0.0.0 bydcs.ipv64.net
 0.0.0.0 byebyedpivpn.help
-0.0.0.0 byevpn.help
 0.0.0.0 byewall.com
 0.0.0.0 bypass-myvpn.tk
 0.0.0.0 bypassable.com
@@ -10319,6 +10318,7 @@
 0.0.0.0 dns1-secure.wifire.it
 0.0.0.0 dns1.13evl.com
 0.0.0.0 dns1.a-desg.cc
+0.0.0.0 dns1.adblox.net
 0.0.0.0 dns1.adrianion.eu
 0.0.0.0 dns1.afastserver.com
 0.0.0.0 dns1.api110.com
@@ -10848,7 +10848,6 @@
 0.0.0.0 doh.xfinity.com
 0.0.0.0 doh.xorlet.ru
 0.0.0.0 doh.xyz
-0.0.0.0 doh.yspv.ru
 0.0.0.0 doh.ywhost.com
 0.0.0.0 doh.zhongbr.uk
 0.0.0.0 doh.zknt.org
@@ -12370,7 +12369,6 @@
 0.0.0.0 freeconnect.lol
 0.0.0.0 freedevpn.com
 0.0.0.0 freediddy.buzz.cdn.cloudflare.net
-0.0.0.0 freedih.bostoncareercounselor.com
 0.0.0.0 freednet.org
 0.0.0.0 freedns.controld.com
 0.0.0.0 freedom-vpn.info
@@ -13787,7 +13785,6 @@
 0.0.0.0 hotspotshield.com
 0.0.0.0 hotspotvpn.com
 0.0.0.0 hotstarproxy.com
-0.0.0.0 hotvpn.help
 0.0.0.0 hotvpn.info
 0.0.0.0 houproxy-vpnusa.tk
 0.0.0.0 houproxyvpn.tk
@@ -15051,7 +15048,6 @@
 0.0.0.0 kuailian-zo.com
 0.0.0.0 kuailian.cc
 0.0.0.0 kuailian.dev
-0.0.0.0 kuailian.im
 0.0.0.0 kuailian.info
 0.0.0.0 kuailian.io
 0.0.0.0 kuailian.ooo
@@ -15067,6 +15063,7 @@
 0.0.0.0 kuailianfast.com
 0.0.0.0 kuailiangf.com
 0.0.0.0 kuailiangw.cyou
+0.0.0.0 kuailianivpn.com
 0.0.0.0 kuailianjiasu.com
 0.0.0.0 kuailianlets.com
 0.0.0.0 kuailianletsvpn.com
@@ -15227,6 +15224,7 @@
 0.0.0.0 learn.vcsa.superportret.ru
 0.0.0.0 learnaboutbillclinton.barellagirl.com
 0.0.0.0 learnaboutbillclinton.scrapitsoftware.com
+0.0.0.0 learnatschool.study
 0.0.0.0 learnbiologyquiz.win
 0.0.0.0 learnbla.org
 0.0.0.0 learnbridge.institute
@@ -15265,7 +15263,6 @@
 0.0.0.0 leonoir.online
 0.0.0.0 lerbix.xyz
 0.0.0.0 les-vpn.com
-0.0.0.0 lesuo.top
 0.0.0.0 letlab.online
 0.0.0.0 lets-connect-kuailian.com
 0.0.0.0 lets-go-connect.com
@@ -15445,7 +15442,6 @@
 0.0.0.0 login-lawviewfile-krudyslaws.net
 0.0.0.0 login-shareafile-ofelegant-additions.net
 0.0.0.0 login.911s5.net
-0.0.0.0 login.bostoncareercounselor.com
 0.0.0.0 login.cmnjl.com
 0.0.0.0 login.quiz-me.org
 0.0.0.0 login.vincenzodimaro.it
@@ -15674,7 +15670,6 @@
 0.0.0.0 mathhomeworkplus.arpangautam.com.np
 0.0.0.0 mathhomeworkplus.chickenkiller.com
 0.0.0.0 mathisawesome.lol
-0.0.0.0 mathisl.ife.bostoncareercounselor.com
 0.0.0.0 mathisveryfun.theworkpc.com
 0.0.0.0 mathlearning.tech
 0.0.0.0 mathnodes.com
@@ -16084,7 +16079,6 @@
 0.0.0.0 myadguardhome.me
 0.0.0.0 myagh.claptrap.me
 0.0.0.0 myapps.classlink.trelease.net
-0.0.0.0 myatris.sbs
 0.0.0.0 myau-vpn.online
 0.0.0.0 mybestvpn.info
 0.0.0.0 mybuyvpn.info
@@ -16652,7 +16646,6 @@
 0.0.0.0 novproxy.com
 0.0.0.0 nowcache.com
 0.0.0.0 noweasychairvpnb5.tk
-0.0.0.0 nowgg.cfd
 0.0.0.0 nowhiteflags.xyz
 0.0.0.0 nowvpn.pro
 0.0.0.0 noxcrow.net
@@ -16889,6 +16882,7 @@
 0.0.0.0 omqpguha.com
 0.0.0.0 onards.am
 0.0.0.0 onconnect.info
+0.0.0.0 ondevicevpn.xyz
 0.0.0.0 one-zs-lk3.com
 0.0.0.0 one.one.one.one
 0.0.0.0 onecat.cloud
@@ -17221,6 +17215,7 @@
 0.0.0.0 peer2profit.global
 0.0.0.0 peer2profit.in
 0.0.0.0 peets.pro
+0.0.0.0 peiqiangw.com
 0.0.0.0 peiqianjc.com
 0.0.0.0 pendrawer.com
 0.0.0.0 penetrator.shurakenas.ru
@@ -17843,6 +17838,7 @@
 0.0.0.0 proxyrepublic.com
 0.0.0.0 proxyrise.com
 0.0.0.0 proxyrola.learntechnologyapp.com
+0.0.0.0 proxyrooms.com
 0.0.0.0 proxyroxy.net
 0.0.0.0 proxys.io
 0.0.0.0 proxysan.info
@@ -18645,7 +18641,6 @@
 0.0.0.0 sbydoh.limotelu.org
 0.0.0.0 sc-aff.cc
 0.0.0.0 sc-dessmann.com
-0.0.0.0 sc.ienceislife.bostoncareercounselor.com
 0.0.0.0 sc2build.ru
 0.0.0.0 scandiums.org
 0.0.0.0 scanners.fun
@@ -18654,7 +18649,6 @@
 0.0.0.0 school-cool.f5.si
 0.0.0.0 school-ilove.vercel.app
 0.0.0.0 school-websites.us
-0.0.0.0 school.bostoncareercounselor.com
 0.0.0.0 schoolcar1.camdvr.org
 0.0.0.0 schoolcomminicate.com
 0.0.0.0 schoolcool.ddnsfree.com
@@ -21344,6 +21338,7 @@
 0.0.0.0 vpnid.lol
 0.0.0.0 vpnifyapp.com
 0.0.0.0 vpnifyultra.xyz
+0.0.0.0 vpnimus.com
 0.0.0.0 vpnincloud.com
 0.0.0.0 vpnindex.net
 0.0.0.0 vpnindia.help
@@ -21643,6 +21638,7 @@
 0.0.0.0 vpnusuk877543.tk
 0.0.0.0 vpnusuks877543.tk
 0.0.0.0 vpnv.cc
+0.0.0.0 vpnv2ray.com
 0.0.0.0 vpnv6.com
 0.0.0.0 vpnventure.xyz
 0.0.0.0 vpnvip.com

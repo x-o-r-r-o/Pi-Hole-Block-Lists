@@ -2,9 +2,9 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.29.1112
-# Last modified: 2026-12-29 11:12 UTC
-# Entries: 9355
+# Version: 2026.12.30.1041
+# Last modified: 2026-12-30 10:41 UTC
+# Entries: 9349
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -256,7 +256,6 @@
 0.0.0.0 4bio.cc
 0.0.0.0 4d2.link
 0.0.0.0 4e.fi
-0.0.0.0 4eq.ir
 0.0.0.0 4extra.info
 0.0.0.0 4fold.xyz
 0.0.0.0 4fun.tw
@@ -271,7 +270,6 @@
 0.0.0.0 4sharedlink.com
 0.0.0.0 4shorturl.app
 0.0.0.0 4sq.com
-0.0.0.0 4t.gg
 0.0.0.0 4ton.com
 0.0.0.0 4ty.me
 0.0.0.0 4uid.com
@@ -443,6 +441,7 @@
 0.0.0.0 accorcia.to
 0.0.0.0 accorcio.it
 0.0.0.0 accountingde.pt
+0.0.0.0 accountut.com
 0.0.0.0 accu.li
 0.0.0.0 accu.ps
 0.0.0.0 accutics.com
@@ -780,6 +779,7 @@
 0.0.0.0 arsn.al
 0.0.0.0 arurl.us
 0.0.0.0 arus.cc
+0.0.0.0 arwf.org
 0.0.0.0 aryenmotors.com
 0.0.0.0 asap.to
 0.0.0.0 asc.cool
@@ -1015,7 +1015,6 @@
 0.0.0.0 binbucks.com
 0.0.0.0 binged.it
 0.0.0.0 bio-links.ru
-0.0.0.0 bio.altosky.com
 0.0.0.0 bio.bayoli.com
 0.0.0.0 bio.hypexstudio.com
 0.0.0.0 bio.laormedia.com
@@ -1322,7 +1321,6 @@
 0.0.0.0 buy.interagio.com
 0.0.0.0 buybitcoinsworldwide.com
 0.0.0.0 bvczg.biz
-0.0.0.0 bvicq.com
 0.0.0.0 bw.care
 0.0.0.0 bwcnbd.com
 0.0.0.0 bwlf.us
@@ -1625,7 +1623,6 @@
 0.0.0.0 cloudnary.net
 0.0.0.0 cloudnery.net
 0.0.0.0 cloudradar.net
-0.0.0.0 clourls.com
 0.0.0.0 clpr.tn
 0.0.0.0 clps.app
 0.0.0.0 clr.tax
@@ -1950,6 +1947,7 @@
 0.0.0.0 demcon24.com
 0.0.0.0 demolink.net
 0.0.0.0 demoxpress.xyz
+0.0.0.0 demper.org
 0.0.0.0 dems.me
 0.0.0.0 depedzn.net
 0.0.0.0 deqdp.com
@@ -2510,7 +2508,6 @@
 0.0.0.0 fluub.de
 0.0.0.0 flx.to
 0.0.0.0 fly.yt
-0.0.0.0 fly4win.com
 0.0.0.0 flys.pw
 0.0.0.0 flyurls.com
 0.0.0.0 fmurl.cc
@@ -2736,6 +2733,7 @@
 0.0.0.0 git.io
 0.0.0.0 git.new
 0.0.0.0 github.co
+0.0.0.0 giv.red
 0.0.0.0 givecharleston.org
 0.0.0.0 gizmo.do
 0.0.0.0 gj.al
@@ -4684,7 +4682,6 @@
 0.0.0.0 masl.to
 0.0.0.0 masterlink.dev
 0.0.0.0 masuk-id.info
-0.0.0.0 masuk.cfd
 0.0.0.0 masy.uk
 0.0.0.0 matei.org
 0.0.0.0 mathmayr.com
@@ -4915,7 +4912,6 @@
 0.0.0.0 morganchris.com
 0.0.0.0 morimo.info
 0.0.0.0 mork.ro
-0.0.0.0 morphurl.com
 0.0.0.0 motiatech.com
 0.0.0.0 mou.sr
 0.0.0.0 moveurls.com
@@ -5024,6 +5020,7 @@
 0.0.0.0 myglamm.in
 0.0.0.0 myikoniq.info
 0.0.0.0 myip.kr
+0.0.0.0 mykiemtienutet.life
 0.0.0.0 mylink.ai.in
 0.0.0.0 mylinkbio.com
 0.0.0.0 mylinkbr.com
@@ -5240,10 +5237,7 @@
 0.0.0.0 nst.cx
 0.0.0.0 nsu.pe.cutestat.com
 0.0.0.0 nswroads.work
-0.0.0.0 ntalij.com
 0.0.0.0 ntap.com
-0.0.0.0 ntbk.io
-0.0.0.0 ntbk.tr
 0.0.0.0 ntbx.ir
 0.0.0.0 ntck.co
 0.0.0.0 ntlink.co
@@ -5831,7 +5825,6 @@
 0.0.0.0 pxs.cl
 0.0.0.0 pxu.co
 0.0.0.0 pxxbet.promo
-0.0.0.0 py.md
 0.0.0.0 pygy.co
 0.0.0.0 pym.se
 0.0.0.0 pymd.org
@@ -7743,6 +7736,7 @@
 0.0.0.0 tinyurlz.co
 0.0.0.0 tinyvid.io
 0.0.0.0 tinyvnn.com
+0.0.0.0 tinyy.me
 0.0.0.0 tinyy.xyz
 0.0.0.0 tipeos.com
 0.0.0.0 tiplink.ru
