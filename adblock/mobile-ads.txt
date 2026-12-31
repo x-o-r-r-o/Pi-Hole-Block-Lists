@@ -3,9 +3,9 @@
 ! Description: Ad networks used inside Android and iOS apps.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.30.1041
-! Last modified: 2026-12-30 10:41 UTC
-! Entries: 5492
+! Version: 2026.12.31.1053
+! Last modified: 2026-12-31 10:53 UTC
+! Entries: 5507
 !
 ! Built from these sources (see their licenses):
 !   - AdAway Default: https://adaway.org
@@ -160,6 +160,7 @@
 ||ad.iot.360.cn^
 ||ad.iwhop.cn^
 ||ad.jia.360.cn^
+||ad.jiguang.cn^
 ||ad.jorte.com^
 ||ad.kixer.com^
 ||ad.leap.app^
@@ -1525,6 +1526,7 @@
 ||bj.ad.track.66mobi.com^
 ||bjads.bejbej.ca^
 ||bjfesdk.douyucdn.cn^
+||bjuser.jpush.cn^
 ||bkrtx.com.edgekey.net^
 ||bkt.clouddn.com^
 ||black6adv.com^
@@ -1829,6 +1831,8 @@
 ||cds.connatix.com^
 ||cds.taboola.com^
 ||ce.lijit.com^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||ceg.g5e.com^
 ||cell.zhybzp.cn^
 ||celltick.com^
@@ -1993,6 +1997,7 @@
 ||config.claspws.tv^
 ||config.emb-api.com^
 ||config.hiido.com^
+||config.jpush.cn^
 ||config.mobilegamestats.com^
 ||config.quantumgraph.com^
 ||config.safedk.com^
@@ -2786,7 +2791,9 @@
 ||ilyf4amifh.com^
 ||ilyonanalytics.herokuapp.com^
 ||im-x.jd.com^
+||im.jiguang.cn^
 ||im.ov.yahoo.co.jp^
+||im64.jpush.cn^
 ||ima3vpaid.appspot.com^
 ||imagazine.advertserve.com^
 ||image-ad.sm.cn^
@@ -2936,14 +2943,12 @@
 ||javacript.gq^
 ||jelly.mdhv.io^
 ||jfduv7.com^
-||jiguang.cn^
 ||jioads.akamaized.net^
 ||jjpp.lmtjapi.com^
 ||jmp9.com^
 ||jogger.zdbb.net^
 ||johnston.grapeshot.co.uk^
 ||jp.cinarra.com^
-||jpush.cn^
 ||jpush.html5.qq.com^
 ||jpush.io^
 ||js-agent.newrelic.com^
@@ -4169,6 +4174,7 @@
 ||s.go-mpulse.net^
 ||s.hisp.in^
 ||s.idio.co^
+||s.jpush.cn^
 ||s.jsrdn.com^
 ||s.logsss.com^
 ||s.moatpixel.com^
@@ -4284,6 +4290,7 @@
 ||sdk.hzzfcm.com^
 ||sdk.inlocomedia.com^
 ||sdk.jeeng.com^
+||sdk.jiguang.cn^
 ||sdk.loveota.net^
 ||sdk.markmedia.com.cn^
 ||sdk.mobads.adwangmai.com^
@@ -4433,6 +4440,7 @@
 ||sin1.ipromote.com^
 ||sin2.ipromote.com^
 ||singular.net^
+||sis-ipv6.jpush.cn^
 ||sitegenesis.production.deckers.coremedia.cloud^
 ||siteintercept.qualtrics.com^
 ||sitemaji.com^
@@ -4553,6 +4561,8 @@
 ||ssl.exelator.com^
 ||ssp-ad.momento.dev^
 ||ssp-api.mobadvent.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.lkqd.net^
 ||ssp.mediation.trnox.com^
 ||ssp.otm-r.com^
@@ -4644,6 +4654,7 @@
 ||statics-marketingsites-neu-ms-com.akamaized.net^
 ||statics.woozooo.com^
 ||stats-dev.brid.tv^
+||stats-ipv6.jpush.cn^
 ||stats.abbi.io^
 ||stats.addtoany.com^
 ||stats.avast.com^
@@ -4653,6 +4664,7 @@
 ||stats.datawrapper.de^
 ||stats.gioneemobile.net^
 ||stats.huuuge.net^
+||stats.jpush.cn^
 ||stats.kumulos.com^
 ||stats.mediaforge.com.edgekey.net^
 ||stats.netsolads.com^
@@ -5077,6 +5089,7 @@
 ||truex.com^
 ||truoptik.com^
 ||ts166.net^
+||tsis.jpush.cn^
 ||tstatic.66mobi.com^
 ||ttplugins.ttpsdk.info^
 ||tubemogul.com^
@@ -5189,6 +5202,7 @@
 ||useast.bfmio.com^
 ||usekahuna.com^
 ||user-stats.rbl.ms^
+||user.jpush.cn^
 ||userreporting.cloud.unity3d.com^
 ||users.quantumgraph.com^
 ||usersegment.wpdigital.net^
@@ -5256,6 +5270,7 @@
 ||vdopia.com^
 ||velti.com^
 ||vendimob.pl^
+||verification.jiguang.cn^
 ||verify.mob.com^
 ||vervemobile.com^
 ||veta.naver.com^

@@ -2,9 +2,9 @@
 # Description: Ad networks used inside Android and iOS apps.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.30.1041
-# Last modified: 2026-12-30 10:41 UTC
-# Entries: 8403
+# Version: 2026.12.31.1053
+# Last modified: 2026-12-31 10:53 UTC
+# Entries: 8411
 #
 # Built from these sources (see their licenses):
 #   - AdAway Default: https://adaway.org
@@ -2215,6 +2215,7 @@
 0.0.0.0 bj.imp.voiceads.cn
 0.0.0.0 bjads.bejbej.ca
 0.0.0.0 bjfesdk.douyucdn.cn
+0.0.0.0 bjuser.jpush.cn
 0.0.0.0 bk.r-ad.ne.jp
 0.0.0.0 bkrtx.com.edgekey.net
 0.0.0.0 bkt.clouddn.com
@@ -2686,6 +2687,8 @@
 0.0.0.0 cds.connatix.com
 0.0.0.0 cds.taboola.com
 0.0.0.0 ce.lijit.com
+0.0.0.0 ce3e75d5-ipv6.jpush.cn
+0.0.0.0 ce3e75d5.jpush.cn
 0.0.0.0 ceg.g5e.com
 0.0.0.0 cell.zhybzp.cn
 0.0.0.0 celltick.com
@@ -2939,6 +2942,7 @@
 0.0.0.0 config.emb-api.com
 0.0.0.0 config.hiido.com
 0.0.0.0 config.inmobi.com
+0.0.0.0 config.jpush.cn
 0.0.0.0 config.mobilegamestats.com
 0.0.0.0 config.otherlevels.com
 0.0.0.0 config.quantumgraph.com
@@ -4485,7 +4489,6 @@
 0.0.0.0 jelly.mdhv.io
 0.0.0.0 jfduv7.com
 0.0.0.0 jgl.microad.net
-0.0.0.0 jiguang.cn
 0.0.0.0 jioads.akamaized.net
 0.0.0.0 jjpp.lmtjapi.com
 0.0.0.0 jmp9.com
@@ -4497,7 +4500,6 @@
 0.0.0.0 jp.cinarra.com
 0.0.0.0 jp1-bid-ga.adsrvr.org
 0.0.0.0 jp1-bid.adsrvr.org
-0.0.0.0 jpush.cn
 0.0.0.0 jpush.html5.qq.com
 0.0.0.0 jpush.io
 0.0.0.0 js-agent.newrelic.com
@@ -6751,6 +6753,7 @@
 0.0.0.0 singular.net
 0.0.0.0 sinkhole.netmng.com
 0.0.0.0 sirius.iad-03.braze.com
+0.0.0.0 sis-ipv6.jpush.cn
 0.0.0.0 sis.jpush.io
 0.0.0.0 sitegenesis.production.deckers.coremedia.cloud
 0.0.0.0 siteintercept.qualtrics.com
@@ -6927,6 +6930,8 @@
 0.0.0.0 ssp-csync.smartadserver.com
 0.0.0.0 ssp-events.chartboost.com
 0.0.0.0 ssp-prod-telemerty-eastus-appgwv2.inmobi.com
+0.0.0.0 ssp-sdk-api.jiguang.cn
+0.0.0.0 ssp-sdk-status.jiguang.cn
 0.0.0.0 ssp.ads.betweendigital.com
 0.0.0.0 ssp.advertising.com
 0.0.0.0 ssp.api.tappx.com
@@ -7073,6 +7078,7 @@
 0.0.0.0 statics.woozooo.com
 0.0.0.0 stats-5-split-vohnu.s.innovid.com.akadns.net
 0.0.0.0 stats-dev.brid.tv
+0.0.0.0 stats-ipv6.jpush.cn
 0.0.0.0 stats.abbi.io
 0.0.0.0 stats.addtoany.com
 0.0.0.0 stats.appsflyer.com
@@ -7690,6 +7696,7 @@
 0.0.0.0 truex.com
 0.0.0.0 truoptik.com
 0.0.0.0 ts166.net
+0.0.0.0 tsis.jpush.cn
 0.0.0.0 tstatic.66mobi.com
 0.0.0.0 tt.omtrdc.net
 0.0.0.0 tt.onthe.io
@@ -7877,6 +7884,7 @@
 0.0.0.0 usedirect.adsrvr.org
 0.0.0.0 usekahuna.com
 0.0.0.0 user-stats.rbl.ms
+0.0.0.0 user.jpush.cn
 0.0.0.0 userflows.ingest.crittercism.com
 0.0.0.0 usermatch.krxd.net
 0.0.0.0 usermatch.targeting.unrulymedia.com
