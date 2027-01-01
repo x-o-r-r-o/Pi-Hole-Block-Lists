@@ -3,9 +3,9 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.30.1041
-! Last modified: 2026-12-30 10:41 UTC
-! Entries: 9349
+! Version: 2027.01.01.1110
+! Last modified: 2027-01-01 11:10 UTC
+! Entries: 9353
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -347,6 +347,7 @@
 ||8.ly^
 ||8591.tw^
 ||888df.com^
+||88win.link^
 ||89bet69.cc^
 ||89bet69.net^
 ||89q.sk^
@@ -1119,7 +1120,6 @@
 ||bittyurl.co^
 ||bittyvi.com^
 ||biturl.in^
-||biturl.site^
 ||biturl.top^
 ||bitvn.co^
 ||bitw.in^
@@ -1209,6 +1209,7 @@
 ||bonap.it^
 ||bonsaifreespins.com^
 ||bonsaiyamasignup.com^
+||boob.city^
 ||boofola.link^
 ||bookdjprime.com^
 ||booki.ng^
@@ -1538,6 +1539,7 @@
 ||cl1.nl^
 ||clarobr.co^
 ||clater.us^
+||clau.de^
 ||clc.am^
 ||clc.to^
 ||clck.ru^
@@ -2672,6 +2674,7 @@
 ||genie.co.kr^
 ||geniuslink.com^
 ||geniusqr.io^
+||genlink.me^
 ||genvalo.com^
 ||genxlink.com^
 ||genzurl.com^
@@ -2766,6 +2769,7 @@
 ||gmwd.us^
 ||gmy.su^
 ||gn.am^
+||gn8r.co^
 ||gnam.me^
 ||gnm.li^
 ||gnosis.link^
@@ -2778,6 +2782,7 @@
 ||go.aim.edu^
 ||go.altomarketing.com^
 ||go.amelia.com^
+||go.amex^
 ||go.amzng.eu^
 ||go.appsscript.info^
 ||go.augsburg.edu^
@@ -2853,6 +2858,7 @@
 ||go.sony.tw^
 ||go.soton.ac.uk^
 ||go.sparkerlink.com^
+||go.sv^
 ||go.swalah.co^
 ||go.sze.hu^
 ||go.thamrin.co.id^
@@ -3022,6 +3028,7 @@
 ||guvxh.com^
 ||gw.ie^
 ||gxvve.com^
+||gyg.me^
 ||gym.sh^
 ||gyntekbusiness.com^
 ||h-ref.com^
@@ -3164,6 +3171,7 @@
 ||hot.info^
 ||hotlinkto.info^
 ||hotm.art^
+||hotm.io^
 ||hotsexymaids.com^
 ||housevaluesplus.com^
 ||housga.me^
@@ -4209,7 +4217,6 @@
 ||linkkece.com^
 ||linkkita.me^
 ||linkkl.com^
-||linkko.fikydex.com^
 ||linkkp.com^
 ||linkku-bp.com^
 ||linkku-dn.com^
@@ -4305,7 +4312,6 @@
 ||linksa.me^
 ||linksable.to^
 ||linksbr.com.br^
-||linksc.click^
 ||linkscop.me^
 ||linksdr.com^
 ||linksdude.com^
@@ -5087,7 +5093,6 @@
 ||mzd.tools^
 ||mzl.la^
 ||mzm1.de^
-||n-short.me^
 ||n.opn.tl^
 ||n.pr^
 ||n28.it^
@@ -6112,6 +6117,7 @@
 ||redsto.ne^
 ||redtolnk.com^
 ||redu.it^
+||reduced.to^
 ||reducelnk.com^
 ||reel.io^
 ||reelsdownload.net^
@@ -6565,7 +6571,6 @@
 ||shlink-app.ifo.am^
 ||shlink.in^
 ||shlink.io^
-||shln.io^
 ||shln.me^
 ||shlom.in^
 ||shme.io^
@@ -7774,6 +7779,7 @@
 ||tly.getrewardful.com^
 ||tlyurl.com^
 ||tlz.li^
+||tm-link.it^
 ||tmblr.co^
 ||tmearn.net^
 ||tmidao.com^
@@ -8100,6 +8106,7 @@
 ||uhishado.com^
 ||ui-wp.dev^
 ||ui.la^
+||ui.social^
 ||ui8.ru^
 ||uich.cc^
 ||uitly.com^
@@ -8328,6 +8335,7 @@
 ||urlchecker.info^
 ||urlco.co^
 ||urlcort.com^
+||urlcover.com^
 ||urlcrop.com^
 ||urlcut.at^
 ||urlcut.ch^
@@ -8346,7 +8354,6 @@
 ||urlflea.com^
 ||urlforyou.com^
 ||urlgeni.us^
-||urlgit.com^
 ||urlgo.fr^
 ||urlhub-rouge.vercel.app^
 ||urlhub.ai^
@@ -8970,7 +8977,6 @@
 ||x10.mx^
 ||x11.pw^
 ||x1a.eu^
-||x2c.eu^
 ||x2l.ir^
 ||x2t.com^
 ||x2y.me^
@@ -9059,7 +9065,6 @@
 ||xtr.bz^
 ||xtre.me^
 ||xub.me^
-||xuc88.club^
 ||xuo.us^
 ||xurl.app^
 ||xurl.at^
@@ -9073,7 +9078,6 @@
 ||xxs.pt^
 ||xxxdwz.cc^
 ||xxxdwz.co^
-||xxxdwz.com^
 ||xxxl.ink^
 ||xy.ar^
 ||xzb.cc^

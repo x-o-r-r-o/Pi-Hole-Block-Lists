@@ -2,9 +2,9 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.30.1041
-# Last modified: 2026-12-30 10:41 UTC
-# Entries: 9349
+# Version: 2027.01.01.1110
+# Last modified: 2027-01-01 11:10 UTC
+# Entries: 9353
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -346,6 +346,7 @@
 0.0.0.0 8.ly
 0.0.0.0 8591.tw
 0.0.0.0 888df.com
+0.0.0.0 88win.link
 0.0.0.0 89bet69.cc
 0.0.0.0 89bet69.net
 0.0.0.0 89q.sk
@@ -1118,7 +1119,6 @@
 0.0.0.0 bittyurl.co
 0.0.0.0 bittyvi.com
 0.0.0.0 biturl.in
-0.0.0.0 biturl.site
 0.0.0.0 biturl.top
 0.0.0.0 bitvn.co
 0.0.0.0 bitw.in
@@ -1208,6 +1208,7 @@
 0.0.0.0 bonap.it
 0.0.0.0 bonsaifreespins.com
 0.0.0.0 bonsaiyamasignup.com
+0.0.0.0 boob.city
 0.0.0.0 boofola.link
 0.0.0.0 bookdjprime.com
 0.0.0.0 booki.ng
@@ -1537,6 +1538,7 @@
 0.0.0.0 cl1.nl
 0.0.0.0 clarobr.co
 0.0.0.0 clater.us
+0.0.0.0 clau.de
 0.0.0.0 clc.am
 0.0.0.0 clc.to
 0.0.0.0 clck.ru
@@ -2671,6 +2673,7 @@
 0.0.0.0 genie.co.kr
 0.0.0.0 geniuslink.com
 0.0.0.0 geniusqr.io
+0.0.0.0 genlink.me
 0.0.0.0 genvalo.com
 0.0.0.0 genxlink.com
 0.0.0.0 genzurl.com
@@ -2765,6 +2768,7 @@
 0.0.0.0 gmwd.us
 0.0.0.0 gmy.su
 0.0.0.0 gn.am
+0.0.0.0 gn8r.co
 0.0.0.0 gnam.me
 0.0.0.0 gnm.li
 0.0.0.0 gnosis.link
@@ -2777,6 +2781,7 @@
 0.0.0.0 go.aim.edu
 0.0.0.0 go.altomarketing.com
 0.0.0.0 go.amelia.com
+0.0.0.0 go.amex
 0.0.0.0 go.amzng.eu
 0.0.0.0 go.appsscript.info
 0.0.0.0 go.augsburg.edu
@@ -2852,6 +2857,7 @@
 0.0.0.0 go.sony.tw
 0.0.0.0 go.soton.ac.uk
 0.0.0.0 go.sparkerlink.com
+0.0.0.0 go.sv
 0.0.0.0 go.swalah.co
 0.0.0.0 go.sze.hu
 0.0.0.0 go.thamrin.co.id
@@ -3021,6 +3027,7 @@
 0.0.0.0 guvxh.com
 0.0.0.0 gw.ie
 0.0.0.0 gxvve.com
+0.0.0.0 gyg.me
 0.0.0.0 gym.sh
 0.0.0.0 gyntekbusiness.com
 0.0.0.0 h-ref.com
@@ -3163,6 +3170,7 @@
 0.0.0.0 hot.info
 0.0.0.0 hotlinkto.info
 0.0.0.0 hotm.art
+0.0.0.0 hotm.io
 0.0.0.0 hotsexymaids.com
 0.0.0.0 housevaluesplus.com
 0.0.0.0 housga.me
@@ -4208,7 +4216,6 @@
 0.0.0.0 linkkece.com
 0.0.0.0 linkkita.me
 0.0.0.0 linkkl.com
-0.0.0.0 linkko.fikydex.com
 0.0.0.0 linkkp.com
 0.0.0.0 linkku-bp.com
 0.0.0.0 linkku-dn.com
@@ -4304,7 +4311,6 @@
 0.0.0.0 linksa.me
 0.0.0.0 linksable.to
 0.0.0.0 linksbr.com.br
-0.0.0.0 linksc.click
 0.0.0.0 linkscop.me
 0.0.0.0 linksdr.com
 0.0.0.0 linksdude.com
@@ -5086,7 +5092,6 @@
 0.0.0.0 mzd.tools
 0.0.0.0 mzl.la
 0.0.0.0 mzm1.de
-0.0.0.0 n-short.me
 0.0.0.0 n.opn.tl
 0.0.0.0 n.pr
 0.0.0.0 n28.it
@@ -6111,6 +6116,7 @@
 0.0.0.0 redsto.ne
 0.0.0.0 redtolnk.com
 0.0.0.0 redu.it
+0.0.0.0 reduced.to
 0.0.0.0 reducelnk.com
 0.0.0.0 reel.io
 0.0.0.0 reelsdownload.net
@@ -6564,7 +6570,6 @@
 0.0.0.0 shlink-app.ifo.am
 0.0.0.0 shlink.in
 0.0.0.0 shlink.io
-0.0.0.0 shln.io
 0.0.0.0 shln.me
 0.0.0.0 shlom.in
 0.0.0.0 shme.io
@@ -7773,6 +7778,7 @@
 0.0.0.0 tly.getrewardful.com
 0.0.0.0 tlyurl.com
 0.0.0.0 tlz.li
+0.0.0.0 tm-link.it
 0.0.0.0 tmblr.co
 0.0.0.0 tmearn.net
 0.0.0.0 tmidao.com
@@ -8099,6 +8105,7 @@
 0.0.0.0 uhishado.com
 0.0.0.0 ui-wp.dev
 0.0.0.0 ui.la
+0.0.0.0 ui.social
 0.0.0.0 ui8.ru
 0.0.0.0 uich.cc
 0.0.0.0 uitly.com
@@ -8327,6 +8334,7 @@
 0.0.0.0 urlchecker.info
 0.0.0.0 urlco.co
 0.0.0.0 urlcort.com
+0.0.0.0 urlcover.com
 0.0.0.0 urlcrop.com
 0.0.0.0 urlcut.at
 0.0.0.0 urlcut.ch
@@ -8345,7 +8353,6 @@
 0.0.0.0 urlflea.com
 0.0.0.0 urlforyou.com
 0.0.0.0 urlgeni.us
-0.0.0.0 urlgit.com
 0.0.0.0 urlgo.fr
 0.0.0.0 urlhub-rouge.vercel.app
 0.0.0.0 urlhub.ai
@@ -8969,7 +8976,6 @@
 0.0.0.0 x10.mx
 0.0.0.0 x11.pw
 0.0.0.0 x1a.eu
-0.0.0.0 x2c.eu
 0.0.0.0 x2l.ir
 0.0.0.0 x2t.com
 0.0.0.0 x2y.me
@@ -9058,7 +9064,6 @@
 0.0.0.0 xtr.bz
 0.0.0.0 xtre.me
 0.0.0.0 xub.me
-0.0.0.0 xuc88.club
 0.0.0.0 xuo.us
 0.0.0.0 xurl.app
 0.0.0.0 xurl.at
@@ -9072,7 +9077,6 @@
 0.0.0.0 xxs.pt
 0.0.0.0 xxxdwz.cc
 0.0.0.0 xxxdwz.co
-0.0.0.0 xxxdwz.com
 0.0.0.0 xxxl.ink
 0.0.0.0 xy.ar
 0.0.0.0 xzb.cc

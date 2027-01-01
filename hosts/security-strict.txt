@@ -2,8 +2,8 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.30.1041
-# Last modified: 2026-12-30 10:41 UTC
+# Version: 2027.01.01.1110
+# Last modified: 2027-01-01 11:10 UTC
 # Entries: 3369
 #
 # Built from these sources (see their licenses):
@@ -153,7 +153,6 @@
 0.0.0.0 4dq.com
 0.0.0.0 4everland.app
 0.0.0.0 4everland.io
-0.0.0.0 4khdcamera.com
 0.0.0.0 4kp.de
 0.0.0.0 4mydomain.com
 0.0.0.0 4nmn.com
@@ -417,6 +416,7 @@
 0.0.0.0 blinkweb.com
 0.0.0.0 blizzie.net
 0.0.0.0 blog-online.eu
+0.0.0.0 blog.co.uk
 0.0.0.0 blog.lc
 0.0.0.0 blogcheese.com
 0.0.0.0 blogdns.com
@@ -441,6 +441,7 @@
 0.0.0.0 blogspot.co.at
 0.0.0.0 blogspot.co.id
 0.0.0.0 blogspot.co.il
+0.0.0.0 blogspot.co.in
 0.0.0.0 blogspot.co.ke
 0.0.0.0 blogspot.co.nz
 0.0.0.0 blogspot.co.uk
@@ -1051,7 +1052,6 @@
 0.0.0.0 easydns.info
 0.0.0.0 easydns.net
 0.0.0.0 easydns.org
-0.0.0.0 easyfreehosting.com
 0.0.0.0 eating-organic.net
 0.0.0.0 eatuo.com
 0.0.0.0 eb2a.com
@@ -1108,6 +1108,7 @@
 0.0.0.0 epicgamer.org
 0.0.0.0 epicmilk.com
 0.0.0.0 epizy.com
+0.0.0.0 erke.biz.tr
 0.0.0.0 erlegen.de
 0.0.0.0 es.gp
 0.0.0.0 esel.in
@@ -1354,6 +1355,7 @@
 0.0.0.0 from-wi.com
 0.0.0.0 from-wv.com
 0.0.0.0 from-wy.com
+0.0.0.0 ftp.sh
 0.0.0.0 ftp1.biz
 0.0.0.0 ftpaccess.cc
 0.0.0.0 ftpserver.biz
@@ -1953,7 +1955,6 @@
 0.0.0.0 likes-pie.com
 0.0.0.0 likescandy.com
 0.0.0.0 likesyou.org
-0.0.0.0 limit.org.uk
 0.0.0.0 line.pm
 0.0.0.0 link.ac
 0.0.0.0 linkcyb.org
@@ -2266,7 +2267,6 @@
 0.0.0.0 netmask.ca
 0.0.0.0 netten.ru
 0.0.0.0 networkguru.com
-0.0.0.0 networkoutpost.com
 0.0.0.0 netz.tl
 0.0.0.0 nevalain.ru
 0.0.0.0 newmail.ru

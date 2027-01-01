@@ -2,9 +2,9 @@
 # Description: Only the encrypted-DNS (DoH) servers that browsers and apps use to skip your blocker. Unlike `vpn-proxy-bypass`, VPNs (including a work VPN) keep working.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.30.1041
-# Last modified: 2026-12-30 10:41 UTC
-# Entries: 5466
+# Version: 2027.01.01.1110
+# Last modified: 2027-01-01 11:10 UTC
+# Entries: 5464
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH servers: https://github.com/hagezi/dns-blocklists
@@ -1707,7 +1707,6 @@
 0.0.0.0 dns.echpochmak-club.ru
 0.0.0.0 dns.edc-pws.com
 0.0.0.0 dns.eddi.net
-0.0.0.0 dns.edgeburnmedia.com
 0.0.0.0 dns.edgeworkssystems.ca
 0.0.0.0 dns.edgy.network
 0.0.0.0 dns.edison42.dev
@@ -1877,7 +1876,6 @@
 0.0.0.0 dns.hostux.net
 0.0.0.0 dns.hotta.page
 0.0.0.0 dns.housedenolf.be
-0.0.0.0 dns.hshoe.cn
 0.0.0.0 dns.huanmave.cc
 0.0.0.0 dns.hub.com.de
 0.0.0.0 dns.hubservices.vn
@@ -2198,6 +2196,7 @@
 0.0.0.0 dns.nic.in
 0.0.0.0 dns.niccoli.cc
 0.0.0.0 dns.nick-slowinski.de
+0.0.0.0 dns.nicolas-dorriere.fr
 0.0.0.0 dns.nicolas.vip
 0.0.0.0 dns.nieto.app
 0.0.0.0 dns.nietostuff.com
@@ -2825,7 +2824,6 @@
 0.0.0.0 dns5.gamersonline.me
 0.0.0.0 dns5.home-albrecht.com
 0.0.0.0 dns53.dipen.me
-0.0.0.0 dns6.web.id
 0.0.0.0 dns8.org
 0.0.0.0 dns9.quad9.net
 0.0.0.0 dns9999.duckdns.org
