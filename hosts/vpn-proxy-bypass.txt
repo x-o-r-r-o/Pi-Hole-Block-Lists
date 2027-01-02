@@ -2,9 +2,9 @@
 # Description: VPNs, web proxies and encrypted-DNS services that people use to get around blocking. Use with the other lists to stop bypassing (may block a work VPN).
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2027.01.01.1110
-# Last modified: 2027-01-01 11:10 UTC
-# Entries: 22849
+# Version: 2027.01.02.1024
+# Last modified: 2027-01-02 10:24 UTC
+# Entries: 22850
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi DoH/VPN/Proxy Bypass: https://github.com/hagezi/dns-blocklists
@@ -705,7 +705,6 @@
 0.0.0.0 5.188.124.13.nip.io
 0.0.0.0 5.188.124.13.sslip.io
 0.0.0.0 5.188.124.13.traefik.me
-0.0.0.0 5.thetravelingtourguide.com
 0.0.0.0 501w.net
 0.0.0.0 502cloud.top
 0.0.0.0 502jsq.cc
@@ -1410,7 +1409,6 @@
 0.0.0.0 adguard.adrianofrongillo.ovh
 0.0.0.0 adguard.aenth.com
 0.0.0.0 adguard.agadez.net
-0.0.0.0 adguard.ajinga.net
 0.0.0.0 adguard.alex-tools.dev
 0.0.0.0 adguard.almanasports.com
 0.0.0.0 adguard.altgr.xyz
@@ -7156,7 +7154,6 @@
 0.0.0.0 borbgbfx.cc
 0.0.0.0 borderlessvpn.io
 0.0.0.0 bore.pub
-0.0.0.0 boredomarcade.xyz
 0.0.0.0 boredomss.a.ssl.fastly.net
 0.0.0.0 boredonasndkf.global.ssl.fastly.net
 0.0.0.0 borisov.page
@@ -9416,7 +9413,6 @@
 0.0.0.0 dns.flatuslifir.is
 0.0.0.0 dns.flightspace.net
 0.0.0.0 dns.floriantinney.de
-0.0.0.0 dns.flux24.net
 0.0.0.0 dns.flwagners.com
 0.0.0.0 dns.flyer.vn
 0.0.0.0 dns.flymc.cc
@@ -10854,6 +10850,7 @@
 0.0.0.0 doh.xfinity.com
 0.0.0.0 doh.xorlet.ru
 0.0.0.0 doh.xyz
+0.0.0.0 doh.yspv.ru
 0.0.0.0 doh.ywhost.com
 0.0.0.0 doh.zhongbr.uk
 0.0.0.0 doh.zknt.org
@@ -11430,6 +11427,7 @@
 0.0.0.0 edcdco.com
 0.0.0.0 eddi.usgovtrafficmanager.net
 0.0.0.0 eddyaugie4ever.info.north-kazakhstan.su.cdn.cloudflare.net
+0.0.0.0 eddyvpn.com
 0.0.0.0 edf87dd47d352bf3648ab0caf4476ed2.top
 0.0.0.0 edgar.tobkar.net
 0.0.0.0 edge-intl.ygjs.org
@@ -11542,7 +11540,6 @@
 0.0.0.0 emozee.cf
 0.0.0.0 emploresurflusavpn.tk
 0.0.0.0 emuby.com
-0.0.0.0 en-proxy.com
 0.0.0.0 enclosr.co
 0.0.0.0 enclypt.com
 0.0.0.0 encrypt-panicnitro.me
@@ -15394,6 +15391,7 @@
 0.0.0.0 liquidvpn.com
 0.0.0.0 lisproxy.com
 0.0.0.0 list.proxyloom.com
+0.0.0.0 listening.chinapoem.org
 0.0.0.0 listvpn.net
 0.0.0.0 lite.xdp.es
 0.0.0.0 litebrowser.net
@@ -16072,7 +16070,6 @@
 0.0.0.0 mx1.therealauthority.com
 0.0.0.0 mxcc.top
 0.0.0.0 mxo4bkqvdityebzvp.xyz
-0.0.0.0 mxvhiahu.com
 0.0.0.0 mxvszrpta.com
 0.0.0.0 mxwljsq.com
 0.0.0.0 my-api.cn
@@ -16754,7 +16751,6 @@
 0.0.0.0 nsown.com
 0.0.0.0 nstabiology.org
 0.0.0.0 nsv4w.com
-0.0.0.0 ntdll.xyz
 0.0.0.0 nthelead.com
 0.0.0.0 nthlink.com
 0.0.0.0 nthu.cc
@@ -17838,6 +17834,7 @@
 0.0.0.0 proxylokky.com
 0.0.0.0 proxymaster.help
 0.0.0.0 proxymaster.me
+0.0.0.0 proxymefree.com
 0.0.0.0 proxymesh.com
 0.0.0.0 proxymgr.com
 0.0.0.0 proxymint.click
@@ -17847,6 +17844,7 @@
 0.0.0.0 proxymtprototg.xyz
 0.0.0.0 proxymule.com
 0.0.0.0 proxynet.tech
+0.0.0.0 proxyoku.com
 0.0.0.0 proxyorb.com
 0.0.0.0 proxypal.net
 0.0.0.0 proxypartner.yiaitool.com
@@ -17914,6 +17912,7 @@
 0.0.0.0 proxywardvpnusunblock.tk
 0.0.0.0 proxyway.com
 0.0.0.0 proxyweb.com.es
+0.0.0.0 proxywebsite.co.uk
 0.0.0.0 proxywindow.com
 0.0.0.0 proxywing.com
 0.0.0.0 proxywizz.com
@@ -18863,6 +18862,7 @@
 0.0.0.0 sfasoftballcamps.com
 0.0.0.0 sfcxop.cc
 0.0.0.0 sfmcut.com
+0.0.0.0 sfsso.cn
 0.0.0.0 sfxhkbifd.ipv64.net
 0.0.0.0 sg-119.cattery.work
 0.0.0.0 sg-dns1.bancuh.com
@@ -19178,6 +19178,7 @@
 0.0.0.0 softvpn.ml
 0.0.0.0 sohex.xyz
 0.0.0.0 soho-vpn.org
+0.0.0.0 sokemirror.fyi
 0.0.0.0 solarsie.com
 0.0.0.0 solaxy.live
 0.0.0.0 soldervibe.com
@@ -19250,7 +19251,6 @@
 0.0.0.0 speedycdn.fun
 0.0.0.0 speedycdn.space
 0.0.0.0 speedycdn.xyz
-0.0.0.0 speedyth.com
 0.0.0.0 spells.myaddr.dev
 0.0.0.0 spicevpn.com
 0.0.0.0 spide.network
@@ -22209,6 +22209,7 @@
 0.0.0.0 xg8tw7gfox.site
 0.0.0.0 xghfi97mk6.com
 0.0.0.0 xgndgeyn.com
+0.0.0.0 xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
 0.0.0.0 xhj123.xyz
 0.0.0.0 xhj1314.com
 0.0.0.0 xhj777.com

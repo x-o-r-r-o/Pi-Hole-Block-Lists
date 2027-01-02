@@ -3,9 +3,9 @@
 ! Description: Phone-maker and app telemetry/tracking (Apple, Samsung, Xiaomi, Huawei, Oppo/Realme, Vivo, TikTok) plus Android trackers.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2026.12.30.1041
-! Last modified: 2026-12-30 10:41 UTC
-! Entries: 3291
+! Version: 2027.01.02.1024
+! Last modified: 2027-01-02 10:24 UTC
+! Entries: 3290
 !
 ! Built from these sources (see their licenses):
 !   - Perflyst Android Tracking: https://github.com/Perflyst/PiHoleBlocklist
@@ -1754,7 +1754,6 @@
 ||log19-applog-useast2a.tiktokv.com^
 ||log19-applog-useast5.us.tiktokv.com^
 ||log19-normal-alisg.tiktokv.com^
-||log19-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||log19-normal-no1a.tiktokv.eu^
 ||log19-normal-useast1a.tiktokv.com^
 ||log19-normal-useast2a.tiktokv.com^

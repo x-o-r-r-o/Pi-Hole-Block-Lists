@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2027.01.01.1110
-# Last modified: 2027-01-01 11:10 UTC
-# Entries: 3369
+# Version: 2027.01.02.1024
+# Last modified: 2027-01-02 10:24 UTC
+# Entries: 3337
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -631,7 +631,6 @@ cleansite.biz
 cleansite.info
 cleansite.us
 cli.re
-clickip.de
 client.c6gj-static.net
 client.h-vpn.org
 client.holax.io
@@ -763,7 +762,6 @@ dd-dns.de
 ddl2.pl
 ddns-ip.net
 ddns-only.xyz
-ddns.cam
 ddns.com.br
 ddns.com.co
 ddns.info
@@ -831,11 +829,9 @@ diowebhost.com
 diskstation.eu
 diskstation.org
 ditchyourip.com
-dive2.net
 diyplans.org
 dlinkddns.com
 dmtr.ru
-dn3.co
 dnc.su
 dnet.hu
 dnmcoffman.com
@@ -980,7 +976,6 @@ dynamicdns.com.co
 dynamicdns.me.uk
 dynamicdns.org.uk
 dynamisches-dns.de
-dynamix.run
 dynathome.net
 dyndns-at-home.com
 dyndns-at-work.com
@@ -1216,8 +1211,6 @@ fleek.co
 flexiblegeeks.com
 flf.li
 fli.so
-flick2.me
-flick2.net
 flirten.info
 flnet.org
 float-zone.com
@@ -1225,8 +1218,6 @@ flowergardendaycare.com
 flu.cc
 fluxus.org
 flyjasper.ca
-flyme2.me
-flyme2.net
 for-better.biz
 for-ladys.de
 for-more.biz
@@ -1234,6 +1225,8 @@ for-our.info
 for-some.biz
 for-the.biz
 foreignresident.com
+forgot.her.name
+forgot.his.name
 formbuddy.com
 foroemprende.com
 forss.to
@@ -1368,8 +1361,6 @@ fun.pe
 fun5.de
 fw.bz
 fwh.is
-fxnxs.com
-g2url.com
 gakken.shop
 galeon.com
 galleonvpn.com
@@ -1405,7 +1396,6 @@ gigaportal.pl
 giize.com
 gilde.in
 gildenseite.de
-glddns.com
 gleeze.com
 glide.page
 glitch.me
@@ -1413,7 +1403,6 @@ global-instr.us
 gluebank.com
 gmz.cc
 gnway.cc
-go2host.co
 godaddysites.com
 godrejeyetrace.com
 gofreeserve.com
@@ -1457,7 +1446,6 @@ guide.lc
 guild-site.com
 gurcanozturk.com
 gurdit.com
-guthriecontainers.com
 gw.lt
 gw1.org
 h-o-s-t.name
@@ -1482,7 +1470,6 @@ hashnode.dev
 hbmc.net
 health-carereform.com
 healthyemployee.me
-her.name
 here-for-more.info
 herodias.net
 heroinewarrior.com
@@ -1498,7 +1485,6 @@ hilfe24h.de
 hin.tw
 hinerava.com
 hiprinter.com
-his.name
 hitremixes.com
 hl.cn
 hldns.com
@@ -1547,9 +1533,7 @@ hopto.com
 hopto.me
 hopto.org
 hormoud.best
-host2.me
 host2go.net
-hostdns.me
 hostedforfree.com
 hostfree.pw
 hosthampster.com
@@ -1572,7 +1556,6 @@ hst5.com
 hstn.me
 html-5.me
 htmlcomponentservice.com
-htmlpasta.com
 http01.com
 http80.info
 https443.com
@@ -1850,7 +1833,6 @@ joomla.com
 jp.gp
 jpe.gs
 ju.mp
-jump2me.com
 jumpingcrab.com
 jundy.org
 jungleheart.com
@@ -1933,13 +1915,11 @@ lebtimnetz.de
 lee.mx
 leechall.com
 leetleech.org
-legitdns.com
 leitud.ee
 leitungsen.de
 leivo.org
 lernt.de
 lessmiths.com
-letsgo2.me
 level3.net
 lflink.com
 lflinkup.com
@@ -2050,7 +2030,6 @@ medittech.com
 mefound.com
 mega-debrid.eu
 meibu.net
-meicosoft.com
 mein-vigor.de
 melakaboy.com
 melbrotech.co.za
@@ -2157,7 +2136,6 @@ mybluehost.me
 mybluehostin.me
 myclarevision.com
 myclickfunnels.com
-mycompany.tv
 mycpanel.rs
 mydad.info
 myddns.biz
@@ -2181,7 +2159,6 @@ myftpupload.com
 myfunnelish.com
 mygamesonline.org
 myhome-server.de
-myhouse.tv
 myip.org
 myiphost.com
 myjino.ru
@@ -2256,11 +2233,9 @@ neptunproxies.com
 nerdcamp.net
 nerdpol.ovh
 net-freaks.com
-net2me.me
 netcabo.pt
 netcraze.pro
 netdorm.com
-netea.me
 netfast.org
 nethouse.ru
 netlord.de
@@ -2531,7 +2506,6 @@ pp.ua
 prettyweak.com
 preview-domain.com
 priamaakcia.sk
-pride.moe
 primetap.com
 privat.lc
 privatedns.com
@@ -2555,7 +2529,6 @@ proxygate.net
 proxyheaven.io
 proxyrack.com
 proxystrike.io
-prvcy.page
 psce.pw
 psee.io
 psend.com
@@ -2795,13 +2768,10 @@ sitey.me
 sitodom.website
 skc.su
 skies.tw
-skipurl.me
-skipurl.org
 skul.de
 slasdot.com
 slashproxies.io
 sleepless.hk
-slide2.net
 sline.net
 slwatch.co
 sly.io
@@ -2810,7 +2780,6 @@ slyip.net
 smelly.cc
 sms.cr
 smsu.io
-snap2.info
 sne.jp
 snifferip.com
 soccerstreamingvpn.com
@@ -2895,7 +2864,6 @@ sux.ms
 sv.gp
 sviluppo.host
 sweb.cz
-swoop2.me
 swtest.ru
 sxx.in
 sylu.net
@@ -2964,6 +2932,7 @@ tiiny.io
 tiiny.site
 tilda.ws
 timeforchangecounselling.com
+tintira.com
 tinylink.in
 tinyrealm.com
 tinyupload.com
@@ -3132,7 +3101,6 @@ vicp.la
 vicp.me
 vicp.net
 vidcloud.co
-vietnamddns.com
 viewdns.net
 viiic.net
 vinaddns.com

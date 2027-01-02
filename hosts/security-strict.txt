@@ -2,9 +2,9 @@
 # Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2027.01.01.1110
-# Last modified: 2027-01-01 11:10 UTC
-# Entries: 3369
+# Version: 2027.01.02.1024
+# Last modified: 2027-01-02 10:24 UTC
+# Entries: 3337
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -631,7 +631,6 @@
 0.0.0.0 cleansite.info
 0.0.0.0 cleansite.us
 0.0.0.0 cli.re
-0.0.0.0 clickip.de
 0.0.0.0 client.c6gj-static.net
 0.0.0.0 client.h-vpn.org
 0.0.0.0 client.holax.io
@@ -763,7 +762,6 @@
 0.0.0.0 ddl2.pl
 0.0.0.0 ddns-ip.net
 0.0.0.0 ddns-only.xyz
-0.0.0.0 ddns.cam
 0.0.0.0 ddns.com.br
 0.0.0.0 ddns.com.co
 0.0.0.0 ddns.info
@@ -831,11 +829,9 @@
 0.0.0.0 diskstation.eu
 0.0.0.0 diskstation.org
 0.0.0.0 ditchyourip.com
-0.0.0.0 dive2.net
 0.0.0.0 diyplans.org
 0.0.0.0 dlinkddns.com
 0.0.0.0 dmtr.ru
-0.0.0.0 dn3.co
 0.0.0.0 dnc.su
 0.0.0.0 dnet.hu
 0.0.0.0 dnmcoffman.com
@@ -980,7 +976,6 @@
 0.0.0.0 dynamicdns.me.uk
 0.0.0.0 dynamicdns.org.uk
 0.0.0.0 dynamisches-dns.de
-0.0.0.0 dynamix.run
 0.0.0.0 dynathome.net
 0.0.0.0 dyndns-at-home.com
 0.0.0.0 dyndns-at-work.com
@@ -1216,8 +1211,6 @@
 0.0.0.0 flexiblegeeks.com
 0.0.0.0 flf.li
 0.0.0.0 fli.so
-0.0.0.0 flick2.me
-0.0.0.0 flick2.net
 0.0.0.0 flirten.info
 0.0.0.0 flnet.org
 0.0.0.0 float-zone.com
@@ -1225,8 +1218,6 @@
 0.0.0.0 flu.cc
 0.0.0.0 fluxus.org
 0.0.0.0 flyjasper.ca
-0.0.0.0 flyme2.me
-0.0.0.0 flyme2.net
 0.0.0.0 for-better.biz
 0.0.0.0 for-ladys.de
 0.0.0.0 for-more.biz
@@ -1234,6 +1225,8 @@
 0.0.0.0 for-some.biz
 0.0.0.0 for-the.biz
 0.0.0.0 foreignresident.com
+0.0.0.0 forgot.her.name
+0.0.0.0 forgot.his.name
 0.0.0.0 formbuddy.com
 0.0.0.0 foroemprende.com
 0.0.0.0 forss.to
@@ -1368,8 +1361,6 @@
 0.0.0.0 fun5.de
 0.0.0.0 fw.bz
 0.0.0.0 fwh.is
-0.0.0.0 fxnxs.com
-0.0.0.0 g2url.com
 0.0.0.0 gakken.shop
 0.0.0.0 galeon.com
 0.0.0.0 galleonvpn.com
@@ -1405,7 +1396,6 @@
 0.0.0.0 giize.com
 0.0.0.0 gilde.in
 0.0.0.0 gildenseite.de
-0.0.0.0 glddns.com
 0.0.0.0 gleeze.com
 0.0.0.0 glide.page
 0.0.0.0 glitch.me
@@ -1413,7 +1403,6 @@
 0.0.0.0 gluebank.com
 0.0.0.0 gmz.cc
 0.0.0.0 gnway.cc
-0.0.0.0 go2host.co
 0.0.0.0 godaddysites.com
 0.0.0.0 godrejeyetrace.com
 0.0.0.0 gofreeserve.com
@@ -1457,7 +1446,6 @@
 0.0.0.0 guild-site.com
 0.0.0.0 gurcanozturk.com
 0.0.0.0 gurdit.com
-0.0.0.0 guthriecontainers.com
 0.0.0.0 gw.lt
 0.0.0.0 gw1.org
 0.0.0.0 h-o-s-t.name
@@ -1482,7 +1470,6 @@
 0.0.0.0 hbmc.net
 0.0.0.0 health-carereform.com
 0.0.0.0 healthyemployee.me
-0.0.0.0 her.name
 0.0.0.0 here-for-more.info
 0.0.0.0 herodias.net
 0.0.0.0 heroinewarrior.com
@@ -1498,7 +1485,6 @@
 0.0.0.0 hin.tw
 0.0.0.0 hinerava.com
 0.0.0.0 hiprinter.com
-0.0.0.0 his.name
 0.0.0.0 hitremixes.com
 0.0.0.0 hl.cn
 0.0.0.0 hldns.com
@@ -1547,9 +1533,7 @@
 0.0.0.0 hopto.me
 0.0.0.0 hopto.org
 0.0.0.0 hormoud.best
-0.0.0.0 host2.me
 0.0.0.0 host2go.net
-0.0.0.0 hostdns.me
 0.0.0.0 hostedforfree.com
 0.0.0.0 hostfree.pw
 0.0.0.0 hosthampster.com
@@ -1572,7 +1556,6 @@
 0.0.0.0 hstn.me
 0.0.0.0 html-5.me
 0.0.0.0 htmlcomponentservice.com
-0.0.0.0 htmlpasta.com
 0.0.0.0 http01.com
 0.0.0.0 http80.info
 0.0.0.0 https443.com
@@ -1850,7 +1833,6 @@
 0.0.0.0 jp.gp
 0.0.0.0 jpe.gs
 0.0.0.0 ju.mp
-0.0.0.0 jump2me.com
 0.0.0.0 jumpingcrab.com
 0.0.0.0 jundy.org
 0.0.0.0 jungleheart.com
@@ -1933,13 +1915,11 @@
 0.0.0.0 lee.mx
 0.0.0.0 leechall.com
 0.0.0.0 leetleech.org
-0.0.0.0 legitdns.com
 0.0.0.0 leitud.ee
 0.0.0.0 leitungsen.de
 0.0.0.0 leivo.org
 0.0.0.0 lernt.de
 0.0.0.0 lessmiths.com
-0.0.0.0 letsgo2.me
 0.0.0.0 level3.net
 0.0.0.0 lflink.com
 0.0.0.0 lflinkup.com
@@ -2050,7 +2030,6 @@
 0.0.0.0 mefound.com
 0.0.0.0 mega-debrid.eu
 0.0.0.0 meibu.net
-0.0.0.0 meicosoft.com
 0.0.0.0 mein-vigor.de
 0.0.0.0 melakaboy.com
 0.0.0.0 melbrotech.co.za
@@ -2157,7 +2136,6 @@
 0.0.0.0 mybluehostin.me
 0.0.0.0 myclarevision.com
 0.0.0.0 myclickfunnels.com
-0.0.0.0 mycompany.tv
 0.0.0.0 mycpanel.rs
 0.0.0.0 mydad.info
 0.0.0.0 myddns.biz
@@ -2181,7 +2159,6 @@
 0.0.0.0 myfunnelish.com
 0.0.0.0 mygamesonline.org
 0.0.0.0 myhome-server.de
-0.0.0.0 myhouse.tv
 0.0.0.0 myip.org
 0.0.0.0 myiphost.com
 0.0.0.0 myjino.ru
@@ -2256,11 +2233,9 @@
 0.0.0.0 nerdcamp.net
 0.0.0.0 nerdpol.ovh
 0.0.0.0 net-freaks.com
-0.0.0.0 net2me.me
 0.0.0.0 netcabo.pt
 0.0.0.0 netcraze.pro
 0.0.0.0 netdorm.com
-0.0.0.0 netea.me
 0.0.0.0 netfast.org
 0.0.0.0 nethouse.ru
 0.0.0.0 netlord.de
@@ -2531,7 +2506,6 @@
 0.0.0.0 prettyweak.com
 0.0.0.0 preview-domain.com
 0.0.0.0 priamaakcia.sk
-0.0.0.0 pride.moe
 0.0.0.0 primetap.com
 0.0.0.0 privat.lc
 0.0.0.0 privatedns.com
@@ -2555,7 +2529,6 @@
 0.0.0.0 proxyheaven.io
 0.0.0.0 proxyrack.com
 0.0.0.0 proxystrike.io
-0.0.0.0 prvcy.page
 0.0.0.0 psce.pw
 0.0.0.0 psee.io
 0.0.0.0 psend.com
@@ -2795,13 +2768,10 @@
 0.0.0.0 sitodom.website
 0.0.0.0 skc.su
 0.0.0.0 skies.tw
-0.0.0.0 skipurl.me
-0.0.0.0 skipurl.org
 0.0.0.0 skul.de
 0.0.0.0 slasdot.com
 0.0.0.0 slashproxies.io
 0.0.0.0 sleepless.hk
-0.0.0.0 slide2.net
 0.0.0.0 sline.net
 0.0.0.0 slwatch.co
 0.0.0.0 sly.io
@@ -2810,7 +2780,6 @@
 0.0.0.0 smelly.cc
 0.0.0.0 sms.cr
 0.0.0.0 smsu.io
-0.0.0.0 snap2.info
 0.0.0.0 sne.jp
 0.0.0.0 snifferip.com
 0.0.0.0 soccerstreamingvpn.com
@@ -2895,7 +2864,6 @@
 0.0.0.0 sv.gp
 0.0.0.0 sviluppo.host
 0.0.0.0 sweb.cz
-0.0.0.0 swoop2.me
 0.0.0.0 swtest.ru
 0.0.0.0 sxx.in
 0.0.0.0 sylu.net
@@ -2964,6 +2932,7 @@
 0.0.0.0 tiiny.site
 0.0.0.0 tilda.ws
 0.0.0.0 timeforchangecounselling.com
+0.0.0.0 tintira.com
 0.0.0.0 tinylink.in
 0.0.0.0 tinyrealm.com
 0.0.0.0 tinyupload.com
@@ -3132,7 +3101,6 @@
 0.0.0.0 vicp.me
 0.0.0.0 vicp.net
 0.0.0.0 vidcloud.co
-0.0.0.0 vietnamddns.com
 0.0.0.0 viewdns.net
 0.0.0.0 viiic.net
 0.0.0.0 vinaddns.com

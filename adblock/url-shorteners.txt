@@ -3,9 +3,9 @@
 ! Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2027.01.01.1110
-! Last modified: 2027-01-01 11:10 UTC
-! Entries: 9353
+! Version: 2027.01.02.1024
+! Last modified: 2027-01-02 10:24 UTC
+! Entries: 9351
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -310,7 +310,6 @@
 ||6b.cz^
 ||6bit.in^
 ||6ct.org^
-||6du.in^
 ||6g6.eu^
 ||6mm.in^
 ||6nmd.us^
@@ -749,7 +748,6 @@
 ||appscross.com^
 ||appsfly.co^
 ||appurl.io^
-||appwhats.in^
 ||apsense.cc^
 ||apticirl.com^
 ||aptsbyusu.com^
@@ -1687,7 +1685,6 @@
 ||convertcase.org^
 ||converterpanda.com^
 ||convertloom.com^
-||conviva.live^
 ||cookcenter.info^
 ||coop.uk^
 ||coopurl.com^
@@ -1786,6 +1783,7 @@
 ||curturl.net^
 ||curty.in^
 ||cus.bio^
+||customurlshortener.com^
 ||cut-ly.com^
 ||cut.by^
 ||cut.gl^
@@ -6621,6 +6619,7 @@
 ||short.neos.eu^
 ||short.organicweb.top^
 ||short.ovh^
+||short.pe^
 ||short.php8developer.com^
 ||short.profi.lv^
 ||short.razinj.com^
@@ -7749,7 +7748,6 @@
 ||tisfri.se^
 ||titaniumlinks.com^
 ||titleagentmarketing.com^
-||titly.pro^
 ||tiy.be^
 ||tj-bet88.store^
 ||tj.wtf^
@@ -7903,6 +7901,7 @@
 ||travl.rs^
 ||trbs.link^
 ||trck.me^
+||treelinked.com^
 ||treezy.com.br^
 ||tres.at^
 ||trezurl.ir^
@@ -8666,6 +8665,7 @@
 ||visionia.site^
 ||visit.my^
 ||visit.st^
+||visitame.app^
 ||visitmy.link^
 ||visitmylinks.com^
 ||visitsitenow.com^
@@ -9076,8 +9076,6 @@
 ||xx.co.nz^
 ||xxlink.me^
 ||xxs.pt^
-||xxxdwz.cc^
-||xxxdwz.co^
 ||xxxl.ink^
 ||xy.ar^
 ||xzb.cc^

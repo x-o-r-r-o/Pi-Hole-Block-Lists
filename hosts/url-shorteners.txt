@@ -2,9 +2,9 @@
 # Description: Link shorteners (bit.ly, tinyurl and ~10,000 more) that hide where scam links go. Also breaks normal shortened links.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2027.01.01.1110
-# Last modified: 2027-01-01 11:10 UTC
-# Entries: 9353
+# Version: 2027.01.02.1024
+# Last modified: 2027-01-02 10:24 UTC
+# Entries: 9351
 #
 # Built from these sources (see their licenses):
 #   - HaGeZi URL Shortener: https://github.com/hagezi/dns-blocklists
@@ -309,7 +309,6 @@
 0.0.0.0 6b.cz
 0.0.0.0 6bit.in
 0.0.0.0 6ct.org
-0.0.0.0 6du.in
 0.0.0.0 6g6.eu
 0.0.0.0 6mm.in
 0.0.0.0 6nmd.us
@@ -748,7 +747,6 @@
 0.0.0.0 appscross.com
 0.0.0.0 appsfly.co
 0.0.0.0 appurl.io
-0.0.0.0 appwhats.in
 0.0.0.0 apsense.cc
 0.0.0.0 apticirl.com
 0.0.0.0 aptsbyusu.com
@@ -1686,7 +1684,6 @@
 0.0.0.0 convertcase.org
 0.0.0.0 converterpanda.com
 0.0.0.0 convertloom.com
-0.0.0.0 conviva.live
 0.0.0.0 cookcenter.info
 0.0.0.0 coop.uk
 0.0.0.0 coopurl.com
@@ -1785,6 +1782,7 @@
 0.0.0.0 curturl.net
 0.0.0.0 curty.in
 0.0.0.0 cus.bio
+0.0.0.0 customurlshortener.com
 0.0.0.0 cut-ly.com
 0.0.0.0 cut.by
 0.0.0.0 cut.gl
@@ -6620,6 +6618,7 @@
 0.0.0.0 short.neos.eu
 0.0.0.0 short.organicweb.top
 0.0.0.0 short.ovh
+0.0.0.0 short.pe
 0.0.0.0 short.php8developer.com
 0.0.0.0 short.profi.lv
 0.0.0.0 short.razinj.com
@@ -7748,7 +7747,6 @@
 0.0.0.0 tisfri.se
 0.0.0.0 titaniumlinks.com
 0.0.0.0 titleagentmarketing.com
-0.0.0.0 titly.pro
 0.0.0.0 tiy.be
 0.0.0.0 tj-bet88.store
 0.0.0.0 tj.wtf
@@ -7902,6 +7900,7 @@
 0.0.0.0 travl.rs
 0.0.0.0 trbs.link
 0.0.0.0 trck.me
+0.0.0.0 treelinked.com
 0.0.0.0 treezy.com.br
 0.0.0.0 tres.at
 0.0.0.0 trezurl.ir
@@ -8665,6 +8664,7 @@
 0.0.0.0 visionia.site
 0.0.0.0 visit.my
 0.0.0.0 visit.st
+0.0.0.0 visitame.app
 0.0.0.0 visitmy.link
 0.0.0.0 visitmylinks.com
 0.0.0.0 visitsitenow.com
@@ -9075,8 +9075,6 @@
 0.0.0.0 xx.co.nz
 0.0.0.0 xxlink.me
 0.0.0.0 xxs.pt
-0.0.0.0 xxxdwz.cc
-0.0.0.0 xxxdwz.co
 0.0.0.0 xxxl.ink
 0.0.0.0 xy.ar
 0.0.0.0 xzb.cc

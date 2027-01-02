@@ -3,9 +3,9 @@
 ! Description: VPNs, web proxies and encrypted-DNS services that people use to get around blocking. Use with the other lists to stop bypassing (may block a work VPN).
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2027.01.01.1110
-! Last modified: 2027-01-01 11:10 UTC
-! Entries: 18703
+! Version: 2027.01.02.1024
+! Last modified: 2027-01-02 10:24 UTC
+! Entries: 18704
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi DoH/VPN/Proxy Bypass: https://github.com/hagezi/dns-blocklists
@@ -700,7 +700,6 @@
 ||5.188.124.13.nip.io^
 ||5.188.124.13.sslip.io^
 ||5.188.124.13.traefik.me^
-||5.thetravelingtourguide.com^
 ||501w.net^
 ||502cloud.top^
 ||502jsq.cc^
@@ -1399,7 +1398,6 @@
 ||adguard.adrianofrongillo.ovh^
 ||adguard.aenth.com^
 ||adguard.agadez.net^
-||adguard.ajinga.net^
 ||adguard.alex-tools.dev^
 ||adguard.almanasports.com^
 ||adguard.altgr.xyz^
@@ -3157,7 +3155,6 @@
 ||borbgbfx.cc^
 ||borderlessvpn.io^
 ||bore.pub^
-||boredomarcade.xyz^
 ||boredomss.a.ssl.fastly.net^
 ||boredonasndkf.global.ssl.fastly.net^
 ||borisov.page^
@@ -5406,7 +5403,6 @@
 ||dns.flatuslifir.is^
 ||dns.flightspace.net^
 ||dns.floriantinney.de^
-||dns.flux24.net^
 ||dns.flwagners.com^
 ||dns.flyer.vn^
 ||dns.flymc.cc^
@@ -6777,6 +6773,7 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -7335,6 +7332,7 @@
 ||edcdco.com^
 ||eddi.usgovtrafficmanager.net^
 ||eddyaugie4ever.info.north-kazakhstan.su.cdn.cloudflare.net^
+||eddyvpn.com^
 ||edf87dd47d352bf3648ab0caf4476ed2.top^
 ||edgar.tobkar.net^
 ||edge-intl.ygjs.org^
@@ -7446,7 +7444,6 @@
 ||emozee.cf^
 ||emploresurflusavpn.tk^
 ||emuby.com^
-||en-proxy.com^
 ||enclosr.co^
 ||enclypt.com^
 ||encrypt-panicnitro.me^
@@ -11280,6 +11277,7 @@
 ||liquidvpn.com^
 ||lisproxy.com^
 ||list.proxyloom.com^
+||listening.chinapoem.org^
 ||listvpn.net^
 ||lite.xdp.es^
 ||litebrowser.net^
@@ -11956,7 +11954,6 @@
 ||mx1.therealauthority.com^
 ||mxcc.top^
 ||mxo4bkqvdityebzvp.xyz^
-||mxvhiahu.com^
 ||mxvszrpta.com^
 ||mxwljsq.com^
 ||my-api.cn^
@@ -12636,7 +12633,6 @@
 ||nsown.com^
 ||nstabiology.org^
 ||nsv4w.com^
-||ntdll.xyz^
 ||nthelead.com^
 ||nthlink.com^
 ||nthu.cc^
@@ -13715,6 +13711,7 @@
 ||proxylokky.com^
 ||proxymaster.help^
 ||proxymaster.me^
+||proxymefree.com^
 ||proxymesh.com^
 ||proxymgr.com^
 ||proxymint.click^
@@ -13724,6 +13721,7 @@
 ||proxymtprototg.xyz^
 ||proxymule.com^
 ||proxynet.tech^
+||proxyoku.com^
 ||proxyorb.com^
 ||proxypal.net^
 ||proxypartner.yiaitool.com^
@@ -13791,6 +13789,7 @@
 ||proxywardvpnusunblock.tk^
 ||proxyway.com^
 ||proxyweb.com.es^
+||proxywebsite.co.uk^
 ||proxywindow.com^
 ||proxywing.com^
 ||proxywizz.com^
@@ -14728,6 +14727,7 @@
 ||sfasoftballcamps.com^
 ||sfcxop.cc^
 ||sfmcut.com^
+||sfsso.cn^
 ||sfxhkbifd.ipv64.net^
 ||sg-119.cattery.work^
 ||sg-w-1.nashkan.net^
@@ -15041,6 +15041,7 @@
 ||softvpn.ml^
 ||sohex.xyz^
 ||soho-vpn.org^
+||sokemirror.fyi^
 ||solarsie.com^
 ||solaxy.live^
 ||soldervibe.com^
@@ -15113,7 +15114,6 @@
 ||speedycdn.fun^
 ||speedycdn.space^
 ||speedycdn.xyz^
-||speedyth.com^
 ||spells.myaddr.dev^
 ||spicevpn.com^
 ||spide.network^
@@ -18064,6 +18064,7 @@
 ||xg8tw7gfox.site^
 ||xghfi97mk6.com^
 ||xgndgeyn.com^
+||xhcvjesjdfhdjs.iocijkwedsf.saahee.cn^
 ||xhj123.xyz^
 ||xhj1314.com^
 ||xhj777.com^

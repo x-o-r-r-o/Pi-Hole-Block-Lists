@@ -2,9 +2,9 @@
 # Description: Spy and monitoring apps that can be secretly installed on a phone to track messages and location. Also blocks parental-control apps such as Bark, so don't use it if you rely on one.
 # Format: plain domains (Pi-hole, AdGuard Home)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 950
+# Version: 2027.01.02.1024
+# Last modified: 2027-01-02 10:24 UTC
+# Entries: 955
 #
 # Built from these sources (see their licenses):
 #   - Université Toulouse Capitole: stalkerware & monitoring apps: https://dsi.ut-capitole.fr/blacklists/
@@ -88,6 +88,7 @@ api.free-spy.com
 api.lifecircle.app
 api.mobilebackup.biz
 api.mobilespy.at
+api.monimaster.com
 api.mycellspy.com
 api.ogymogy.com
 api.seniorsafetyapp.com
@@ -118,6 +119,7 @@ app.antifurtodroid.com
 app.api.spyzie.wondershare.cn
 app.appspy.net
 app.foreverspy.com
+app.refog.com
 app.snoopza.com
 app.xdspy.app
 app.xyspy.com
@@ -365,6 +367,7 @@ m.asgardtech.ru
 m.lifecircle.app
 maglook.eu
 maxxspy.com
+mbws.monimaster.com
 mcloud-api.thd.cc
 media-sync-a.copy9.com
 media-sync-a.exactspy.com
@@ -498,6 +501,8 @@ ogymoggy.firebaseio.com
 olurdaolurdediler.shop
 onespy-in-196211.firebaseio.com
 onlinefundb.com
+ovh1.refog.com
+ovh3.hw.cab
 package.mrec24.com
 package2.mrec24.com
 panel.spy24.net

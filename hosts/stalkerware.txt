@@ -2,9 +2,9 @@
 # Description: Spy and monitoring apps that can be secretly installed on a phone to track messages and location. Also blocks parental-control apps such as Bark, so don't use it if you rely on one.
 # Format: hosts file (0.0.0.0 domain)
 # Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-# Version: 2026.12.16.0048
-# Last modified: 2026-12-16 00:48 UTC
-# Entries: 950
+# Version: 2027.01.02.1024
+# Last modified: 2027-01-02 10:24 UTC
+# Entries: 955
 #
 # Built from these sources (see their licenses):
 #   - Université Toulouse Capitole: stalkerware & monitoring apps: https://dsi.ut-capitole.fr/blacklists/
@@ -88,6 +88,7 @@
 0.0.0.0 api.lifecircle.app
 0.0.0.0 api.mobilebackup.biz
 0.0.0.0 api.mobilespy.at
+0.0.0.0 api.monimaster.com
 0.0.0.0 api.mycellspy.com
 0.0.0.0 api.ogymogy.com
 0.0.0.0 api.seniorsafetyapp.com
@@ -118,6 +119,7 @@
 0.0.0.0 app.api.spyzie.wondershare.cn
 0.0.0.0 app.appspy.net
 0.0.0.0 app.foreverspy.com
+0.0.0.0 app.refog.com
 0.0.0.0 app.snoopza.com
 0.0.0.0 app.xdspy.app
 0.0.0.0 app.xyspy.com
@@ -365,6 +367,7 @@
 0.0.0.0 m.lifecircle.app
 0.0.0.0 maglook.eu
 0.0.0.0 maxxspy.com
+0.0.0.0 mbws.monimaster.com
 0.0.0.0 mcloud-api.thd.cc
 0.0.0.0 media-sync-a.copy9.com
 0.0.0.0 media-sync-a.exactspy.com
@@ -498,6 +501,8 @@
 0.0.0.0 olurdaolurdediler.shop
 0.0.0.0 onespy-in-196211.firebaseio.com
 0.0.0.0 onlinefundb.com
+0.0.0.0 ovh1.refog.com
+0.0.0.0 ovh3.hw.cab
 0.0.0.0 package.mrec24.com
 0.0.0.0 package2.mrec24.com
 0.0.0.0 panel.spy24.net

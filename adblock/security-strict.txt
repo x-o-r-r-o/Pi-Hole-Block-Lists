@@ -3,9 +3,9 @@
 ! Description: Extra protection on top of `security`: spam/scam-heavy domain endings (e.g. .zip, .mov), dynamic DNS and abused free hosting used by malware, and apps that resell your internet connection. May block some legitimate sites. AdGuard Home / Pi-hole v6 adblock format recommended.
 ! Format: adblock ||domain^ (AdGuard Home, Pi-hole v6; blocks subdomains too)
 ! Homepage: https://github.com/x-o-r-r-o/Pi-Hole-Block-Lists
-! Version: 2027.01.01.1110
-! Last modified: 2027-01-01 11:10 UTC
-! Entries: 3614
+! Version: 2027.01.02.1024
+! Last modified: 2027-01-02 10:24 UTC
+! Entries: 3584
 !
 ! Built from these sources (see their licenses):
 !   - HaGeZi Spam TLDs: https://github.com/hagezi/dns-blocklists
@@ -46,7 +46,7 @@
 @@||aire.ml^
 @@||akami-solutions.cc^
 @@||akko.wtf^
-@@||aloedent.shop^
+@@||am-videos.click^
 @@||amap.ml^
 @@||amazon.science^
 @@||ambr.top^
@@ -148,6 +148,7 @@
 @@||casey.prof^
 @@||catbox.moe^
 @@||catboy.best^
+@@||cdn.fitness^
 @@||cdn.fun^
 @@||cdn.moe^
 @@||cdprojekt.red^
@@ -232,7 +233,6 @@
 @@||debloat.win^
 @@||deco.site^
 @@||deltarune.wiki^
-@@||deportelibres.shop^
 @@||der-marmeladenladen.shop^
 @@||derweinladen.shop^
 @@||dhilosnetworks.cc^
@@ -312,6 +312,7 @@
 @@||eventz.today^
 @@||ewe.moe^
 @@||ewelink.cc^
+@@||experimenta.science^
 @@||expo.fyi^
 @@||faceapp.photo^
 @@||falcom.wiki^
@@ -384,6 +385,7 @@
 @@||glitchproductions.store^
 @@||godoflove.cc^
 @@||goflix.sbs^
+@@||goldband.wtf^
 @@||goodtravel.guide^
 @@||google.cf^
 @@||google.cm^
@@ -925,6 +927,7 @@
 @@||strem.bar^
 @@||strem.fun^
 @@||stremio.homes^
+@@||strims.top^
 @@||stripe.partners^
 @@||stromae.store^
 @@||suiten.top^
@@ -1717,7 +1720,6 @@
 ||cleansite.info^
 ||cleansite.us^
 ||cli.re^
-||clickip.de^
 ||client.c6gj-static.net^
 ||client.h-vpn.org^
 ||client.holax.io^
@@ -1899,11 +1901,9 @@
 ||diskstation.eu^
 ||diskstation.org^
 ||ditchyourip.com^
-||dive2.net^
 ||diyplans.org^
 ||dlinkddns.com^
 ||dmtr.ru^
-||dn3.co^
 ||dnet.hu^
 ||dnmcoffman.com^
 ||dns-auth.com^
@@ -2039,7 +2039,6 @@
 ||dynamicdns.me.uk^
 ||dynamicdns.org.uk^
 ||dynamisches-dns.de^
-||dynamix.run^
 ||dynathome.net^
 ||dyndns-at-home.com^
 ||dyndns-at-work.com^
@@ -2265,16 +2264,12 @@
 ||flexiblegeeks.com^
 ||flf.li^
 ||fli.so^
-||flick2.me^
-||flick2.net^
 ||flirten.info^
 ||flnet.org^
 ||float-zone.com^
 ||flowergardendaycare.com^
 ||fluxus.org^
 ||flyjasper.ca^
-||flyme2.me^
-||flyme2.net^
 ||for-ladys.de^
 ||for-our.info^
 ||foreignresident.com^
@@ -2405,8 +2400,6 @@
 ||fun5.de^
 ||fw.bz^
 ||fwh.is^
-||fxnxs.com^
-||g2url.com^
 ||galeon.com^
 ||galleonvpn.com^
 ||gally.jp^
@@ -2439,13 +2432,11 @@
 ||giize.com^
 ||gilde.in^
 ||gildenseite.de^
-||glddns.com^
 ||gleeze.com^
 ||glide.page^
 ||glitch.me^
 ||global-instr.us^
 ||gluebank.com^
-||go2host.co^
 ||godaddysites.com^
 ||godrejeyetrace.com^
 ||gofreeserve.com^
@@ -2488,7 +2479,6 @@
 ||guild-site.com^
 ||gurcanozturk.com^
 ||gurdit.com^
-||guthriecontainers.com^
 ||gw.lt^
 ||gw1.org^
 ||h.gp^
@@ -2574,9 +2564,7 @@
 ||hopto.com^
 ||hopto.me^
 ||hopto.org^
-||host2.me^
 ||host2go.net^
-||hostdns.me^
 ||hostedforfree.com^
 ||hosthampster.com^
 ||hostingersite.com^
@@ -2598,7 +2586,6 @@
 ||hstn.me^
 ||html-5.me^
 ||htmlcomponentservice.com^
-||htmlpasta.com^
 ||http01.com^
 ||http80.info^
 ||https443.com^
@@ -2867,7 +2854,6 @@
 ||jp.gp^
 ||jpe.gs^
 ||ju.mp^
-||jump2me.com^
 ||jumpingcrab.com^
 ||jundy.org^
 ||jungleheart.com^
@@ -2946,13 +2932,11 @@
 ||lee.mx^
 ||leechall.com^
 ||leetleech.org^
-||legitdns.com^
 ||leitud.ee^
 ||leitungsen.de^
 ||leivo.org^
 ||lernt.de^
 ||lessmiths.com^
-||letsgo2.me^
 ||level3.net^
 ||lflink.com^
 ||lflinkup.com^
@@ -3056,7 +3040,6 @@
 ||mefound.com^
 ||mega-debrid.eu^
 ||meibu.net^
-||meicosoft.com^
 ||mein-vigor.de^
 ||melakaboy.com^
 ||melbrotech.co.za^
@@ -3159,7 +3142,6 @@
 ||mybluehostin.me^
 ||myclarevision.com^
 ||myclickfunnels.com^
-||mycompany.tv^
 ||mycpanel.rs^
 ||mydad.info^
 ||myddns.com^
@@ -3181,7 +3163,6 @@
 ||myfunnelish.com^
 ||mygamesonline.org^
 ||myhome-server.de^
-||myhouse.tv^
 ||myip.org^
 ||myiphost.com^
 ||myjino.ru^
@@ -3251,11 +3232,9 @@
 ||nerdcamp.net^
 ||nerdpol.ovh^
 ||net-freaks.com^
-||net2me.me^
 ||netcabo.pt^
 ||netcraze.pro^
 ||netdorm.com^
-||netea.me^
 ||netfast.org^
 ||nethouse.ru^
 ||netlord.de^
@@ -3529,7 +3508,6 @@
 ||proxyheaven.io^
 ||proxyrack.com^
 ||proxystrike.io^
-||prvcy.page^
 ||psee.io^
 ||psend.com^
 ||psybnc.org^
@@ -3753,13 +3731,10 @@
 ||sitepalace.com^
 ||sitey.me^
 ||skies.tw^
-||skipurl.me^
-||skipurl.org^
 ||skul.de^
 ||slasdot.com^
 ||slashproxies.io^
 ||sleepless.hk^
-||slide2.net^
 ||sline.net^
 ||slwatch.co^
 ||sly.io^
@@ -3767,7 +3742,6 @@
 ||slyip.net^
 ||sms.cr^
 ||smsu.io^
-||snap2.info^
 ||sne.jp^
 ||snifferip.com^
 ||soccerstreamingvpn.com^
@@ -3848,7 +3822,6 @@
 ||sv.gp^
 ||sviluppo.host^
 ||sweb.cz^
-||swoop2.me^
 ||swtest.ru^
 ||sxx.in^
 ||sylu.net^
@@ -3911,6 +3884,7 @@
 ||tiiny.io^
 ||tilda.ws^
 ||timeforchangecounselling.com^
+||tintira.com^
 ||tinylink.in^
 ||tinyrealm.com^
 ||tinyupload.com^
@@ -4067,7 +4041,6 @@
 ||vicp.me^
 ||vicp.net^
 ||vidcloud.co^
-||vietnamddns.com^
 ||viewdns.net^
 ||viiic.net^
 ||vinaddns.com^
